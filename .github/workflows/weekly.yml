@@ -40,6 +40,11 @@ jobs:
           path: out
       - id: deploy
         uses: actions/deploy-pages@v4
+        continue-on-error: true
+      - if: steps.deploy.outcome == 'failure'   # GitHub does not always find at once what was uploaded a second before
+        run: sleep 60
+      - if: steps.deploy.outcome == 'failure'
+        uses: actions/deploy-pages@v4
       - name: Keep the figures of the week
         run: |
           git add data/latest.json
