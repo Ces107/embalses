@@ -16,8 +16,8 @@ h1,h2,h3,b,strong{font-weight:700}ul{list-style:none;padding:0}
 /* the links of the part under water have to work too: the dry layer is the one that is touched */
 .dry a{position:relative}.tank nav{font-size:17px;margin-bottom:2px}
 h1,.h1{font-weight:700;font-size:clamp(25px,6.6vw,40px);line-height:1.08;text-wrap:balance}h1 small,.h1 small{font-weight:500;font-size:.72em;display:block}
-.big{font-weight:700;font-size:clamp(104px,30vw,220px);line-height:.92;letter-spacing:-.035em;margin:6px 0 4px -5px;font-feature-settings:"lnum"}.big small{font-size:.44em;letter-spacing:0}
-.hm{font-size:20px;line-height:1.25}.vs{margin-top:16px;max-width:225px;line-height:1.25}.vs li+li{margin-top:7px}.say .lead{margin-top:22px;max-width:225px;font-size:23px}
+.big{font-weight:700;font-size:clamp(92px,26.5vw,220px);line-height:.92;letter-spacing:-.035em;margin:6px 0 4px -5px;font-feature-settings:"lnum"}.big small{font-size:.44em;letter-spacing:0}
+.hm{font-size:18px;line-height:1.3}.vs{margin-top:16px;max-width:225px;line-height:1.25}.vs li+li{margin-top:7px}.say .lead{margin-top:22px;max-width:225px;font-size:23px}
 .marks b,.marks em,.marks u{position:absolute;right:0;transform:translateY(50%);white-space:nowrap}.marks b{right:44px;font:500 16px/1 Barlow,Arial,sans-serif;font-feature-settings:"tnum"}.marks em{right:12px;font:500 16px/1.1 Barlow,Arial,sans-serif;text-align:right;transform:none}.marks u{width:36px;height:0;border-top:2px solid}
 main{max-width:1040px;margin:0 auto;padding:0 16px}.home~main,main{counter-reset:none}
 section{margin-top:52px}.tank{margin-top:0}h2{font-size:clamp(25px,5.4vw,34px);line-height:1.1;margin-bottom:8px}h3{font-size:23px;line-height:1.15}main p{max-width:44em}main p+p{margin-top:10px}

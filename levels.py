@@ -51,7 +51,7 @@ def facts(r,last,weeks):
     years={y:pc(d) for y,d in same.items() if not f or d>=f}
     return dict(v=v,c=c,p=100*v/c,week=v-r[w][0] if w else None,year=(r[same[Y-1]][0],pc(same[Y-1])) if Y-1 in same else None,mean=(mean[0],100*mean[0]/mean[1]) if mean else None,
         same=years,low=(pc(low),low) if low else None,full=full[-1] if full else None,high=(pc(high),high),first=k[0],still=(still,k[-1-still]))
-def rank(F,Y,what="Está"):
+def rank(F,Y):
     """One sentence that is only of this place: how this week stands among the same week of every year."""
     p,S=F["p"],F["same"]
     if len(S)<8: return ""
@@ -60,5 +60,5 @@ def rank(F,Y,what="Está"):
     if not less: return f"Nunca había estado tan vacío en esta semana del año. Hay datos desde {y0}."
     if Y-hi>=5: return f"No estaba tan lleno en esta semana del año desde {hi}."
     if Y-lo>=5: return f"No estaba tan vacío en esta semana del año desde {lo}."
-    n=len(S); m=sum(S[y]>p for y in S)
-    return f"En esta misma semana estuvo más lleno en {m} de los últimos {n} años." if m>1 else ("En esta misma semana estuvo más lleno solo un año, "+str(max(S,key=S.get))+f", de los últimos {n}." if m else "")
+    n=len(S); m=sum(S[y]>p for y in S); of=f"de los últimos {n}" if Y-y0==n else f"de los {n} con datos"
+    return f"En esta misma semana estuvo más lleno en {m} {of.replace(" con datos"," años con datos") if "datos" in of else of+" años"}." if m>1 else ("En esta misma semana estuvo más lleno solo un año, "+str(max(S,key=S.get))+f", {of}." if m else "")

@@ -36,7 +36,7 @@ GAUGE="".join(f'<i style="bottom:{n}%">{n if n else ""}</i>' for n in range(0,10
 DODGE='<script>(function(){var t=document.currentScript.previousElementSibling,L=[].map.call(t.querySelectorAll(".dry,.wet"),function(l){return l.querySelectorAll(".hm,.vs li,.say .lead,nav,h1,.h1")});function f(){var y,i,a;L.forEach(function(l){l.forEach(function(e){e.style.marginTop=""})});y=t.getBoundingClientRect().top+t.clientHeight*(1-getComputedStyle(t).getPropertyValue("--to")/100);for(i=0;i<L[0].length;i++){a=L[0][i].getBoundingClientRect();if(a.top+2<y&&a.bottom-2>y){a=y-a.top+5+(parseFloat(getComputedStyle(L[0][i]).marginTop)||0);L[0][i].style.marginTop=L[1][i].style.marginTop=a+"px"}}}f();addEventListener("resize",f);document.fonts&&document.fonts.ready.then(f)})()</script>'
 def tank(F,head,body,marks,start,cls="",gap=3,note=""):
     """The first screen is the reservoir: its wall, the staff with the marks and the water at the height of this week. The words are there twice, dark on the wall and light in the water, cut at the water line."""
-    sp=spread(marks,gap); lab="".join(f'<b style="bottom:{v:.2f}%">{t}</b>' for v,t in sp)+(f'<em style="bottom:{max(v for v,_ in marks)+gap*.7:.2f}%">{note}</em>' if note and sp else ""); lines="".join(f'<u style="bottom:{v:.2f}%"></u>' for v,_ in marks)
+    sp=spread(marks,gap); lab="".join(f'<b style="bottom:{v:.2f}%">{t}</b>' for v,t in sp)+(f'<em style="bottom:{max(v for v,_ in marks)+gap*.7:.2f}%">{note}</em>' if note and sp else ""); lines="".join(f'<u style="bottom:{v:.2f}%"></u>' for v,_ in (marks if note else sp))
     inner=f'<div class="say">{body}</div><div class="marks">{lab}{lines}</div>'
     return f'<section class="tank {cls}" style="--to:{min(100,F["p"]):.2f};--from:{min(100,start):.2f}"><div class="water"></div><div class="staff" aria-hidden="true">{GAUGE}</div><div class="dry">{head}{inner}</div><div class="wet" aria-hidden="true" inert>{head.replace("<h1","<p class=h1").replace("</h1>","</p>")}{inner}</div></section>{DODGE}'
 def chart(r,F):
@@ -57,6 +57,7 @@ def chart(r,F):
     if F["low"]:
         x=100*X(F["low"][1])/W; low=f'<b class="{"r" if x>55 else ""}" style="left:{x:.2f}%;bottom:{F["low"][0]:.1f}%"><s></s><span>{lowest(F["low"][0])}, {month(F["low"][1])}</span></b>'
     return f'<div class="chart"><svg viewBox="0 0 {round(W)} 100" preserveAspectRatio="none" aria-hidden="true"><path d="{path}"/></svg>{low}<div class="years">{ticks}</div></div>'
+def lead(F,Y): s=L.rank(F,Y); return f'<p class="lead">{s}</p>' if s else ""
 def S0(r): return min(r)[:4]
 def lowest(p): return pct(p) if p>=.5 else "menos del 1&nbsp;%"
 def head(title,desc,path,img,ld,n=0):
@@ -86,7 +87,8 @@ def facts_list(F):
     return "<p>"+" ".join(o)+"</p>"
 def main(R):
     if OUT.exists(): shutil.rmtree(OUT)
-    shutil.copytree(HERE/"assets",OUT); W=sorted({d for r in R.values() for d in r}); last=W[-1]; Y=int(last[:4]); P=json.loads((HERE/"data/embalses.json").read_text(encoding="utf-8")); known={(p["basin"],p["file"]):p for p in P}
+    shutil.copytree(HERE/"assets",OUT); R={k:{d:x for d,x in r.items() if d>="1988"} for k,r in R.items()}   # one lonely week of 1987
+    W=sorted({d for r in R.values() for d in r}); last=W[-1]; Y=int(last[:4]); P=json.loads((HERE/"data/embalses.json").read_text(encoding="utf-8")); known={(p["basin"],p["file"]):p for p in P}
     old=HERE/"data/latest.json"; before=json.loads(old.read_text(encoding="utf-8")) if old.exists() else None
     now={k:r for k,r in R.items() if last in r}
     if len(now)<340: raise SystemExit(f"only {len(now)} reservoirs have a figure on {last}: nothing written")
@@ -115,7 +117,7 @@ def main(R):
     def script(up,block): return f'<script>window.HOME="{up}";window.BLOCK={block}</script><script src="{up}page.js" defer></script></body></html>\n'
     # ---- Spain
     title=f'Embalses de España: están al {num(F["p"],1)} % esta semana'; desc=f'El {short} hay {num(F["v"])} hm³ de agua embalsada, el {num(F["p"],1)} %. '+(f'Hace un año, el {num(F["year"][1],1)} %; la media de diez años es el {num(F["mean"][1],1)} %. ' if F["year"] and F["mean"] else "")+"Busca el embalse de tu pueblo."
-    body=f'<p class="big">{num(F["p"],1)}<small>&nbsp;%</small></p><p class="hm">{num(F["v"])} de {num(F["c"])} hm³ <br>el {date}</p>{versus(F,1)}<p class="lead">{L.rank(F,Y)}</p>'
+    body=f'<p class="big">{num(F["p"],1)}<small>&nbsp;%</small></p><p class="hm">{num(F["v"])} de {num(F["c"])} hm³ <br>el {date}</p>{versus(F,1)}{lead(F,Y)}'
     marks=years(F,Y)
     rows="".join(f'<section class="basin"><h3><a href="{b["slug"]}">{b["name"]}</a><b>{pct(b["F"]["p"])}</b></h3>{strip(b,"")}<p>{cap(signed(b["F"]["week"]))} hace una semana. Hace un año, {pct(b["F"]["year"][1])}; media de diez años, {pct(b["F"]["mean"][1])}.</p></section>' for b in sorted(B.values(),key=lambda b:-b["F"]["c"]))
     drowned=[e for e in E if e.get("before")]; under="".join(f'<li>{link(e,"")}: '+", ".join(f'<a href="/pueblos-sumergidos/{s}/">{esc(n)}</a>' for n,s in e["before"])+"</li>" for e in sorted(drowned,key=lambda e:picture.flat(e["name"])))
@@ -136,7 +138,7 @@ def main(R):
         cell=lambda x:pct(x[1]) if x else "falta"; wk=lambda x:"falta" if x is None else "0" if round(x)==0 else ("+" if x>0 else "−")+num(abs(x))
         table="".join(f'<tr><th scope="row">{link(e,up)}</th><td class="v"><i style="--p:{min(100,e["F"]["p"]):.0f}"></i>{pct(e["F"]["p"])}</td><td>{num(e["F"]["v"])}<small> de {num(e["F"]["c"])}</small></td><td>{wk(e["F"]["week"])}</td><td>{cell(e["F"]["year"])}</td><td>{cell(e["F"]["mean"])}</td></tr>' for e in b["E"])
         marks=years(f,Y)
-        put(b["slug"],head(f'{t}: al {num(f["p"],1)} % esta semana',d,b["slug"],b["slug"]+"nivel.png",ld(t,b["slug"],f,d),2)+f'''<body>{tank(f,f'<nav><a href="{up}">Embalses de España</a></nav><h1>{t}</h1>',f'<p class="big">{num(f["p"],1)}<small>&nbsp;%</small></p><p class="hm">{num(f["v"])} de {num(f["c"])} hm³ <br>el {date}</p>{versus(f,1)}<p class="lead">{L.rank(f,Y)}</p>',marks,f["year"][1],note="Misma semana<br>de otros años")}
+        put(b["slug"],head(f'{t}: al {num(f["p"],1)} % esta semana',d,b["slug"],b["slug"]+"nivel.png",ld(t,b["slug"],f,d),2)+f'''<body>{tank(f,f'<nav><a href="{up}">Embalses de España</a></nav><h1>{t}</h1>',f'<p class="big">{num(f["p"],1)}<small>&nbsp;%</small></p><p class="hm">{num(f["v"])} de {num(f["c"])} hm³ <br>el {date}</p>{versus(f,1)}{lead(f,Y)}',marks,f["year"][1],note="Misma semana<br>de otros años")}
 <main>{SEARCH}<section><h2>Cada semana desde {S0(b["r"])}</h2>{chart(b["r"],f)}{facts_list(f)}</section>
 <section><h2>Sus {len(b["E"])} embalses</h2><div class="scroll"><table><thead><tr><th>Embalse</th><th>Lleno</th><th>Agua, hm³</th><th>En una semana, hm³</th><th>Hace un año</th><th>Media de diez años</th></tr></thead><tbody>{table}</tbody></table></div>{CUTS}</section>{picture_part(b["slug"],t,up)}</main>{foot(last,up)}{script(up,-1)}''')
     # ---- reservoirs
@@ -152,7 +154,7 @@ def main(R):
         if nr: towns='<section><h2>Los pueblos más cercanos</h2><ul class="under">'+"".join(f'<li><a href="/pueblos/{s}/">{esc(m)}</a>'+("" if e.get("beside") else f', a unos {max(1,round(k))} km')+"</li>" for m,s,k,_ in nr)+"</ul></section>"
         i=b["E"].index(next(x for x in b["E"] if x["slug"]==e["slug"])); other=[x for x in b["E"] if x["page"] and x is not e]
         other=sorted(other,key=lambda x:(x["x"]-e["x"])**2*.58+(x["y"]-e["y"])**2 if "x" in x and "x" in e else 99)[:5]
-        put(e["slug"],head(t,d.strip(),e["slug"]+"/",e["slug"]+"/nivel.png",ld(f"{EMB(n)}: nivel",e["slug"]+"/",f,d.strip()),1)+f'''<body>{tank(f,f'<nav><a href="{up}">Embalses de España</a></nav><h1>{esc(EMB(n))}</h1>',f'<p class="big">{num(f["p"])}<small>&nbsp;%</small></p><p class="hm">{num(f["v"])} de {num(f["c"])} hm³ <br>el {date}</p>{versus(f)}<p class="lead">{L.rank(f,Y)}</p>',marks,f["year"][1] if f["year"] else f["p"],gap=5)}
+        put(e["slug"],head(t,d.strip(),e["slug"]+"/",e["slug"]+"/nivel.png",ld(f"{EMB(n)}: nivel",e["slug"]+"/",f,d.strip()),1)+f'''<body>{tank(f,f'<nav><a href="{up}">Embalses de España</a></nav><h1>{esc(EMB(n))}</h1>',f'<p class="big">{num(f["p"])}<small>&nbsp;%</small></p><p class="hm">{num(f["v"])} de {num(f["c"])} hm³ <br>el {date}</p>{versus(f)}{lead(f,Y)}',marks,f["year"][1] if f["year"] else f["p"],gap=5)}
 <main><section><h2>Cada semana desde {S0(e["r"])}</h2>{chart(e["r"],f)}{facts_list(f)}</section>{was}{towns}{picture_part(e["slug"]+"/",t,up)}
 <section><h2>Otros embalses cerca</h2><ul class="under">{"".join(f"<li>{link(x,up)} <b>{pct(x['F']['p'])}</b></li>" for x in other)}</ul><p><a href="{up}{b["slug"]}">Todos los {TITLE(b["name"])[9:]}</a></p>{CUTS}</section>{SEARCH}</main>{foot(last,up)}{script(up,nr[0][3] if nr else -1)}''')
     # ---- the figures, the list of the search, the map of the site
