@@ -32,7 +32,9 @@
     if (!water.length && towns.length && towns[0].near) rows.unshift(el('p', { textContent: 'No encontramos ese nombre. ¿Es alguno de estos?' }));
     hits.replaceChildren(...(rows.length ? rows : [el('p', { textContent: 'No encontramos ese nombre.' })]));
   }
-  if (q) { q.addEventListener('focus', () => lists().catch(() => { }), { once: true }); q.addEventListener('input', find); q.form.addEventListener('submit', (e) => { e.preventDefault(); const f = hits.querySelector('a,button'); if (f) f.click(); }); }
+  // on a phone the answers would fall under the keyboard: the question goes up
+  const rise = () => { if (innerWidth < 800 && q.form.getBoundingClientRect().top > 60) { q.form.scrollIntoView({ block: 'start', behavior: 'auto' }); } };
+  if (q) { q.addEventListener('focus', () => { setTimeout(rise, 250); }); q.addEventListener('input', rise); q.addEventListener('focus', () => lists().catch(() => { }), { once: true }); q.addEventListener('input', find); q.form.addEventListener('submit', (e) => { e.preventDefault(); const f = hits.querySelector('a,button'); if (f) f.click(); }); }
 
   // ---------- the picture
   document.addEventListener('click', async (e) => {
