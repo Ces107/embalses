@@ -1,0 +1,50 @@
+name: weekly
+
+# The Ministry's file of the reservoirs (renewed on Tuesdays, on no fixed hour) -> the whole site, built and published here.
+# In the repository only data/latest.json changes each week: the figures, and the proof that the run has been done.
+on:
+  schedule:
+    - cron: "23 11 * * 2"
+    - cron: "23 14 * * 2"
+    - cron: "23 17 * * 2"
+    - cron: "23 7 * * 3,4"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths-ignore: ["data/latest.json", "README.md"]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: weekly
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install access-parser==0.0.6 pillow==12.2.0
+      - run: python build.py
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: out
+      - id: deploy
+        uses: actions/deploy-pages@v4
+      - name: Keep the figures of the week
+        run: |
+          git add data/latest.json
+          if git diff --cached --quiet; then echo "nothing new"; exit 0; fi
+          git config user.name "Ces107"
+          git config user.email "145301084+Ces107@users.noreply.github.com"
+          git commit -m "Reservoirs on $(python -c "import json; print(json.load(open('data/latest.json'))['date'])")"
+          git push

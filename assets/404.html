@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Página no encontrada</title><meta name="robots" content="noindex"><meta name="theme-color" content="#d3d6cf">
+<link rel="icon" href="/embalses/icon.svg" type="image/svg+xml">
+<style>*{box-sizing:border-box;margin:0}html{-webkit-text-size-adjust:100%}[hidden]{display:none!important}.wait main{visibility:hidden}h1{text-wrap:balance}
+#q{font:inherit;font-size:18px;color:inherit;flex:1;width:100%;min-width:0;height:100%;border:0;outline:0;background:none;-webkit-appearance:none;appearance:none}#box svg{width:24px;height:24px;flex:none;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round}
+@font-face{font-family:Barlow;src:url(/embalses/barlow-medium.woff2) format("woff2");font-weight:500;font-display:swap}@font-face{font-family:Barlow;src:url(/embalses/barlow-bold.woff2) format("woff2");font-weight:700;font-display:swap}
+body{background:#d3d6cf;color:#14211f;font:500 19px/1.35 Barlow,"Arial Narrow",Arial,sans-serif}
+main{max-width:552px;margin:0 auto;padding:clamp(28px,10vh,96px) 16px 40px}h1{font-weight:700;font-size:clamp(27px,7.4vw,38px);line-height:1.08}
+#box{display:block;height:58px;margin-top:22px;background:#fff}#box:focus-within{outline:3px solid #c8202a}#box svg{display:none}#q{font-weight:700;font-size:23px;padding:0 14px}#q::placeholder{color:#5c6865;opacity:1;font-weight:500}
+#ask,#none{margin-top:18px}#hits{margin-top:8px}nav{margin-top:20px}nav a{display:inline-block;color:inherit;padding:10px 0;text-underline-offset:3px}:focus-visible{outline:3px solid #c8202a;outline-offset:3px}
+.hit{display:block;padding:10px 14px;min-height:54px;border-bottom:1px solid #a9b0a7;color:inherit;text-decoration:none}.hit b{display:block;font-size:18px;line-height:1.2}.hit span{font-size:15px}.hit:hover,.hit:focus-visible{background:#0f4b48;color:#eef6f1}.hit b{font-size:21px}</style>
+<script>(function () {
+const flat = (s) => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim(), core = (s) => flat(s).replace(/^(?:embalse|pantano|presa|cuenca)(?: de| del)? /, '').replace(/^(?:el|la|los|las|os|as|a) /, '');
+let L = [];
+const words = (e) => [e[0], e[6], e[0].replace(/ \(.*/, ''), (e[0].match(/\((.*)\)/) || [])[1], e[1].replace('cuenca/', '')].filter(Boolean).map(core), row = (e) => [e[0], (e[5] === 'Cuenca' ? 'Cuenca' : 'Embalse') + ', al ' + e[4] + ' %', '/embalses/' + e[1] + '/'];
+const near = (a, b) => { let p = Array.from({ length: b.length + 1 }, (_, i) => i); for (let i = 1; i <= a.length; i++) { const c = [i]; for (let j = 1; j <= b.length; j++) c[j] = Math.min(p[j] + 1, c[j - 1] + 1, p[j - 1] + (a[i - 1] !== b[j - 1])); p = c; } return p[b.length]; };
+const find = (text) => { const k = core(text); return k.length < 2 ? [] : L.filter((e) => words(e).some((w) => (' ' + w).includes(' ' + k))).map(row); };
+const SITE = { home: '/embalses/', ready: async () => { const r = await fetch('/embalses/lista.json'); if (!r.ok) throw new Error('list'); L = (await r.json()).filter((e) => e[1]); }, find: async (text) => find(text),
+  async exact(text, parts, i) { const k = core(text), l = L.filter((e) => words(e).includes(k)), river = i && parts[i - 1] === 'cuenca' ? l.filter((e) => e[5] === 'Cuenca') : l.filter((e) => e[5] !== 'Cuenca'), m = river.length ? river : l; return m.length === 1 ? { go: row(m[0])[2] } : { rows: m.map(row) }; },
+  like: async (text) => { const l = find(text), k = core(text); return l.length ? l : L.filter((e) => k.length > 3 && words(e).some((w) => near(w, k) <= (k.length > 6 ? 2 : 1))).map(row); } };
+const $ = (id) => document.getElementById(id), root = document.documentElement;
+const undo = (s) => { let t = s; for (let i = 0; i < 2 && /%[0-9a-f]{2}/i.test(t); i++) { try { t = decodeURIComponent(t); } catch (e) { t = t.replace(/%([0-9a-f]{2})/gi, (m, x) => String.fromCharCode(parseInt(x, 16))); } } return t; };
+const raw = (location.pathname.toLowerCase().startsWith(SITE.home) ? location.pathname.slice(SITE.home.length) : location.pathname.slice(1)).split('/').filter(Boolean);
+const parts = raw.map((s) => undo(s).replace(/\.(?:html?|php|aspx?)$/i, '').replace(/[-_+\s]+/g, ' ').trim().slice(0, 60)).filter((s) => s && !/^(?:index|404)$/i.test(s));
+let typed = 0;
+
+function leave(to) {
+  const u = new URL(to, location.origin);
+  if (typed || u.pathname === location.pathname) return false;
+  new URLSearchParams(location.search).forEach((v, k) => { if (!u.searchParams.has(k)) u.searchParams.set(k, v); });
+  if (!u.hash) u.hash = location.hash;
+  location.replace(u.href);
+  return true;
+}
+function draw(rows, none) {
+  $('hits').replaceChildren(...rows.slice(0, 8).map(([name, under, to]) => {
+    const a = document.createElement('a'), b = document.createElement('b'), s = document.createElement('span');
+    a.className = 'hit'; a.href = to; b.textContent = name; s.textContent = under; a.append(b, s);
+    return a;
+  }));
+  $('none').hidden = !none || rows.length > 0;
+}
+const show = () => root.classList.remove('wait');
+async function start() {
+  await SITE.ready();
+  $('box').hidden = false;
+  let rows = [];
+  for (let i = parts.length - 1; i >= 0 && !rows.length; i--) {
+    const r = await SITE.exact(parts[i], parts, i) || {};
+    if (r.go && leave(r.go)) return;
+    if (i === parts.length - 1) rows = r.rows || [];
+  }
+  const last = parts[parts.length - 1] || '';
+  if (!rows.length && last) rows = await SITE.like(last);
+  if (rows.length && !typed) { $('q').value = last.charAt(0).toUpperCase() + last.slice(1); $('ask').hidden = false; draw(rows); }
+  show();
+}
+root.classList.add('wait');
+setTimeout(show, 1500);
+document.addEventListener('DOMContentLoaded', () => {
+  $('q').addEventListener('input', async () => {
+    const n = ++typed, t = $('q').value.trim(), rows = t ? await SITE.find(t).catch(() => []) : [];
+    if (n === typed) { $('ask').hidden = true; draw(rows, t.length > 0); }
+  });
+  $('q').addEventListener('keydown', (e) => { const a = $('hits').querySelector('a'); if (e.key === 'Enter' && a) a.click(); });
+  start().catch(show);
+});
+})();</script>
+</head><body><main>
+<h1>No hay ninguna página con esa dirección.</h1>
+<label id="box" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg><input id="q" type="search" placeholder="El nombre del embalse" aria-label="El nombre del embalse" autocomplete="off" autocapitalize="words" spellcheck="false" enterkeyhint="go"></label>
+<p id="ask" hidden>¿Buscabas uno de estos?</p><p id="none" role="status" hidden>No encontramos ese nombre.</p><div id="hits"></div>
+<nav><a href="/embalses/">Ver todos los embalses</a></nav>
+</main></body></html>

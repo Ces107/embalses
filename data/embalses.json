@@ -1,0 +1,10772 @@
+[
+{
+"basin": "Miño - Sil",
+"file": "Albarellos",
+"name": "Albarellos",
+"slug": "albarellos",
+"x": -8.1903,
+"y": 42.3999,
+"near": [
+[
+"Boborás",
+"boboras",
+5.3,
+32
+],
+[
+"Avión",
+"avion",
+5.8,
+32
+],
+[
+"Leiro",
+"leiro",
+6.3,
+32
+]
+]
+},
+{
+"basin": "Miño - Sil",
+"file": "Bao",
+"name": "Bao",
+"slug": "bao",
+"x": -7.1125,
+"y": 42.1823,
+"near": [
+[
+"Viana do Bolo",
+"viana-do-bolo",
+0.0,
+32
+],
+[
+"Vilariño de Conso",
+"vilarino-de-conso",
+6.1,
+32
+],
+[
+"A Veiga",
+"a-veiga",
+10.5,
+32
+]
+],
+"beside": 1
+},
+{
+"basin": "Miño - Sil",
+"file": "Bárcena",
+"name": "Bárcena",
+"slug": "barcena",
+"x": -6.5602,
+"y": 42.5779,
+"near": [
+[
+"Ponferrada",
+"ponferrada",
+4.5,
+24
+],
+[
+"Cubillos del Sil",
+"cubillos-del-sil",
+5.1,
+24
+],
+[
+"Congosto",
+"congosto",
+5.4,
+24
+]
+],
+"before": [
+[
+"Bárcena del Río",
+"barcena-del-rio"
+]
+]
+},
+{
+"basin": "Miño - Sil",
+"file": "Belesar",
+"name": "Belesar",
+"slug": "belesar",
+"x": -7.7126,
+"y": 42.6289,
+"near": [
+[
+"Chantada",
+"chantada",
+5.0,
+27
+],
+[
+"O Saviñao",
+"o-savinao",
+7.8,
+27
+],
+[
+"Taboada",
+"taboada",
+10.6,
+27
+]
+],
+"before": [
+[
+"Portomarín",
+"portomarin"
+]
+]
+},
+{
+"basin": "Miño - Sil",
+"file": "Campañana, La",
+"name": "La Campañana",
+"slug": "la-campanana",
+"x": -6.7698,
+"y": 42.4983,
+"near": [
+[
+"Carucedo",
+"carucedo",
+1.1,
+24
+],
+[
+"Borrenes",
+"borrenes",
+3.6,
+24
+],
+[
+"Toral de los Vados",
+"toral-de-los-vados",
+5.2,
+24
+]
+]
+},
+{
+"basin": "Miño - Sil",
+"file": "Castrelo",
+"name": "Castrelo",
+"slug": "castrelo",
+"x": -8.116,
+"y": 42.2925,
+"near": [
+[
+"Castrelo de Miño",
+"castrelo-de-mino",
+1.9,
+32
+],
+[
+"Ribadavia",
+"ribadavia",
+2.4,
+32
+],
+[
+"Beade",
+"beade",
+4.1,
+32
+]
+]
+},
+{
+"basin": "Miño - Sil",
+"file": "Cenza",
+"name": "Cenza",
+"slug": "cenza",
+"x": -7.2465,
+"y": 42.1965,
+"near": [
+[
+"Vilariño de Conso",
+"vilarino-de-conso",
+6.2,
+32
+],
+[
+"Viana do Bolo",
+"viana-do-bolo",
+11.2,
+32
+],
+[
+"Manzaneda",
+"manzaneda",
+12.6,
+32
+]
+]
+},
+{
+"basin": "Miño - Sil",
+"file": "Chandrexa",
+"name": "Chandrexa",
+"slug": "chandrexa",
+"x": -7.3867,
+"y": 42.2631,
+"near": [
+[
+"Chandrexa de Queixa",
+"chandrexa-de-queixa",
+4.4,
+32
+],
+[
+"Montederramo",
+"montederramo",
+9.6,
+32
+],
+[
+"O Castro de Caldelas",
+"castro-caldelas",
+12.6,
+32
+]
+]
+},
+{
+"basin": "Miño - Sil",
+"file": "Conchas, Las",
+"name": "Las Conchas",
+"slug": "las-conchas",
+"x": -8.0349,
+"y": 41.9445,
+"near": [
+[
+"Lobeira",
+"lobeira",
+4.7,
+32
+],
+[
+"Muíños",
+"muinos",
+5.3,
+32
+],
+[
+"Lobios",
+"lobios",
+6.4,
+32
+]
+]
+},
+{
+"basin": "Miño - Sil",
+"file": "Edrada-Mao",
+"name": "Edrada (Mao)",
+"slug": "edrada",
+"x": -7.5115,
+"y": 42.3421,
+"near": [
+[
+"A Teixeira",
+"a-teixeira",
+6.4,
+32
+],
+[
+"Parada de Sil",
+"parada-de-sil",
+6.6,
+32
+],
+[
+"Montederramo",
+"montederramo",
+7.4,
+32
+]
+]
+},
+{
+"basin": "Miño - Sil",
+"file": "Frieira",
+"name": "Frieira",
+"slug": "frieira",
+"x": -8.1585,
+"y": 42.1389,
+"near": [
+[
+"Padrenda",
+"padrenda",
+0.0,
+32
+],
+[
+"Pontedeva",
+"pontedeva",
+3.3,
+32
+],
+[
+"Crecente",
+"crecente",
+5.5,
+36
+]
+],
+"beside": 1
+},
+{
+"basin": "Miño - Sil",
+"file": "Guístolas",
+"name": "Guístolas",
+"slug": "guistolas",
+"x": -7.3001,
+"y": 42.3445,
+"near": [
+[
+"San Xoán de Río",
+"san-xoan-de-rio",
+3.0,
+32
+],
+[
+"A Pobra de Trives",
+"a-pobra-de-trives",
+3.8,
+32
+],
+[
+"Manzaneda",
+"manzaneda",
+6.8,
+32
+]
+]
+},
+{
+"basin": "Miño - Sil",
+"file": "Matalavilla",
+"name": "Matalavilla",
+"slug": "matalavilla",
+"x": -6.4536,
+"y": 42.8345,
+"near": [
+[
+"Páramo del Sil",
+"paramo-del-sil",
+3.4,
+24
+],
+[
+"Palacios del Sil",
+"palacios-del-sil",
+5.1,
+24
+],
+[
+"Noceda del Bierzo",
+"noceda-del-bierzo",
+14.1,
+24
+]
+]
+},
+{
+"basin": "Miño - Sil",
+"file": "Montefurado",
+"name": "Montefurado",
+"slug": "montefurado",
+"x": -7.2182,
+"y": 42.3911,
+"near": [
+[
+"A Pobra de Trives",
+"a-pobra-de-trives",
+6.4,
+32
+],
+[
+"Larouco",
+"larouco",
+6.6,
+32
+],
+[
+"San Xoán de Río",
+"san-xoan-de-rio",
+7.3,
+32
+]
+]
+},
+{
+"basin": "Miño - Sil",
+"file": "Peares, Os",
+"name": "Os Peares",
+"slug": "os-peares",
+"x": -7.7238,
+"y": 42.4653,
+"near": [
+[
+"Nogueira de Ramuín",
+"nogueira-de-ramuin",
+6.2,
+32
+],
+[
+"A Peroxa",
+"a-peroxa",
+6.4,
+32
+],
+[
+"Pantón",
+"panton",
+9.3,
+27
+]
+]
+},
+{
+"basin": "Miño - Sil",
+"file": "Peñarrubia",
+"name": "Peñarrubia",
+"slug": "penarrubia",
+"x": -6.8188,
+"y": 42.4561,
+"near": [
+[
+"Puente de Domingo Flórez",
+"puente-de-domingo-florez",
+4.9,
+24
+],
+[
+"Carucedo",
+"carucedo",
+6.0,
+24
+],
+[
+"Sobrado",
+"sobrado-leon",
+7.6,
+24
+]
+]
+},
+{
+"basin": "Miño - Sil",
+"file": "Pías (San Agustín)",
+"name": "Pías (San Agustín)",
+"slug": "pias",
+"x": -6.9901,
+"y": 42.1021,
+"near": [
+[
+"Pías",
+"pias",
+1.9,
+49
+],
+[
+"Lubián",
+"lubian",
+10.2,
+49
+],
+[
+"Porto",
+"porto",
+10.5,
+49
+]
+]
+},
+{
+"basin": "Miño - Sil",
+"file": "Portas, Las",
+"name": "Las Portas",
+"slug": "las-portas",
+"x": -7.2093,
+"y": 42.1145,
+"near": [
+[
+"Vilariño de Conso",
+"vilarino-de-conso",
+6.2,
+32
+],
+[
+"A Gudiña",
+"a-gudina",
+8.3,
+32
+],
+[
+"Viana do Bolo",
+"viana-do-bolo",
+11.0,
+32
+]
+]
+},
+{
+"basin": "Miño - Sil",
+"file": "Prada",
+"name": "Prada",
+"slug": "prada",
+"x": -7.0406,
+"y": 42.3107,
+"near": [
+[
+"O Bolo",
+"o-bolo",
+4.8,
+32
+],
+[
+"A Veiga",
+"a-veiga",
+6.9,
+32
+],
+[
+"Petín",
+"petin",
+10.7,
+32
+]
+],
+"before": [
+[
+"Alberguería",
+"albergueria"
+]
+]
+},
+{
+"basin": "Miño - Sil",
+"file": "Rozas, Las",
+"name": "Las Rozas",
+"slug": "las-rozas",
+"x": -6.3506,
+"y": 42.9071,
+"near": [
+[
+"Villablino",
+"villablino",
+4.5,
+24
+],
+[
+"Palacios del Sil",
+"palacios-del-sil",
+7.5,
+24
+],
+[
+"Murias de Paredes",
+"murias-de-paredes",
+14.5,
+24
+]
+]
+},
+{
+"basin": "Miño - Sil",
+"file": "Salas",
+"name": "Salas",
+"slug": "salas",
+"x": -7.9426,
+"y": 41.9255,
+"near": [
+[
+"Muíños",
+"muinos",
+4.3,
+32
+],
+[
+"Calvos de Randín",
+"calvos-de-randin",
+4.4,
+32
+],
+[
+"Lobeira",
+"lobeira",
+10.4,
+32
+]
+]
+},
+{
+"basin": "Miño - Sil",
+"file": "San Martiño",
+"name": "San Martiño",
+"slug": "san-martino",
+"x": -7.1734,
+"y": 42.3905,
+"near": [
+[
+"Petín",
+"petin",
+4.0,
+32
+],
+[
+"A Rúa",
+"a-rua",
+4.7,
+32
+],
+[
+"Larouco",
+"larouco",
+4.9,
+32
+]
+]
+},
+{
+"basin": "Miño - Sil",
+"file": "San Pedro",
+"name": "San Pedro",
+"slug": "san-pedro",
+"x": -7.714,
+"y": 42.4527,
+"near": [
+[
+"Nogueira de Ramuín",
+"nogueira-de-ramuin",
+4.9,
+32
+],
+[
+"A Peroxa",
+"a-peroxa",
+6.7,
+32
+],
+[
+"Pantón",
+"panton",
+9.4,
+27
+]
+]
+},
+{
+"basin": "Miño - Sil",
+"file": "San Sebastián",
+"name": "San Sebastián",
+"slug": "san-sebastian",
+"x": -6.9477,
+"y": 42.1443,
+"near": [
+[
+"Porto",
+"porto",
+4.8,
+49
+],
+[
+"Pías",
+"pias",
+7.7,
+49
+],
+[
+"Lubián",
+"lubian",
+12.6,
+49
+]
+]
+},
+{
+"basin": "Miño - Sil",
+"file": "San. Estevo",
+"name": "Santo Estevo",
+"slug": "santo-estevo",
+"x": -7.6496,
+"y": 42.4145,
+"near": [
+[
+"Nogueira de Ramuín",
+"nogueira-de-ramuin",
+6.4,
+32
+],
+[
+"Sober",
+"sober",
+7.3,
+27
+],
+[
+"Parada de Sil",
+"parada-de-sil",
+7.5,
+32
+]
+]
+},
+{
+"basin": "Miño - Sil",
+"file": "Santa Eulalia",
+"name": "Santa Eulalia",
+"slug": "santa-eulalia",
+"x": -7.0991,
+"y": 42.3074,
+"near": [
+[
+"O Bolo",
+"o-bolo",
+0.0,
+32
+],
+[
+"Larouco",
+"larouco",
+6.9,
+32
+],
+[
+"Petín",
+"petin",
+8.7,
+32
+]
+],
+"beside": 1
+},
+{
+"basin": "Miño - Sil",
+"file": "Sequeiros",
+"name": "Sequeiros",
+"slug": "sequeiros",
+"x": -7.2691,
+"y": 42.476,
+"near": [
+[
+"Quiroga",
+"quiroga",
+0.0,
+27
+],
+[
+"Ribas de Sil",
+"ribas-de-sil",
+1.9,
+27
+],
+[
+"San Xoán de Río",
+"san-xoan-de-rio",
+12.0,
+32
+]
+],
+"beside": 1
+},
+{
+"basin": "Miño - Sil",
+"file": "Velle",
+"name": "Velle",
+"slug": "velle",
+"x": -7.8509,
+"y": 42.3579,
+"near": [
+[
+"Ourense",
+"ourense",
+2.7,
+32
+],
+[
+"O Pereiro de Aguiar",
+"o-pereiro-de-aguiar",
+4.3,
+32
+],
+[
+"Coles",
+"coles",
+6.1,
+32
+]
+]
+},
+{
+"basin": "Miño - Sil",
+"file": "Vilasouto",
+"name": "Vilasouto",
+"slug": "vilasouto",
+"x": -7.4206,
+"y": 42.6629,
+"near": [
+[
+"O Incio",
+"o-incio",
+4.8,
+27
+],
+[
+"Bóveda",
+"boveda",
+6.8,
+27
+],
+[
+"Samos",
+"samos",
+10.7,
+27
+]
+]
+},
+{
+"basin": "Duero",
+"file": "Agavanzal, Nª Sª de",
+"name": "Nuestra Señora de Agavanzal",
+"slug": "nuestra-senora-de-agavanzal",
+"x": -6.1416,
+"y": 41.9783,
+"near": [
+[
+"Vega de Tera",
+"vega-de-tera",
+2.5,
+49
+],
+[
+"Otero de Bodas",
+"otero-de-bodas",
+4.5,
+49
+],
+[
+"Calzadilla de Tera",
+"calzadilla-de-tera",
+4.8,
+49
+]
+]
+},
+{
+"basin": "Duero",
+"file": "Águeda",
+"name": "Águeda",
+"slug": "agueda",
+"x": -6.4796,
+"y": 40.5227,
+"near": [
+[
+"Zamarra",
+"zamarra",
+2.3,
+37
+],
+[
+"Pastores",
+"pastores",
+2.8,
+37
+],
+[
+"La Encina",
+"la-encina",
+5.0,
+37
+]
+]
+},
+{
+"basin": "Duero",
+"file": "Aguilar",
+"name": "Aguilar",
+"slug": "aguilar",
+"x": -4.3094,
+"y": 42.8075,
+"near": [
+[
+"Aguilar de Campoo",
+"aguilar-de-campoo",
+4.1,
+34
+],
+[
+"Salinas de Pisuerga",
+"salinas-de-pisuerga",
+7.3,
+34
+],
+[
+"Mudá",
+"muda",
+10.3,
+34
+]
+],
+"before": [
+[
+"Cenera de Zalima",
+"cenera-de-zalima"
+]
+]
+},
+{
+"basin": "Duero",
+"file": "Aldeadávila",
+"name": "Aldeadávila",
+"slug": "aldeadavila",
+"x": -6.6712,
+"y": 41.2235,
+"near": [
+[
+"Aldeadávila de la Ribera",
+"aldeadavila-de-la-ribera",
+4.6,
+37
+],
+[
+"Mieza",
+"mieza",
+6.9,
+37
+],
+[
+"Masueco",
+"masueco",
+7.2,
+37
+]
+]
+},
+{
+"basin": "Duero",
+"file": "Almendra",
+"name": "Almendra",
+"slug": "almendra",
+"x": -6.286,
+"y": 41.2597,
+"near": [
+[
+"Sardón de los Frailes",
+"sardon-de-los-frailes",
+5.4,
+37
+],
+[
+"Almendra",
+"almendra",
+5.6,
+37
+],
+[
+"Salce",
+"salce",
+5.7,
+49
+]
+],
+"before": [
+[
+"Argusino",
+"argusino"
+]
+]
+},
+{
+"basin": "Duero",
+"file": "Arlanzón",
+"name": "Arlanzón",
+"slug": "arlanzon",
+"x": -3.3418,
+"y": 42.2631,
+"near": [
+[
+"Pineda de la Sierra",
+"pineda-de-la-sierra",
+6.5,
+9
+],
+[
+"Villasur de Herreros",
+"villasur-de-herreros",
+6.6,
+9
+],
+[
+"Valmala",
+"valmala",
+8.5,
+9
+]
+]
+},
+{
+"basin": "Duero",
+"file": "Barrios de Luna",
+"name": "Barrios de Luna",
+"slug": "barrios-de-luna",
+"x": -5.8637,
+"y": 42.8497,
+"near": [
+[
+"Los Barrios de Luna",
+"los-barrios-de-luna",
+0.5,
+24
+],
+[
+"Soto y Amío",
+"soto-y-amio",
+8.1,
+24
+],
+[
+"Riello",
+"riello",
+10.8,
+24
+]
+],
+"before": [
+[
+"Láncara de Luna",
+"lancara-de-luna"
+],
+[
+"Miñera",
+"minera"
+]
+]
+},
+{
+"basin": "Duero",
+"file": "Burgomillodo",
+"name": "Burgomillodo",
+"slug": "burgomillodo",
+"x": -3.8855,
+"y": 41.3373,
+"near": [
+[
+"Carrascal del Río",
+"carrascal-del-rio",
+3.6,
+40
+],
+[
+"Navalilla",
+"navalilla",
+4.0,
+40
+],
+[
+"Valle de Tabladillo",
+"valle-de-tabladillo",
+4.8,
+40
+]
+]
+},
+{
+"basin": "Duero",
+"file": "Camporredondo",
+"name": "Camporredondo",
+"slug": "camporredondo",
+"x": -4.7163,
+"y": 42.9061,
+"near": [
+[
+"Triollo",
+"triollo",
+3.5,
+34
+],
+[
+"Santibáñez de la Peña",
+"santibanez-de-la-pena",
+10.8,
+34
+],
+[
+"Velilla del Río Carrión",
+"velilla-del-rio-carrion",
+13.8,
+34
+]
+]
+},
+{
+"basin": "Duero",
+"file": "Casares de Arbas",
+"name": "Casares de Arbas",
+"slug": "casares-de-arbas",
+"x": -5.7594,
+"y": 42.9277,
+"near": [
+[
+"Villamanín",
+"villamanin",
+8.5,
+24
+],
+[
+"La Pola de Gordón",
+"la-pola-de-gordon",
+10.9,
+24
+],
+[
+"Los Barrios de Luna",
+"los-barrios-de-luna",
+12.4,
+24
+]
+]
+},
+{
+"basin": "Duero",
+"file": "Castro",
+"name": "Castro",
+"slug": "castro",
+"x": -6.1871,
+"y": 41.5964,
+"near": [
+[
+"Fonfría",
+"fonfria-zamora",
+5.8,
+49
+],
+[
+"Pino del Oro",
+"pino-del-oro",
+5.9,
+49
+],
+[
+"Villardiegua de la Ribera",
+"villardiegua-de-la-ribera",
+6.7,
+49
+]
+],
+"beside": 1
+},
+{
+"basin": "Duero",
+"file": "Castro de las Cogotas",
+"name": "Las Cogotas",
+"slug": "las-cogotas",
+"x": -4.7456,
+"y": 40.7417,
+"near": [
+[
+"Cardeñosa",
+"cardenosa",
+0.0,
+5
+],
+[
+"Peñalba de Ávila",
+"penalba-de-avila",
+3.4,
+5
+],
+[
+"Monsalupe",
+"monsalupe",
+4.3,
+5
+]
+],
+"beside": 1
+},
+{
+"basin": "Duero",
+"file": "Cernadilla",
+"name": "Cernadilla",
+"slug": "cernadilla",
+"x": -6.4591,
+"y": 42.0195,
+"near": [
+[
+"Cernadilla",
+"cernadilla",
+3.4,
+49
+],
+[
+"Manzanal de Arriba",
+"manzanal-de-arriba",
+3.5,
+49
+],
+[
+"Asturianos",
+"asturianos",
+4.3,
+49
+]
+]
+},
+{
+"basin": "Duero",
+"file": "Cervera",
+"name": "Cervera",
+"slug": "cervera",
+"x": -4.5367,
+"y": 42.8737,
+"near": [
+[
+"Cervera de Pisuerga",
+"cervera-de-pisuerga",
+3.2,
+34
+],
+[
+"Dehesa de Montejo",
+"dehesa-de-montejo",
+6.3,
+34
+],
+[
+"Polentinos",
+"polentinos",
+7.3,
+34
+]
+]
+},
+{
+"basin": "Duero",
+"file": "Compuerto",
+"name": "Compuerto",
+"slug": "compuerto",
+"x": -4.7738,
+"y": 42.8871,
+"near": [
+[
+"Triollo",
+"triollo",
+8.6,
+34
+],
+[
+"Velilla del Río Carrión",
+"velilla-del-rio-carrion",
+9.0,
+34
+],
+[
+"Santibáñez de la Peña",
+"santibanez-de-la-pena",
+9.3,
+34
+]
+]
+},
+{
+"basin": "Duero",
+"file": "Cuerda del Pozo",
+"name": "Cuerda del Pozo",
+"slug": "cuerda-del-pozo",
+"x": -2.7036,
+"y": 41.8757,
+"near": [
+[
+"El Royo",
+"el-royo",
+6.1,
+42
+],
+[
+"Vinuesa",
+"vinuesa",
+6.2,
+42
+],
+[
+"Molinos de Duero",
+"molinos-de-duero",
+7.1,
+42
+]
+],
+"before": [
+[
+"La Muedra",
+"la-muedra"
+]
+]
+},
+{
+"basin": "Duero",
+"file": "Irueña",
+"name": "Irueña",
+"slug": "iruena",
+"x": -6.5763,
+"y": 40.4445,
+"near": [
+[
+"El Sahugo",
+"el-sahugo",
+4.4,
+37
+],
+[
+"El Bodón",
+"el-bodon",
+4.8,
+37
+],
+[
+"Herguijuela de Ciudad Rodrigo",
+"herguijuela-de-ciudad-rodrigo",
+4.8,
+37
+]
+]
+},
+{
+"basin": "Duero",
+"file": "Linares del Arroyo",
+"name": "Linares del Arroyo",
+"slug": "linares-del-arroyo",
+"x": -3.5559,
+"y": 41.5275,
+"near": [
+[
+"Maderuelo",
+"maderuelo",
+5.4,
+40
+],
+[
+"Castillejo de Robledo",
+"castillejo-de-robledo",
+6.2,
+42
+],
+[
+"Valdevacas de Montejo",
+"valdevacas-de-montejo",
+6.7,
+40
+]
+],
+"before": [
+[
+"Linares del Arroyo",
+"linares-del-arroyo"
+]
+]
+},
+{
+"basin": "Duero",
+"file": "Pontón Alto, El",
+"name": "El Pontón Alto",
+"slug": "el-ponton-alto",
+"x": -4.0362,
+"y": 40.9149,
+"near": [
+[
+"Palazuelos de Eresma",
+"palazuelos-de-eresma",
+2.9,
+40
+],
+[
+"Real Sitio de San Ildefonso",
+"real-sitio-de-san-ildefonso",
+2.9,
+40
+],
+[
+"Trescasas",
+"trescasas",
+5.3,
+40
+]
+]
+},
+{
+"basin": "Duero",
+"file": "Porma-(Juan Benet)",
+"name": "Porma (Juan Benet)",
+"slug": "porma",
+"x": -5.2935,
+"y": 42.9291,
+"near": [
+[
+"Boñar",
+"bonar",
+7.4,
+24
+],
+[
+"Reyero",
+"reyero",
+8.0,
+24
+],
+[
+"Puebla de Lillo",
+"puebla-de-lillo",
+8.9,
+24
+]
+],
+"before": [
+[
+"Vegamián",
+"vegamian"
+]
+]
+},
+{
+"basin": "Duero",
+"file": "Puente Porto",
+"name": "Puente Porto",
+"slug": "puente-porto",
+"x": -6.8304,
+"y": 42.1159,
+"near": [
+[
+"Porto",
+"porto",
+8.0,
+49
+],
+[
+"Lubián",
+"lubian",
+10.9,
+49
+],
+[
+"Cobreros",
+"cobreros",
+11.6,
+49
+]
+]
+},
+{
+"basin": "Duero",
+"file": "Rábanos",
+"name": "Rábanos",
+"slug": "rabanos",
+"x": -2.4751,
+"y": 41.7147,
+"near": [
+[
+"Los Rábanos",
+"los-rabanos",
+0.4,
+42
+],
+[
+"Soria",
+"soria",
+5.5,
+42
+],
+[
+"Golmayo",
+"golmayo",
+7.0,
+42
+]
+]
+},
+{
+"basin": "Duero",
+"file": "Requejada",
+"name": "Requejada",
+"slug": "requejada",
+"x": -4.5295,
+"y": 42.9063,
+"near": [
+[
+"Polentinos",
+"polentinos",
+3.6,
+34
+],
+[
+"Cervera de Pisuerga",
+"cervera-de-pisuerga",
+5.3,
+34
+],
+[
+"La Pernía",
+"la-pernia",
+7.1,
+34
+]
+]
+},
+{
+"basin": "Duero",
+"file": "Riaño",
+"name": "Riaño",
+"slug": "riano",
+"x": -5.0085,
+"y": 42.9815,
+"near": [
+[
+"Riaño",
+"riano",
+0.6,
+24
+],
+[
+"Burón",
+"buron",
+5.9,
+24
+],
+[
+"Boca de Huérgano",
+"boca-de-huergano",
+6.8,
+24
+]
+],
+"before": [
+[
+"Burón",
+"buron"
+],
+[
+"Huelde",
+"huelde"
+],
+[
+"Pedrosa del Rey",
+"pedrosa-del-rey"
+],
+[
+"Riaño",
+"riano"
+]
+]
+},
+{
+"basin": "Duero",
+"file": "Ricobayo",
+"name": "Ricobayo",
+"slug": "ricobayo",
+"x": -5.9853,
+"y": 41.5273,
+"near": [
+[
+"Muelas del Pan",
+"muelas-del-pan",
+1.4,
+49
+],
+[
+"Villalcampo",
+"villalcampo",
+5.2,
+49
+],
+[
+"Villaseco del Pan",
+"villaseco-del-pan",
+6.7,
+49
+]
+]
+},
+{
+"basin": "Duero",
+"file": "San José",
+"name": "San José",
+"slug": "san-jose",
+"x": -5.2719,
+"y": 41.4011,
+"near": [
+[
+"Castronuño",
+"castronuno",
+1.6,
+47
+],
+[
+"Villafranca de Duero",
+"villafranca-de-duero",
+4.3,
+47
+],
+[
+"San Román de Hornija",
+"san-roman-de-hornija",
+8.9,
+47
+]
+]
+},
+{
+"basin": "Duero",
+"file": "Santa Teresa",
+"name": "Santa Teresa",
+"slug": "santa-teresa",
+"x": -5.5823,
+"y": 40.6291,
+"near": [
+[
+"Pelayos",
+"pelayos",
+2.4,
+37
+],
+[
+"Montejo",
+"montejo",
+3.5,
+37
+],
+[
+"Salvatierra de Tormes",
+"salvatierra-de-tormes",
+4.6,
+37
+]
+]
+},
+{
+"basin": "Duero",
+"file": "Saucelle",
+"name": "Saucelle",
+"slug": "saucelle",
+"x": -6.7757,
+"y": 41.0761,
+"near": [
+[
+"Saucelle",
+"saucelle",
+3.7,
+37
+],
+[
+"Vilvestre",
+"vilvestre",
+5.5,
+37
+],
+[
+"Barruecopardo",
+"barruecopardo",
+9.3,
+37
+]
+]
+},
+{
+"basin": "Duero",
+"file": "Serones",
+"name": "Serones",
+"slug": "serones",
+"x": -4.474,
+"y": 40.6899,
+"near": [
+[
+"Ojos-Albos",
+"ojos-albos",
+4.0,
+5
+],
+[
+"Santa María del Cubillo",
+"santa-maria-del-cubillo",
+5.9,
+5
+],
+[
+"Mediana de Voltoya",
+"mediana-de-voltoya",
+7.6,
+5
+]
+]
+},
+{
+"basin": "Duero",
+"file": "Úzquiza",
+"name": "Úzquiza",
+"slug": "uzquiza",
+"x": -3.347,
+"y": 42.3061,
+"near": [
+[
+"Villasur de Herreros",
+"villasur-de-herreros",
+3.9,
+9
+],
+[
+"Rábanos",
+"rabanos",
+6.6,
+9
+],
+[
+"Valmala",
+"valmala",
+7.5,
+9
+]
+]
+},
+{
+"basin": "Duero",
+"file": "Valparaíso",
+"name": "Valparaíso",
+"slug": "valparaiso",
+"x": -6.2716,
+"y": 41.9929,
+"near": [
+[
+"Rionegro del Puente",
+"rionegro-del-puente",
+3.8,
+49
+],
+[
+"Villardeciervos",
+"villardeciervos",
+5.7,
+49
+],
+[
+"Mombuey",
+"mombuey",
+6.0,
+49
+]
+]
+},
+{
+"basin": "Duero",
+"file": "Vencías, Las",
+"name": "Las Vencías",
+"slug": "las-vencias",
+"x": -3.9647,
+"y": 41.4285,
+"near": [
+[
+"Fuentidueña",
+"fuentiduena",
+1.9,
+40
+],
+[
+"San Miguel de Bernuy",
+"san-miguel-de-bernuy",
+3.5,
+40
+],
+[
+"Calabazas de Fuentidueña",
+"calabazas-de-fuentiduena",
+4.2,
+40
+]
+]
+},
+{
+"basin": "Duero",
+"file": "Villagonzalo",
+"name": "Villagonzalo",
+"slug": "villagonzalo",
+"x": -5.4964,
+"y": 40.8607,
+"near": [
+[
+"Villagonzalo de Tormes",
+"villagonzalo-de-tormes",
+3.5,
+37
+],
+[
+"Alba de Tormes",
+"alba-de-tormes",
+4.1,
+37
+],
+[
+"Terradillos",
+"terradillos",
+4.6,
+37
+]
+]
+},
+{
+"basin": "Duero",
+"file": "Villalcampo",
+"name": "Villalcampo",
+"slug": "villalcampo",
+"x": -6.0807,
+"y": 41.4945,
+"near": [
+[
+"Moral de Sayago",
+"moral-de-sayago",
+3.1,
+49
+],
+[
+"Villalcampo",
+"villalcampo",
+4.3,
+49
+],
+[
+"Moralina",
+"moralina",
+4.8,
+49
+]
+]
+},
+{
+"basin": "Duero",
+"file": "Villameca",
+"name": "Villameca",
+"slug": "villameca",
+"x": -6.0728,
+"y": 42.6487,
+"near": [
+[
+"Quintana del Castillo",
+"quintana-del-castillo",
+2.5,
+24
+],
+[
+"Villamejil",
+"villamejil",
+10.3,
+24
+],
+[
+"Villagatón",
+"villagaton",
+11.0,
+24
+]
+],
+"before": [
+[
+"Oliegos",
+"oliegos"
+]
+]
+},
+{
+"basin": "Tajo",
+"file": "Aceña",
+"name": "Aceña",
+"slug": "acena",
+"x": -4.2219,
+"y": 40.6129,
+"near": [
+[
+"Peguerinos",
+"peguerinos",
+1.9,
+5
+],
+[
+"Santa María de la Alameda",
+"santa-maria-de-la-alameda",
+3.7,
+28
+],
+[
+"San Lorenzo de El Escorial",
+"san-lorenzo-de-el-escorial",
+7.0,
+28
+]
+]
+},
+{
+"basin": "Tajo",
+"file": "Alcántara",
+"name": "Alcántara",
+"slug": "alcantara",
+"x": -6.8673,
+"y": 39.6857,
+"near": [
+[
+"Alcántara",
+"alcantara",
+3.9,
+10
+],
+[
+"Villa del Rey",
+"villa-del-rey",
+4.9,
+10
+],
+[
+"Mata de Alcántara",
+"mata-de-alcantara",
+5.5,
+10
+]
+]
+},
+{
+"basin": "Tajo",
+"file": "Alcorlo",
+"name": "Alcorlo",
+"slug": "alcorlo",
+"x": -3.0252,
+"y": 41.0087,
+"near": [
+[
+"San Andrés del Congosto",
+"san-andres-del-congosto",
+1.0,
+19
+],
+[
+"La Toba",
+"la-toba",
+3.6,
+19
+],
+[
+"Congostrina",
+"congostrina",
+4.7,
+19
+]
+],
+"before": [
+[
+"Alcorlo",
+"alcorlo"
+]
+]
+},
+{
+"basin": "Tajo",
+"file": "Almoguera",
+"name": "Almoguera",
+"slug": "almoguera",
+"x": -2.9581,
+"y": 40.2743,
+"near": [
+[
+"Almoguera",
+"almoguera",
+3.2,
+19
+],
+[
+"Mazuecos",
+"mazuecos",
+4.6,
+19
+],
+[
+"Albares",
+"albares",
+6.0,
+19
+]
+]
+},
+{
+"basin": "Tajo",
+"file": "Atance, El",
+"name": "El Atance",
+"slug": "el-atance",
+"x": -2.7851,
+"y": 41.0755,
+"near": [
+[
+"Santiuste",
+"santiuste",
+2.3,
+19
+],
+[
+"Huérmeces del Cerro",
+"huermeces-del-cerro",
+2.7,
+19
+],
+[
+"Rebollosa de Jadraque",
+"rebollosa-de-jadraque",
+5.1,
+19
+]
+],
+"before": [
+[
+"El Atance",
+"el-atance"
+]
+]
+},
+{
+"basin": "Tajo",
+"file": "Atazar, El",
+"name": "El Atazar",
+"slug": "el-atazar",
+"x": -3.4735,
+"y": 40.9121,
+"near": [
+[
+"El Atazar",
+"el-atazar",
+2.5,
+28
+],
+[
+"Cervera de Buitrago",
+"cervera-de-buitrago",
+4.8,
+28
+],
+[
+"Robledillo de la Jara",
+"robledillo-de-la-jara",
+6.3,
+28
+]
+]
+},
+{
+"basin": "Tajo",
+"file": "Azután",
+"name": "Azután",
+"slug": "azutan",
+"x": -4.9435,
+"y": 39.8499,
+"near": [
+[
+"Las Herencias",
+"las-herencias",
+2.8,
+45
+],
+[
+"Calera y Chozas",
+"calera-y-chozas",
+4.8,
+45
+],
+[
+"Alcaudete de la Jara",
+"alcaudete-de-la-jara",
+9.2,
+45
+]
+]
+},
+{
+"basin": "Tajo",
+"file": "Baños",
+"name": "Baños",
+"slug": "banos",
+"x": -5.8935,
+"y": 40.2827,
+"near": [
+[
+"Hervás",
+"hervas",
+3.0,
+10
+],
+[
+"Aldeanueva del Camino",
+"aldeanueva-del-camino",
+4.1,
+10
+],
+[
+"Gargantilla",
+"gargantilla",
+4.5,
+10
+]
+]
+},
+{
+"basin": "Tajo",
+"file": "Beleña",
+"name": "Beleña",
+"slug": "belena",
+"x": -3.1953,
+"y": 40.9341,
+"near": [
+[
+"La Mierla",
+"la-mierla",
+3.4,
+19
+],
+[
+"Puebla de Beleña",
+"puebla-de-belena",
+5.3,
+19
+],
+[
+"Montarrón",
+"montarron",
+7.2,
+19
+]
+]
+},
+{
+"basin": "Tajo",
+"file": "Bolarque",
+"name": "Bolarque",
+"slug": "bolarque",
+"x": -2.7839,
+"y": 40.4635,
+"near": [
+[
+"Sacedón",
+"sacedon",
+4.7,
+19
+],
+[
+"Auñón",
+"aunon",
+6.0,
+19
+],
+[
+"Alhóndiga",
+"alhondiga",
+7.8,
+19
+]
+]
+},
+{
+"basin": "Tajo",
+"file": "Borbollon",
+"name": "Borbollón",
+"slug": "borbollon",
+"x": -6.5744,
+"y": 40.1279,
+"near": [
+[
+"Santibáñez el Alto",
+"santibanez-el-alto",
+6.8,
+10
+],
+[
+"Villasbuenas de Gata",
+"villasbuenas-de-gata",
+7.2,
+10
+],
+[
+"Calzadilla",
+"calzadilla",
+8.4,
+10
+]
+]
+},
+{
+"basin": "Tajo",
+"file": "Buendía",
+"name": "Buendía",
+"slug": "buendia",
+"x": -2.7239,
+"y": 40.4137,
+"near": [
+[
+"Buendía",
+"buendia",
+5.8,
+16
+],
+[
+"Cañaveruelas",
+"canaveruelas",
+7.5,
+16
+],
+[
+"Sacedón",
+"sacedon",
+7.7,
+19
+]
+],
+"before": [
+[
+"La Isabela",
+"la-isabela"
+],
+[
+"Santa María de Poyos",
+"santa-maria-de-poyos"
+]
+]
+},
+{
+"basin": "Tajo",
+"file": "Burguillo - Puente Nuevo",
+"name": "Burguillo y Puente Nuevo",
+"slug": "burguillo-y-puente-nuevo",
+"x": -4.5339,
+"y": 40.4247,
+"near": [
+[
+"El Tiemblo",
+"el-tiemblo",
+3.0,
+5
+],
+[
+"Cebreros",
+"cebreros",
+6.9,
+5
+],
+[
+"El Barraco",
+"el-barraco",
+11.1,
+5
+]
+]
+},
+{
+"basin": "Tajo",
+"file": "Cáceres - Guadiloba",
+"name": "Guadiloba (Cáceres)",
+"slug": "guadiloba",
+"x": -6.2961,
+"y": 39.4871,
+"near": [
+[
+"Sierra de Fuentes",
+"sierra-de-fuentes",
+5.7,
+10
+],
+[
+"Cáceres",
+"caceres",
+6.8,
+10
+],
+[
+"Torreorgaz",
+"torreorgaz",
+12.4,
+10
+]
+]
+},
+{
+"basin": "Tajo",
+"file": "Castrejón",
+"name": "Castrejón",
+"slug": "castrejon",
+"x": -4.2965,
+"y": 39.8339,
+"near": [
+[
+"La Puebla de Montalbán",
+"la-puebla-de-montalban",
+6.5,
+45
+],
+[
+"Burujón",
+"burujon",
+7.6,
+45
+],
+[
+"Albarreal de Tajo",
+"albarreal-de-tajo",
+9.2,
+45
+]
+]
+},
+{
+"basin": "Tajo",
+"file": "Castro, El",
+"name": "El Castro",
+"slug": "el-castro",
+"x": -3.753,
+"y": 39.8057,
+"near": [
+[
+"Villamuelas",
+"villamuelas",
+2.1,
+45
+],
+[
+"Villasequilla",
+"villasequilla",
+7.9,
+45
+],
+[
+"Almonacid de Toledo",
+"almonacid-de-toledo",
+10.4,
+45
+]
+]
+},
+{
+"basin": "Tajo",
+"file": "Cazalegas",
+"name": "Cazalegas",
+"slug": "cazalegas",
+"x": -4.7064,
+"y": 40.0161,
+"near": [
+[
+"Cazalegas",
+"cazalegas",
+2.5,
+45
+],
+[
+"San Román de los Montes",
+"san-roman-de-los-montes",
+6.3,
+45
+],
+[
+"Cardiel de los Montes",
+"cardiel-de-los-montes",
+6.9,
+45
+]
+]
+},
+{
+"basin": "Tajo",
+"file": "Cedillo",
+"name": "Cedillo",
+"slug": "cedillo",
+"x": -7.5393,
+"y": 39.6653,
+"near": [
+[
+"Cedillo",
+"cedillo",
+3.9,
+10
+],
+[
+"Herrera de Alcántara",
+"herrera-de-alcantara",
+11.9,
+10
+],
+[
+"Santiago de Alcántara",
+"santiago-de-alcantara",
+26.2,
+10
+]
+]
+},
+{
+"basin": "Tajo",
+"file": "Entrepeñas",
+"name": "Entrepeñas",
+"slug": "entrepenas",
+"x": -2.7499,
+"y": 40.4929,
+"near": [
+[
+"Sacedón",
+"sacedon",
+1.8,
+19
+],
+[
+"Auñón",
+"aunon",
+4.5,
+19
+],
+[
+"Alhóndiga",
+"alhondiga",
+7.3,
+19
+]
+]
+},
+{
+"basin": "Tajo",
+"file": "Finisterre",
+"name": "Finisterre",
+"slug": "finisterre",
+"x": -3.6516,
+"y": 39.6513,
+"near": [
+[
+"Turleque",
+"turleque",
+6.4,
+45
+],
+[
+"Villanueva de Bogas",
+"villanueva-de-bogas",
+8.0,
+45
+],
+[
+"Mora",
+"mora",
+11.2,
+45
+]
+]
+},
+{
+"basin": "Tajo",
+"file": "Gabriel y Galán",
+"name": "Gabriel y Galán",
+"slug": "gabriel-y-galan",
+"x": -6.1328,
+"y": 40.2243,
+"near": [
+[
+"Guijo de Granadilla",
+"guijo-de-granadilla",
+4.4,
+10
+],
+[
+"Ahigal",
+"ahigal",
+6.1,
+10
+],
+[
+"Zarza de Granadilla",
+"zarza-de-granadilla",
+7.2,
+10
+]
+],
+"before": [
+[
+"Granadilla",
+"granadilla"
+]
+]
+},
+{
+"basin": "Tajo",
+"file": "Guajaraz",
+"name": "Guajaraz",
+"slug": "guajaraz",
+"x": -4.0877,
+"y": 39.7991,
+"near": [
+[
+"Argés",
+"arges",
+2.6,
+45
+],
+[
+"Layos",
+"layos",
+3.1,
+45
+],
+[
+"Guadamur",
+"guadamur",
+5.3,
+45
+]
+]
+},
+{
+"basin": "Tajo",
+"file": "Guijo de Granadilla",
+"name": "Guijo de Granadilla",
+"slug": "guijo-de-granadilla",
+"x": -6.133,
+"y": 40.2005,
+"near": [
+[
+"Guijo de Granadilla",
+"guijo-de-granadilla",
+2.8,
+10
+],
+[
+"Ahigal",
+"ahigal",
+4.9,
+10
+],
+[
+"Zarza de Granadilla",
+"zarza-de-granadilla",
+8.0,
+10
+]
+]
+},
+{
+"basin": "Tajo",
+"file": "Jarosa, La",
+"name": "La Jarosa",
+"slug": "la-jarosa",
+"x": -4.1176,
+"y": 40.6651,
+"near": [
+[
+"Guadarrama",
+"guadarrama",
+2.7,
+28
+],
+[
+"Los Molinos",
+"los-molinos",
+6.3,
+28
+],
+[
+"Alpedrete",
+"alpedrete",
+7.7,
+28
+]
+]
+},
+{
+"basin": "Tajo",
+"file": "Jerte - Plasencia",
+"name": "Jerte (Plasencia)",
+"slug": "jerte",
+"x": -6.0422,
+"y": 40.0599,
+"near": [
+[
+"Plasencia",
+"plasencia",
+5.1,
+10
+],
+[
+"Oliva de Plasencia",
+"oliva-de-plasencia",
+7.0,
+10
+],
+[
+"Villar de Plasencia",
+"villar-de-plasencia",
+8.8,
+10
+]
+]
+},
+{
+"basin": "Tajo",
+"file": "Molino de Chincha",
+"name": "Molino de Chincha",
+"slug": "molino-de-chincha",
+"x": -2.1779,
+"y": 40.5521,
+"near": [
+[
+"Cañizares",
+"canizares",
+3.8,
+16
+],
+[
+"Carrascosa",
+"carrascosa",
+4.5,
+16
+],
+[
+"Fuertescusa",
+"fuertescusa",
+8.4,
+16
+]
+]
+},
+{
+"basin": "Tajo",
+"file": "Navacerrada",
+"name": "Navacerrada",
+"slug": "navacerrada",
+"x": -4.0053,
+"y": 40.7151,
+"near": [
+[
+"Becerril de la Sierra",
+"becerril-de-la-sierra",
+1.3,
+28
+],
+[
+"Navacerrada",
+"navacerrada",
+1.7,
+28
+],
+[
+"Collado Mediano",
+"collado-mediano",
+3.1,
+28
+]
+]
+},
+{
+"basin": "Tajo",
+"file": "Navalcán",
+"name": "Navalcán",
+"slug": "navalcan",
+"x": -5.1415,
+"y": 40.0471,
+"near": [
+[
+"Navalcán",
+"navalcan",
+4.7,
+45
+],
+[
+"Parrillas",
+"parrillas",
+6.8,
+45
+],
+[
+"Torralba de Oropesa",
+"torralba-de-oropesa",
+12.6,
+45
+]
+]
+},
+{
+"basin": "Tajo",
+"file": "Navamuño",
+"name": "Navamuño",
+"slug": "navamuno",
+"x": -5.7748,
+"y": 40.3477,
+"near": [
+[
+"Candelario",
+"candelario",
+3.5,
+37
+],
+[
+"Béjar",
+"bejar",
+4.4,
+37
+],
+[
+"Cantagallo",
+"cantagallo",
+4.6,
+37
+]
+]
+},
+{
+"basin": "Tajo",
+"file": "Pálmaces",
+"name": "Pálmaces",
+"slug": "palmaces",
+"x": -2.94,
+"y": 41.0505,
+"near": [
+[
+"Pálmaces de Jadraque",
+"palmaces-de-jadraque",
+2.6,
+19
+],
+[
+"Pinilla de Jadraque",
+"pinilla-de-jadraque",
+3.4,
+19
+],
+[
+"Congostrina",
+"congostrina",
+4.0,
+19
+]
+]
+},
+{
+"basin": "Tajo",
+"file": "Pardo, El",
+"name": "El Pardo",
+"slug": "el-pardo",
+"x": -3.7893,
+"y": 40.5389,
+"near": [
+[
+"Las Rozas de Madrid",
+"las-rozas-de-madrid",
+8.6,
+28
+],
+[
+"Tres Cantos",
+"tres-cantos",
+9.4,
+28
+],
+[
+"Majadahonda",
+"majadahonda",
+10.2,
+28
+]
+]
+},
+{
+"basin": "Tajo",
+"file": "Picadas",
+"name": "Picadas",
+"slug": "picadas",
+"x": -4.2493,
+"y": 40.3335,
+"near": [
+[
+"Aldea del Fresno",
+"aldea-del-fresno",
+4.3,
+28
+],
+[
+"Navas del Rey",
+"navas-del-rey",
+5.9,
+28
+],
+[
+"Chapinería",
+"chapineria",
+5.9,
+28
+]
+]
+},
+{
+"basin": "Tajo",
+"file": "Pinilla",
+"name": "Pinilla",
+"slug": "pinilla",
+"x": -3.7741,
+"y": 40.9451,
+"near": [
+[
+"Lozoya",
+"lozoya",
+1.6,
+28
+],
+[
+"Pinilla del Valle",
+"pinilla-del-valle",
+4.4,
+28
+],
+[
+"Canencia",
+"canencia",
+5.0,
+28
+]
+]
+},
+{
+"basin": "Tajo",
+"file": "Portaje",
+"name": "Portaje",
+"slug": "portaje",
+"x": -6.5426,
+"y": 39.8903,
+"near": [
+[
+"Portaje",
+"portaje",
+3.5,
+10
+],
+[
+"Torrejoncillo",
+"torrejoncillo",
+6.6,
+10
+],
+[
+"Pescueza",
+"pescueza",
+9.3,
+10
+]
+]
+},
+{
+"basin": "Tajo",
+"file": "Portiña, La",
+"name": "La Portiña",
+"slug": "la-portina",
+"x": -4.841,
+"y": 39.9975,
+"near": [
+[
+"Segurilla",
+"segurilla",
+3.4,
+45
+],
+[
+"Mejorada",
+"mejorada",
+3.9,
+45
+],
+[
+"Talavera de la Reina",
+"talavera-de-la-reina",
+4.1,
+45
+]
+]
+},
+{
+"basin": "Tajo",
+"file": "Puentes Viejas",
+"name": "Puentes Viejas",
+"slug": "puentes-viejas",
+"x": -3.5716,
+"y": 40.9933,
+"near": [
+[
+"Puentes Viejas",
+"puentes-viejas",
+3.4,
+28
+],
+[
+"Berzosa del Lozoya",
+"berzosa-del-lozoya",
+4.5,
+28
+],
+[
+"Piñuécar-Gandullas",
+"pinuecar-gandullas",
+5.0,
+28
+]
+]
+},
+{
+"basin": "Tajo",
+"file": "Riosequillo",
+"name": "Riosequillo",
+"slug": "riosequillo",
+"x": -3.6488,
+"y": 40.9847,
+"near": [
+[
+"Buitrago del Lozoya",
+"buitrago-del-lozoya",
+1.5,
+28
+],
+[
+"Villavieja del Lozoya",
+"villavieja-del-lozoya",
+3.0,
+28
+],
+[
+"Gascones",
+"gascones",
+3.7,
+28
+]
+]
+},
+{
+"basin": "Tajo",
+"file": "Rivera de Gata",
+"name": "Rivera de Gata",
+"slug": "rivera-de-gata",
+"x": -6.6331,
+"y": 40.1349,
+"near": [
+[
+"Perales del Puerto",
+"perales-del-puerto",
+4.7,
+10
+],
+[
+"Villasbuenas de Gata",
+"villasbuenas-de-gata",
+4.9,
+10
+],
+[
+"Moraleja",
+"moraleja",
+8.0,
+10
+]
+]
+},
+{
+"basin": "Tajo",
+"file": "Rosarito",
+"name": "Rosarito",
+"slug": "rosarito",
+"x": -5.3238,
+"y": 40.1101,
+"near": [
+[
+"Madrigal de la Vera",
+"madrigal-de-la-vera",
+5.6,
+10
+],
+[
+"Pueblonuevo de Miramontes",
+"pueblonuevo-de-miramontes",
+7.3,
+10
+],
+[
+"Candeleda",
+"candeleda",
+8.3,
+5
+]
+]
+},
+{
+"basin": "Tajo",
+"file": "Salor",
+"name": "Salor",
+"slug": "salor",
+"x": -6.3047,
+"y": 39.3643,
+"near": [
+[
+"Torreorgaz",
+"torreorgaz",
+5.2,
+10
+],
+[
+"Torrequemada",
+"torrequemada",
+7.2,
+10
+],
+[
+"Aldea del Cano",
+"aldea-del-cano",
+8.5,
+10
+]
+]
+},
+{
+"basin": "Tajo",
+"file": "San Juan",
+"name": "San Juan",
+"slug": "san-juan",
+"x": -4.312,
+"y": 40.3729,
+"near": [
+[
+"Pelayos de la Presa",
+"pelayos-de-la-presa",
+2.4,
+28
+],
+[
+"Navas del Rey",
+"navas-del-rey",
+5.4,
+28
+],
+[
+"San Martín de Valdeiglesias",
+"san-martin-de-valdeiglesias",
+7.5,
+28
+]
+]
+},
+{
+"basin": "Tajo",
+"file": "Santillana",
+"name": "Santillana",
+"slug": "santillana",
+"x": -3.8177,
+"y": 40.7065,
+"near": [
+[
+"Manzanares el Real",
+"manzanares-el-real",
+4.7,
+28
+],
+[
+"Soto del Real",
+"soto-del-real",
+6.0,
+28
+],
+[
+"Colmenar Viejo",
+"colmenar-viejo",
+6.4,
+28
+]
+]
+},
+{
+"basin": "Tajo",
+"file": "Tajera, La",
+"name": "La Tajera",
+"slug": "la-tajera",
+"x": -2.6173,
+"y": 40.8393,
+"near": [
+[
+"El Sotillo",
+"el-sotillo",
+4.8,
+19
+],
+[
+"Las Inviernas",
+"las-inviernas",
+5.7,
+19
+],
+[
+"Cifuentes",
+"cifuentes",
+6.3,
+19
+]
+]
+},
+{
+"basin": "Tajo",
+"file": "Torcón",
+"name": "Torcón",
+"slug": "torcon",
+"x": -4.3856,
+"y": 39.6249,
+"near": [
+[
+"Navahermosa",
+"navahermosa",
+7.3,
+45
+],
+[
+"San Martín de Montalbán",
+"san-martin-de-montalban",
+8.7,
+45
+],
+[
+"Menasalbas",
+"menasalbas",
+8.8,
+45
+]
+]
+},
+{
+"basin": "Tajo",
+"file": "Torrejón (Tajo - Tietar)",
+"name": "Torrejón (Tajo y Tiétar)",
+"slug": "torrejon",
+"x": -5.9878,
+"y": 39.8331,
+"near": [
+[
+"Torrejón el Rubio",
+"torrejon-el-rubio",
+7.3,
+10
+],
+[
+"Serradilla",
+"serradilla",
+13.1,
+10
+],
+[
+"Serrejón",
+"serrejon",
+15.9,
+10
+]
+]
+},
+{
+"basin": "Tajo",
+"file": "Vado, El",
+"name": "El Vado",
+"slug": "el-vado",
+"x": -3.3008,
+"y": 41.0037,
+"near": [
+[
+"Retiendas",
+"retiendas",
+4.2,
+19
+],
+[
+"Tamajón",
+"tamajon",
+4.4,
+19
+],
+[
+"Valdesotos",
+"valdesotos",
+5.6,
+19
+]
+],
+"before": [
+[
+"El Vado",
+"el-vado"
+]
+]
+},
+{
+"basin": "Tajo",
+"file": "Valdecañas",
+"name": "Valdecañas",
+"slug": "valdecanas",
+"x": -5.4837,
+"y": 39.8085,
+"near": [
+[
+"Bohonal de Ibor",
+"bohonal-de-ibor",
+2.7,
+10
+],
+[
+"Valdehúncar",
+"valdehuncar",
+4.6,
+10
+],
+[
+"Peraleda de la Mata",
+"peraleda-de-la-mata",
+5.3,
+10
+]
+],
+"before": [
+[
+"Talavera la Vieja",
+"talavera-la-vieja"
+]
+]
+},
+{
+"basin": "Tajo",
+"file": "Valdeobispo",
+"name": "Valdeobispo",
+"slug": "valdeobispo",
+"x": -6.1783,
+"y": 40.1519,
+"near": [
+[
+"Ahigal",
+"ahigal",
+4.2,
+10
+],
+[
+"Guijo de Granadilla",
+"guijo-de-granadilla",
+4.7,
+10
+],
+[
+"Santibáñez el Bajo",
+"santibanez-el-bajo",
+4.8,
+10
+]
+]
+},
+{
+"basin": "Tajo",
+"file": "Valmayor",
+"name": "Valmayor",
+"slug": "valmayor",
+"x": -4.0568,
+"y": 40.5421,
+"near": [
+[
+"Colmenarejo",
+"colmenarejo",
+3.9,
+28
+],
+[
+"Valdemorillo",
+"valdemorillo",
+4.6,
+28
+],
+[
+"Galapagar",
+"galapagar",
+6.0,
+28
+]
+]
+},
+{
+"basin": "Tajo",
+"file": "Vellón,El-(Pedrezuela)",
+"name": "El Vellón (Pedrezuela)",
+"slug": "el-vellon",
+"x": -3.6245,
+"y": 40.7565,
+"near": [
+[
+"Pedrezuela",
+"pedrezuela",
+2.4,
+28
+],
+[
+"El Vellón",
+"el-vellon",
+3.8,
+28
+],
+[
+"El Molar",
+"el-molar-madrid",
+4.0,
+28
+]
+]
+},
+{
+"basin": "Tajo",
+"file": "Villar, El",
+"name": "El Villar",
+"slug": "el-villar",
+"x": -3.563,
+"y": 40.9477,
+"near": [
+[
+"Puentes Viejas",
+"puentes-viejas",
+2.6,
+28
+],
+[
+"Robledillo de la Jara",
+"robledillo-de-la-jara",
+3.2,
+28
+],
+[
+"Cervera de Buitrago",
+"cervera-de-buitrago",
+4.1,
+28
+]
+]
+},
+{
+"basin": "Guadiana",
+"file": "Aguijón, El",
+"name": "El Aguijón",
+"slug": "el-aguijon",
+"x": -6.9199,
+"y": 38.4739,
+"near": [
+[
+"Higuera de Vargas",
+"higuera-de-vargas",
+5.8,
+6
+],
+[
+"Barcarrota",
+"barcarrota",
+7.9,
+6
+],
+[
+"Táliga",
+"taliga",
+10.2,
+6
+]
+]
+},
+{
+"basin": "Guadiana",
+"file": "Alange",
+"name": "Alange",
+"slug": "alange",
+"x": -6.2698,
+"y": 38.7857,
+"near": [
+[
+"Alange",
+"alange",
+2.0,
+6
+],
+[
+"La Zarza",
+"la-zarza-badajoz",
+5.8,
+6
+],
+[
+"Don Álvaro",
+"don-alvaro",
+6.9,
+6
+]
+]
+},
+{
+"basin": "Guadiana",
+"file": "Alcollarín",
+"name": "Alcollarín",
+"slug": "alcollarin",
+"x": -5.7574,
+"y": 39.2568,
+"near": [
+[
+"Alcollarín",
+"alcollarin",
+2.2,
+10
+],
+[
+"Abertura",
+"abertura",
+5.1,
+10
+],
+[
+"Zorita",
+"zorita",
+5.9,
+10
+]
+]
+},
+{
+"basin": "Guadiana",
+"file": "Andévalo",
+"name": "Andévalo",
+"slug": "andevalo",
+"x": -7.3965,
+"y": 37.6209,
+"near": [
+[
+"El Granado",
+"el-granado",
+11.3,
+21
+],
+[
+"Puebla de Guzmán",
+"puebla-de-guzman",
+13.0,
+21
+],
+[
+"Paymogo",
+"paymogo",
+14.1,
+21
+]
+]
+},
+{
+"basin": "Guadiana",
+"file": "Boquerón",
+"name": "Boquerón",
+"slug": "boqueron",
+"x": -6.4173,
+"y": 39.1509,
+"near": [
+[
+"Cordobilla de Lácara",
+"cordobilla-de-lacara",
+1.7,
+6
+],
+[
+"Carmonita",
+"carmonita",
+6.8,
+6
+],
+[
+"La Nava de Santiago",
+"la-nava-de-santiago",
+12.4,
+6
+]
+]
+},
+{
+"basin": "Guadiana",
+"file": "Brovales",
+"name": "Brovales",
+"slug": "brovales",
+"x": -6.6961,
+"y": 38.3465,
+"near": [
+[
+"Jerez de los Caballeros",
+"jerez-de-los-caballeros",
+7.1,
+6
+],
+[
+"Valle de Santa Ana",
+"valle-de-santa-ana",
+8.4,
+6
+],
+[
+"Burguillos del Cerro",
+"burguillos-del-cerro",
+9.9,
+6
+]
+]
+},
+{
+"basin": "Guadiana",
+"file": "Búrdalo",
+"name": "Búrdalo",
+"slug": "burdalo",
+"x": -5.9561,
+"y": 39.2012,
+"near": [
+[
+"Miajadas",
+"miajadas",
+6.9,
+10
+],
+[
+"Escurial",
+"escurial",
+7.1,
+10
+],
+[
+"Robledillo de Trujillo",
+"robledillo-de-trujillo",
+7.8,
+10
+]
+]
+},
+{
+"basin": "Guadiana",
+"file": "Canchales",
+"name": "Canchales",
+"slug": "canchales",
+"x": -6.5227,
+"y": 38.9653,
+"near": [
+[
+"La Garrovilla",
+"la-garrovilla",
+6.3,
+6
+],
+[
+"Torremayor",
+"torremayor",
+7.3,
+6
+],
+[
+"Esparragalejo",
+"esparragalejo",
+8.1,
+6
+]
+]
+},
+{
+"basin": "Guadiana",
+"file": "Cancho del Fresno",
+"name": "Cancho del Fresno",
+"slug": "cancho-del-fresno",
+"x": -5.3904,
+"y": 39.3929,
+"near": [
+[
+"Cañamero",
+"canamero",
+1.6,
+10
+],
+[
+"Berzocana",
+"berzocana",
+7.8,
+10
+],
+[
+"Guadalupe",
+"guadalupe",
+8.6,
+10
+]
+]
+},
+{
+"basin": "Guadiana",
+"file": "Chanza",
+"name": "Chanza",
+"slug": "chanza",
+"x": -7.5058,
+"y": 37.5661,
+"near": [
+[
+"El Granado",
+"el-granado",
+9.3,
+21
+],
+[
+"Sanlúcar de Guadiana",
+"sanlucar-de-guadiana",
+11.0,
+21
+],
+[
+"El Almendro",
+"el-almendro",
+21.8,
+21
+]
+]
+},
+{
+"basin": "Guadiana",
+"file": "Cijara",
+"name": "Cijara",
+"slug": "cijara",
+"x": -4.8691,
+"y": 39.3245,
+"near": [
+[
+"Helechosa de los Montes",
+"helechosa-de-los-montes",
+3.6,
+6
+],
+[
+"Villarta de los Montes",
+"villarta-de-los-montes",
+14.0,
+6
+],
+[
+"Anchuras",
+"anchuras",
+17.5,
+13
+]
+]
+},
+{
+"basin": "Guadiana",
+"file": "Cornalbo",
+"name": "Cornalvo",
+"slug": "cornalvo",
+"x": -6.19,
+"y": 38.9891,
+"near": [
+[
+"San Pedro de Mérida",
+"san-pedro-de-merida",
+4.4,
+6
+],
+[
+"Trujillanos",
+"trujillanos",
+7.1,
+6
+],
+[
+"Mirandilla",
+"mirandilla",
+8.8,
+6
+]
+]
+},
+{
+"basin": "Guadiana",
+"file": "Cubilar",
+"name": "Cubilar",
+"slug": "cubilar",
+"x": -5.471,
+"y": 39.2383,
+"near": [
+[
+"Logrosán",
+"logrosan",
+10.8,
+10
+],
+[
+"Navalvillar de Pela",
+"navalvillar-de-pela",
+16.4,
+6
+],
+[
+"Cañamero",
+"canamero",
+17.2,
+10
+]
+]
+},
+{
+"basin": "Guadiana",
+"file": "El Vicario",
+"name": "El Vicario",
+"slug": "el-vicario",
+"x": -3.9301,
+"y": 39.0619,
+"near": [
+[
+"Fernán Caballero",
+"fernan-caballero",
+7.2,
+13
+],
+[
+"Ciudad Real",
+"ciudad-real",
+8.4,
+13
+],
+[
+"Carrión de Calatrava",
+"carrion-de-calatrava",
+10.9,
+13
+]
+]
+},
+{
+"basin": "Guadiana",
+"file": "García de Sola",
+"name": "García de Sola",
+"slug": "garcia-de-sola",
+"x": -5.1518,
+"y": 39.2045,
+"near": [
+[
+"Valdecaballeros",
+"valdecaballeros",
+5.7,
+6
+],
+[
+"Herrera del Duque",
+"herrera-del-duque",
+9.7,
+6
+],
+[
+"Castilblanco",
+"castilblanco",
+10.4,
+6
+]
+]
+},
+{
+"basin": "Guadiana",
+"file": "Gargáligas",
+"name": "Gargáligas",
+"slug": "gargaligas",
+"x": -5.3619,
+"y": 39.1915,
+"near": [
+[
+"Casas de Don Pedro",
+"casas-de-don-pedro",
+10.0,
+6
+],
+[
+"Navalvillar de Pela",
+"navalvillar-de-pela",
+14.4,
+6
+],
+[
+"Valdecaballeros",
+"valdecaballeros",
+15.7,
+6
+]
+]
+},
+{
+"basin": "Guadiana",
+"file": "Gasset",
+"name": "Gasset",
+"slug": "gasset",
+"x": -3.9386,
+"y": 39.1303,
+"near": [
+[
+"Fernán Caballero",
+"fernan-caballero",
+3.4,
+13
+],
+[
+"Malagón",
+"malagon",
+8.6,
+13
+],
+[
+"Picón",
+"picon",
+13.8,
+13
+]
+]
+},
+{
+"basin": "Guadiana",
+"file": "Horno Tejero",
+"name": "Horno Tejero",
+"slug": "horno-tejero",
+"x": -6.4329,
+"y": 39.1537,
+"near": [
+[
+"Cordobilla de Lácara",
+"cordobilla-de-lacara",
+0.7,
+6
+],
+[
+"Carmonita",
+"carmonita",
+8.1,
+6
+],
+[
+"La Nava de Santiago",
+"la-nava-de-santiago",
+11.9,
+6
+]
+]
+},
+{
+"basin": "Guadiana",
+"file": "La Cabezuela",
+"name": "La Cabezuela",
+"slug": "la-cabezuela",
+"x": -3.385,
+"y": 38.7628,
+"near": [
+[
+"Valdepeñas",
+"valdepenas",
+0.0,
+13
+],
+[
+"Torrenueva",
+"torrenueva",
+13.7,
+13
+],
+[
+"Santa Cruz de Mudela",
+"santa-cruz-de-mudela",
+15.2,
+13
+]
+],
+"beside": 1
+},
+{
+"basin": "Guadiana",
+"file": "La Colada",
+"name": "La Colada",
+"slug": "la-colada",
+"x": -5.0153,
+"y": 38.5513,
+"near": [
+[
+"El Viso",
+"el-viso",
+9.1,
+14
+],
+[
+"Santa Eufemia",
+"santa-eufemia",
+10.9,
+14
+],
+[
+"Villaralto",
+"villaralto",
+11.1,
+14
+]
+]
+},
+{
+"basin": "Guadiana",
+"file": "La Serena",
+"name": "La Serena",
+"slug": "la-serena",
+"x": -5.4093,
+"y": 38.9097,
+"near": [
+[
+"Esparragosa de Lares",
+"esparragosa-de-lares",
+14.0,
+6
+],
+[
+"Orellana la Vieja",
+"orellana-la-vieja",
+15.4,
+6
+],
+[
+"Orellana de la Sierra",
+"orellana-de-la-sierra",
+15.6,
+6
+]
+]
+},
+{
+"basin": "Guadiana",
+"file": "Llerena",
+"name": "Llerena",
+"slug": "llerena",
+"x": -5.9105,
+"y": 38.3048,
+"near": [
+[
+"Ahillones",
+"ahillones",
+6.4,
+6
+],
+[
+"Berlanga",
+"berlanga",
+7.5,
+6
+],
+[
+"Maguilla",
+"maguilla",
+9.3,
+6
+]
+]
+},
+{
+"basin": "Guadiana",
+"file": "Los Molinos",
+"name": "Los Molinos",
+"slug": "los-molinos",
+"x": -6.0695,
+"y": 38.5535,
+"near": [
+[
+"Hornachos",
+"hornachos",
+0.0,
+6
+],
+[
+"Puebla del Prior",
+"puebla-del-prior",
+11.1,
+6
+],
+[
+"Llera",
+"llera",
+11.9,
+6
+]
+],
+"beside": 1
+},
+{
+"basin": "Guadiana",
+"file": "Montijo",
+"name": "Montijo",
+"slug": "montijo",
+"x": -6.4279,
+"y": 38.9247,
+"near": [
+[
+"Esparragalejo",
+"esparragalejo",
+2.2,
+6
+],
+[
+"La Garrovilla",
+"la-garrovilla",
+4.3,
+6
+],
+[
+"Calamonte",
+"calamonte",
+5.4,
+6
+]
+]
+},
+{
+"basin": "Guadiana",
+"file": "Nogales",
+"name": "Nogales",
+"slug": "nogales",
+"x": -6.7359,
+"y": 38.5635,
+"near": [
+[
+"Nogales",
+"nogales",
+2.9,
+6
+],
+[
+"La Morera",
+"la-morera",
+7.5,
+6
+],
+[
+"Salvaleón",
+"salvaleon",
+7.5,
+6
+]
+]
+},
+{
+"basin": "Guadiana",
+"file": "Orellana",
+"name": "Orellana",
+"slug": "orellana",
+"x": -5.4095,
+"y": 39.0187,
+"near": [
+[
+"Orellana de la Sierra",
+"orellana-de-la-sierra",
+7.8,
+6
+],
+[
+"Navalvillar de Pela",
+"navalvillar-de-pela",
+9.5,
+6
+],
+[
+"Orellana la Vieja",
+"orellana-la-vieja",
+11.1,
+6
+]
+]
+},
+{
+"basin": "Guadiana",
+"file": "Peñarroya",
+"name": "Peñarroya",
+"slug": "penarroya",
+"x": -3.0064,
+"y": 39.0601,
+"near": [
+[
+"Argamasilla de Alba",
+"argamasilla-de-alba",
+10.7,
+13
+],
+[
+"Tomelloso",
+"tomelloso",
+10.9,
+13
+],
+[
+"Ruidera",
+"ruidera",
+14.1,
+13
+]
+]
+},
+{
+"basin": "Guadiana",
+"file": "Piedra Aguda",
+"name": "Piedra Aguda",
+"slug": "piedra-aguda",
+"x": -7.0219,
+"y": 38.6867,
+"near": [
+[
+"Valverde de Leganés",
+"valverde-de-leganes",
+4.1,
+6
+],
+[
+"Olivenza",
+"olivenza",
+6.6,
+6
+],
+[
+"La Albuera",
+"la-albuera",
+17.5,
+6
+]
+]
+},
+{
+"basin": "Guadiana",
+"file": "Proserpina",
+"name": "Proserpina",
+"slug": "proserpina",
+"x": -6.3659,
+"y": 38.9703,
+"near": [
+[
+"El Carrascalejo",
+"el-carrascalejo",
+6.3,
+6
+],
+[
+"Mérida",
+"merida",
+6.3,
+6
+],
+[
+"Esparragalejo",
+"esparragalejo",
+6.6,
+6
+]
+]
+},
+{
+"basin": "Guadiana",
+"file": "Pto. Vallehermoso",
+"name": "Puerto de Vallehermoso",
+"slug": "puerto-de-vallehermoso",
+"x": -3.1681,
+"y": 38.8677,
+"near": [
+[
+"San Carlos del Valle",
+"san-carlos-del-valle",
+6.9,
+13
+],
+[
+"La Solana",
+"la-solana",
+10.2,
+13
+],
+[
+"Alhambra",
+"alhambra",
+10.5,
+13
+]
+]
+},
+{
+"basin": "Guadiana",
+"file": "Ruecas",
+"name": "Ruecas",
+"slug": "ruecas",
+"x": -5.4953,
+"y": 39.2681,
+"near": [
+[
+"Logrosán",
+"logrosan",
+7.4,
+10
+],
+[
+"Cañamero",
+"canamero",
+15.3,
+10
+],
+[
+"Zorita",
+"zorita",
+17.7,
+10
+]
+]
+},
+{
+"basin": "Guadiana",
+"file": "Sierra Brava",
+"name": "Sierra Brava",
+"slug": "sierra-brava",
+"x": -5.6446,
+"y": 39.1949,
+"near": [
+[
+"Madrigalejo",
+"madrigalejo",
+6.5,
+10
+],
+[
+"Alcollarín",
+"alcollarin",
+9.8,
+10
+],
+[
+"Campo Lugar",
+"campo-lugar",
+11.0,
+10
+]
+]
+},
+{
+"basin": "Guadiana",
+"file": "Tentudia",
+"name": "Tentudia",
+"slug": "tentudia",
+"x": -6.3166,
+"y": 38.0943,
+"near": [
+[
+"Calera de León",
+"calera-de-leon",
+2.1,
+6
+],
+[
+"Monesterio",
+"monesterio",
+3.9,
+6
+],
+[
+"Cabeza la Vaca",
+"cabeza-la-vaca",
+9.2,
+6
+]
+]
+},
+{
+"basin": "Guadiana",
+"file": "Torre de Abrahán",
+"name": "Torre de Abraham",
+"slug": "torre-de-abraham",
+"x": -4.2538,
+"y": 39.3695,
+"near": [
+[
+"El Robledo",
+"el-robledo",
+16.9,
+13
+],
+[
+"Retuerta del Bullaque",
+"retuerta-del-bullaque",
+17.1,
+13
+],
+[
+"Los Cortijos",
+"los-cortijos",
+19.3,
+13
+]
+]
+},
+{
+"basin": "Guadiana",
+"file": "Valuengo",
+"name": "Valuengo",
+"slug": "valuengo",
+"x": -6.6516,
+"y": 38.3101,
+"near": [
+[
+"Burguillos del Cerro",
+"burguillos-del-cerro",
+9.4,
+6
+],
+[
+"Valverde de Burguillos",
+"valverde-de-burguillos",
+10.2,
+6
+],
+[
+"Jerez de los Caballeros",
+"jerez-de-los-caballeros",
+10.5,
+6
+]
+]
+},
+{
+"basin": "Guadiana",
+"file": "Vega del Jabalón",
+"name": "Vega del Jabalón",
+"slug": "vega-del-jabalon",
+"x": -3.7864,
+"y": 38.7617,
+"near": [
+[
+"Aldea del Rey",
+"aldea-del-rey",
+5.3,
+13
+],
+[
+"Granátula de Calatrava",
+"granatula-de-calatrava",
+5.4,
+13
+],
+[
+"Calzada de Calatrava",
+"calzada-de-calatrava",
+6.7,
+13
+]
+]
+},
+{
+"basin": "Guadiana",
+"file": "Villalba de los Barros",
+"name": "Villalba de los Barros",
+"slug": "villalba-de-los-barros",
+"x": -6.4999,
+"y": 38.5709,
+"near": [
+[
+"Villalba de los Barros",
+"villalba-de-los-barros",
+4.7,
+6
+],
+[
+"Fuente del Maestre",
+"fuente-del-maestre",
+6.8,
+6
+],
+[
+"Aceuchal",
+"aceuchal",
+8.5,
+6
+]
+]
+},
+{
+"basin": "Guadiana",
+"file": "Villar del Rey",
+"name": "Villar del Rey",
+"slug": "villar-del-rey",
+"x": -6.8476,
+"y": 39.1316,
+"near": [
+[
+"Villar del Rey",
+"villar-del-rey",
+0.0,
+6
+],
+[
+"La Roca de la Sierra",
+"la-roca-de-la-sierra",
+14.0,
+6
+],
+[
+"Alburquerque",
+"alburquerque",
+16.5,
+6
+]
+],
+"beside": 1
+},
+{
+"basin": "Guadiana",
+"file": "Zújar",
+"name": "Zújar",
+"slug": "zujar",
+"x": -5.4778,
+"y": 38.9183,
+"near": [
+[
+"Orellana la Vieja",
+"orellana-la-vieja",
+11.0,
+6
+],
+[
+"Orellana de la Sierra",
+"orellana-de-la-sierra",
+12.7,
+6
+],
+[
+"Campanario",
+"campanario",
+13.8,
+6
+]
+]
+},
+{
+"basin": "Guadalquivir",
+"file": "Agrio (Aznalcollar)",
+"name": "Agrio (Aznalcóllar)",
+"slug": "agrio",
+"x": -6.2904,
+"y": 37.5353,
+"near": [
+[
+"Aznalcóllar",
+"aznalcollar",
+2.5,
+41
+],
+[
+"Gerena",
+"gerena",
+11.9,
+41
+],
+[
+"El Garrobo",
+"el-garrobo",
+14.4,
+41
+]
+]
+},
+{
+"basin": "Guadalquivir",
+"file": "Aguascebas",
+"name": "Aguascebas",
+"slug": "aguascebas",
+"x": -2.9519,
+"y": 38.0439,
+"near": [
+[
+"Chilluévar",
+"chilluevar",
+8.4,
+23
+],
+[
+"Santo Tomé",
+"santo-tome",
+13.3,
+23
+],
+[
+"Villacarrillo",
+"villacarrillo",
+14.0,
+23
+]
+]
+},
+{
+"basin": "Guadalquivir",
+"file": "Aracena",
+"name": "Aracena",
+"slug": "aracena",
+"x": -6.4616,
+"y": 37.9257,
+"near": [
+[
+"Puerto Moral",
+"puerto-moral",
+4.1,
+21
+],
+[
+"Corteconcepción",
+"corteconcepcion",
+5.2,
+21
+],
+[
+"Aracena",
+"aracena",
+9.9,
+21
+]
+]
+},
+{
+"basin": "Guadalquivir",
+"file": "Arenoso",
+"name": "Arenoso",
+"slug": "arenoso",
+"x": -4.3825,
+"y": 38.0232,
+"near": [
+[
+"Montoro",
+"montoro",
+0.0,
+14
+],
+[
+"Pedro Abad",
+"pedro-abad",
+9.1,
+14
+],
+[
+"Villa del Río",
+"villa-del-rio",
+9.2,
+14
+]
+],
+"beside": 1
+},
+{
+"basin": "Guadalquivir",
+"file": "Bembézar",
+"name": "Bembézar",
+"slug": "bembezar",
+"x": -5.21,
+"y": 37.9033,
+"near": [
+[
+"Hornachuelos",
+"hornachuelos",
+8.6,
+14
+],
+[
+"Posadas",
+"posadas",
+14.3,
+14
+],
+[
+"Almodóvar del Río",
+"almodovar-del-rio",
+19.7,
+14
+]
+]
+},
+{
+"basin": "Guadalquivir",
+"file": "Bermejales",
+"name": "Bermejales",
+"slug": "bermejales",
+"x": -3.8933,
+"y": 36.9961,
+"near": [
+[
+"Arenas del Rey",
+"arenas-del-rey",
+4.2,
+18
+],
+[
+"Fornes",
+"fornes",
+5.7,
+18
+],
+[
+"Agrón",
+"agron",
+6.8,
+18
+]
+]
+},
+{
+"basin": "Guadalquivir",
+"file": "Bolera, La",
+"name": "La Bolera",
+"slug": "la-bolera",
+"x": -2.9034,
+"y": 37.7625,
+"near": [
+[
+"Pozo Alcón",
+"pozo-alcon",
+7.1,
+23
+],
+[
+"Hinojares",
+"hinojares",
+9.9,
+23
+],
+[
+"Castril",
+"castril",
+11.4,
+18
+]
+]
+},
+{
+"basin": "Guadalquivir",
+"file": "Breña II, La",
+"name": "La Breña II",
+"slug": "la-brena-ii",
+"x": -5.0431,
+"y": 37.8287,
+"near": [
+[
+"Almodóvar del Río",
+"almodovar-del-rio",
+2.8,
+14
+],
+[
+"Posadas",
+"posadas",
+6.4,
+14
+],
+[
+"Guadalcázar",
+"guadalcazar",
+11.8,
+14
+]
+]
+},
+{
+"basin": "Guadalquivir",
+"file": "Cala",
+"name": "Cala",
+"slug": "cala",
+"x": -6.0889,
+"y": 37.7177,
+"near": [
+[
+"El Ronquillo",
+"el-ronquillo",
+7.8,
+41
+],
+[
+"Castilblanco de los Arroyos",
+"castilblanco-de-los-arroyos",
+10.1,
+41
+],
+[
+"El Garrobo",
+"el-garrobo",
+12.7,
+41
+]
+]
+},
+{
+"basin": "Guadalquivir",
+"file": "Canales",
+"name": "Canales",
+"slug": "canales",
+"x": -3.4797,
+"y": 37.1593,
+"near": [
+[
+"Pinos Genil",
+"pinos-genil",
+1.9,
+18
+],
+[
+"Dúdar",
+"dudar",
+3.0,
+18
+],
+[
+"Güéjar Sierra",
+"guejar-sierra",
+3.6,
+18
+]
+],
+"before": [
+[
+"Canales",
+"canales"
+]
+]
+},
+{
+"basin": "Guadalquivir",
+"file": "Colomera",
+"name": "Colomera",
+"slug": "colomera",
+"x": -3.722,
+"y": 37.3993,
+"near": [
+[
+"Colomera",
+"colomera",
+3.2,
+18
+],
+[
+"Benalúa de las Villas",
+"benalua-de-las-villas",
+4.7,
+18
+],
+[
+"Moclín",
+"moclin",
+8.7,
+18
+]
+]
+},
+{
+"basin": "Guadalquivir",
+"file": "Cubillas",
+"name": "Cubillas",
+"slug": "cubillas",
+"x": -3.6833,
+"y": 37.2749,
+"near": [
+[
+"Albolote",
+"albolote",
+5.6,
+18
+],
+[
+"Atarfe",
+"atarfe",
+5.7,
+18
+],
+[
+"Calicasas",
+"calicasas",
+5.8,
+18
+]
+]
+},
+{
+"basin": "Guadalquivir",
+"file": "El Portillo",
+"name": "El Portillo",
+"slug": "el-portillo",
+"x": -2.7837,
+"y": 37.7959,
+"near": [
+[
+"Castril",
+"castril",
+0.3,
+18
+],
+[
+"Castilléjar",
+"castillejar",
+15.2,
+18
+],
+[
+"Cortes de Baza",
+"cortes-de-baza",
+15.8,
+18
+]
+]
+},
+{
+"basin": "Guadalquivir",
+"file": "Fernandina, La",
+"name": "La Fernandina",
+"slug": "la-fernandina",
+"x": -3.5699,
+"y": 38.1795,
+"near": [
+[
+"Vilches",
+"vilches",
+6.1,
+23
+],
+[
+"Carboneros",
+"carboneros",
+7.8,
+23
+],
+[
+"Guarromán",
+"guarroman",
+10.2,
+23
+]
+]
+},
+{
+"basin": "Guadalquivir",
+"file": "Francisco Abellán",
+"name": "Francisco Abellán",
+"slug": "francisco-abellan",
+"x": -3.2536,
+"y": 37.3131,
+"near": [
+[
+"Cortes y Graena",
+"cortes-y-graena",
+3.1,
+18
+],
+[
+"Marchal",
+"marchal",
+4.8,
+18
+],
+[
+"La Peza",
+"la-peza",
+4.9,
+18
+]
+]
+},
+{
+"basin": "Guadalquivir",
+"file": "Fresneda",
+"name": "Fresneda",
+"slug": "fresneda",
+"x": -3.6809,
+"y": 38.6165,
+"near": [
+[
+"Calzada de Calatrava",
+"calzada-de-calatrava",
+12.5,
+13
+],
+[
+"Viso del Marqués",
+"viso-del-marques",
+14.7,
+13
+],
+[
+"Santa Cruz de Mudela",
+"santa-cruz-de-mudela",
+18.9,
+13
+]
+]
+},
+{
+"basin": "Guadalquivir",
+"file": "Gergal",
+"name": "Gergal",
+"slug": "gergal",
+"x": -6.0495,
+"y": 37.5685,
+"near": [
+[
+"Guillena",
+"guillena",
+3.1,
+41
+],
+[
+"Burguillos",
+"burguillos",
+7.2,
+41
+],
+[
+"Alcalá del Río",
+"alcala-del-rio",
+8.3,
+41
+]
+]
+},
+{
+"basin": "Guadalquivir",
+"file": "Giribaile",
+"name": "Giribaile",
+"slug": "giribaile",
+"x": -3.5125,
+"y": 38.0915,
+"near": [
+[
+"Canena",
+"canena",
+5.4,
+23
+],
+[
+"Rus",
+"rus",
+6.6,
+23
+],
+[
+"Ibros",
+"ibros",
+7.9,
+23
+]
+]
+},
+{
+"basin": "Guadalquivir",
+"file": "Guadalén",
+"name": "Guadalén",
+"slug": "guadalen",
+"x": -3.4782,
+"y": 38.1617,
+"near": [
+[
+"Arquillos",
+"arquillos",
+4.8,
+23
+],
+[
+"Vilches",
+"vilches",
+5.8,
+23
+],
+[
+"Canena",
+"canena",
+12.5,
+23
+]
+]
+},
+{
+"basin": "Guadalquivir",
+"file": "Guadalmellato",
+"name": "Guadalmellato",
+"slug": "guadalmellato",
+"x": -4.6728,
+"y": 38.0431,
+"near": [
+[
+"Adamuz",
+"adamuz",
+13.2,
+14
+],
+[
+"Villafranca de Córdoba",
+"villafranca-de-cordoba",
+14.3,
+14
+],
+[
+"Obejo",
+"obejo",
+14.9,
+14
+]
+]
+},
+{
+"basin": "Guadalquivir",
+"file": "Guadalmena",
+"name": "Guadalmena",
+"slug": "guadalmena",
+"x": -2.9143,
+"y": 38.3637,
+"near": [
+[
+"Arroyo del Ojanco",
+"arroyo-del-ojanco",
+5.0,
+23
+],
+[
+"Puente de Génave",
+"puente-de-genave",
+9.7,
+23
+],
+[
+"Beas de Segura",
+"beas-de-segura",
+12.6,
+23
+]
+]
+},
+{
+"basin": "Guadalquivir",
+"file": "Huesna",
+"name": "Huesna",
+"slug": "huesna",
+"x": -5.685,
+"y": 37.7707,
+"near": [
+[
+"El Pedroso",
+"el-pedroso",
+10.6,
+41
+],
+[
+"Constantina",
+"constantina",
+12.7,
+41
+],
+[
+"Villanueva del Río y Minas",
+"villanueva-del-rio-y-minas",
+13.0,
+41
+]
+]
+},
+{
+"basin": "Guadalquivir",
+"file": "Iznájar",
+"name": "Iznájar",
+"slug": "iznajar",
+"x": -4.3865,
+"y": 37.2757,
+"near": [
+[
+"Cuevas de San Marcos",
+"cuevas-de-san-marcos",
+2.5,
+29
+],
+[
+"Rute",
+"rute",
+5.7,
+14
+],
+[
+"Iznájar",
+"iznajar",
+7.5,
+14
+]
+]
+},
+{
+"basin": "Guadalquivir",
+"file": "Jándula",
+"name": "Jándula",
+"slug": "jandula",
+"x": -3.974,
+"y": 38.2249,
+"near": [
+[
+"Baños de la Encina",
+"banos-de-la-encina",
+18.4,
+23
+],
+[
+"Andújar",
+"andujar",
+21.7,
+23
+],
+[
+"Bailén",
+"bailen",
+22.4,
+23
+]
+]
+},
+{
+"basin": "Guadalquivir",
+"file": "José Torán",
+"name": "José Torán",
+"slug": "jose-toran",
+"x": -5.4853,
+"y": 37.7493,
+"near": [
+[
+"La Puebla de los Infantes",
+"la-puebla-de-los-infantes",
+9.2,
+41
+],
+[
+"Lora del Río",
+"lora-del-rio",
+10.8,
+41
+],
+[
+"Peñaflor",
+"penaflor",
+13.1,
+41
+]
+]
+},
+{
+"basin": "Guadalquivir",
+"file": "Martín Gonzalo",
+"name": "Martín Gonzalo",
+"slug": "martin-gonzalo",
+"x": -4.3391,
+"y": 38.0919,
+"near": [
+[
+"Montoro",
+"montoro",
+8.5,
+14
+],
+[
+"Villa del Río",
+"villa-del-rio",
+13.0,
+14
+],
+[
+"Marmolejo",
+"marmolejo",
+15.6,
+23
+]
+]
+},
+{
+"basin": "Guadalquivir",
+"file": "Melonares, Los",
+"name": "Los Melonares",
+"slug": "los-melonares",
+"x": -5.8938,
+"y": 37.7697,
+"near": [
+[
+"Castilblanco de los Arroyos",
+"castilblanco-de-los-arroyos",
+13.4,
+41
+],
+[
+"El Pedroso",
+"el-pedroso",
+13.9,
+41
+],
+[
+"Cantillana",
+"cantillana",
+18.9,
+41
+]
+]
+},
+{
+"basin": "Guadalquivir",
+"file": "Minilla, La",
+"name": "La Minilla",
+"slug": "la-minilla",
+"x": -6.2029,
+"y": 37.6913,
+"near": [
+[
+"El Ronquillo",
+"el-ronquillo",
+4.5,
+41
+],
+[
+"El Garrobo",
+"el-garrobo",
+7.8,
+41
+],
+[
+"El Castillo de las Guardas",
+"el-castillo-de-las-guardas",
+9.9,
+41
+]
+]
+},
+{
+"basin": "Guadalquivir",
+"file": "Montoro",
+"name": "Montoro",
+"slug": "montoro",
+"x": -4.1,
+"y": 38.5265,
+"near": [
+[
+"Mestanza",
+"mestanza",
+6.1,
+13
+],
+[
+"Solana del Pino",
+"solana-del-pino",
+7.2,
+13
+],
+[
+"Hinojosas de Calatrava",
+"hinojosas-de-calatrava",
+10.4,
+13
+]
+]
+},
+{
+"basin": "Guadalquivir",
+"file": "Negratín",
+"name": "Negratín",
+"slug": "negratin",
+"x": -2.9545,
+"y": 37.5599,
+"near": [
+[
+"Freila",
+"freila",
+5.4,
+18
+],
+[
+"Cuevas del Campo",
+"cuevas-del-campo",
+5.8,
+18
+],
+[
+"Zújar",
+"zujar",
+10.0,
+18
+]
+]
+},
+{
+"basin": "Guadalquivir",
+"file": "Pintado, El",
+"name": "El Pintado",
+"slug": "el-pintado",
+"x": -5.9542,
+"y": 37.9855,
+"near": [
+[
+"Puebla del Maestre",
+"puebla-del-maestre",
+15.7,
+6
+],
+[
+"Almadén de la Plata",
+"almaden-de-la-plata",
+16.8,
+41
+],
+[
+"Guadalcanal",
+"guadalcanal",
+16.9,
+41
+]
+]
+},
+{
+"basin": "Guadalquivir",
+"file": "Puebla de Cazalla",
+"name": "Puebla de Cazalla",
+"slug": "puebla-de-cazalla",
+"x": -5.2434,
+"y": 37.1297,
+"near": [
+[
+"Villanueva de San Juan",
+"villanueva-de-san-juan",
+10.8,
+41
+],
+[
+"La Puebla de Cazalla",
+"la-puebla-de-cazalla",
+12.0,
+41
+],
+[
+"El Saucejo",
+"el-saucejo",
+14.7,
+41
+]
+]
+},
+{
+"basin": "Guadalquivir",
+"file": "Puente Nuevo",
+"name": "Puente Nuevo",
+"slug": "puente-nuevo",
+"x": -4.9261,
+"y": 38.0879,
+"near": [
+[
+"Villaharta",
+"villaharta",
+6.0,
+14
+],
+[
+"Villaviciosa de Córdoba",
+"villaviciosa-de-cordoba",
+7.9,
+14
+],
+[
+"Obejo",
+"obejo",
+12.1,
+14
+]
+]
+},
+{
+"basin": "Guadalquivir",
+"file": "Quéntar",
+"name": "Quéntar",
+"slug": "quentar",
+"x": -3.438,
+"y": 37.2033,
+"near": [
+[
+"Quéntar",
+"quentar",
+2.7,
+18
+],
+[
+"Beas de Granada",
+"beas-de-granada",
+4.2,
+18
+],
+[
+"Dúdar",
+"dudar",
+4.5,
+18
+]
+]
+},
+{
+"basin": "Guadalquivir",
+"file": "Quiebrajano",
+"name": "Quiebrajano",
+"slug": "quiebrajano",
+"x": -3.7288,
+"y": 37.6329,
+"near": [
+[
+"Cárcheles",
+"carcheles",
+7.8,
+23
+],
+[
+"Valdepeñas de Jaén",
+"valdepenas-de-jaen",
+9.3,
+23
+],
+[
+"Los Villares",
+"los-villares",
+10.0,
+23
+]
+]
+},
+{
+"basin": "Guadalquivir",
+"file": "Retortillo",
+"name": "Retortillo",
+"slug": "retortillo",
+"x": -5.3619,
+"y": 37.8427,
+"near": [
+[
+"La Puebla de los Infantes",
+"la-puebla-de-los-infantes",
+7.2,
+41
+],
+[
+"Hornachuelos",
+"hornachuelos",
+10.2,
+14
+],
+[
+"Las Navas de la Concepción",
+"las-navas-de-la-concepcion",
+13.5,
+41
+]
+]
+},
+{
+"basin": "Guadalquivir",
+"file": "Rumblar",
+"name": "Rumblar",
+"slug": "rumblar",
+"x": -3.8053,
+"y": 38.1607,
+"near": [
+[
+"Baños de la Encina",
+"banos-de-la-encina",
+3.1,
+23
+],
+[
+"Bailén",
+"bailen",
+7.6,
+23
+],
+[
+"Guarromán",
+"guarroman",
+10.7,
+23
+]
+]
+},
+{
+"basin": "Guadalquivir",
+"file": "San Clemente",
+"name": "San Clemente",
+"slug": "san-clemente",
+"x": -2.6509,
+"y": 37.8585,
+"near": [
+[
+"Huéscar",
+"huescar",
+11.0,
+18
+],
+[
+"Castril",
+"castril",
+13.4,
+18
+],
+[
+"Galera",
+"galera",
+15.6,
+18
+]
+]
+},
+{
+"basin": "Guadalquivir",
+"file": "San Rafael de Navallana",
+"name": "San Rafael de Navallana",
+"slug": "san-rafael-de-navallana",
+"x": -4.625,
+"y": 37.9567,
+"near": [
+[
+"Villafranca de Córdoba",
+"villafranca-de-cordoba",
+6.9,
+14
+],
+[
+"El Carpio",
+"el-carpio",
+11.4,
+14
+],
+[
+"Adamuz",
+"adamuz",
+12.0,
+14
+]
+]
+},
+{
+"basin": "Guadalquivir",
+"file": "Sierra Boyera",
+"name": "Sierra Boyera",
+"slug": "sierra-boyera",
+"x": -5.2743,
+"y": 38.2781,
+"near": [
+[
+"Peñarroya-Pueblonuevo",
+"penarroya-pueblonuevo",
+2.8,
+14
+],
+[
+"Belmez",
+"belmez",
+5.8,
+14
+],
+[
+"La Granjuela",
+"la-granjuela",
+12.3,
+14
+]
+]
+},
+{
+"basin": "Guadalquivir",
+"file": "Siles",
+"name": "Siles",
+"slug": "siles",
+"x": -2.6009,
+"y": 38.4071,
+"near": [
+[
+"Siles",
+"siles",
+2.7,
+23
+],
+[
+"Torres de Albánchez",
+"torres-de-albanchez",
+6.8,
+23
+],
+[
+"Benatae",
+"benatae",
+7.5,
+23
+]
+]
+},
+{
+"basin": "Guadalquivir",
+"file": "Torre del Águila",
+"name": "Torre del Águila",
+"slug": "torre-del-aguila",
+"x": -5.7576,
+"y": 37.0433,
+"near": [
+[
+"El Palmar de Troya",
+"el-palmar-de-troya",
+4.7,
+41
+],
+[
+"El Coronil",
+"el-coronil",
+11.6,
+41
+],
+[
+"Los Molares",
+"los-molares",
+13.1,
+41
+]
+]
+},
+{
+"basin": "Guadalquivir",
+"file": "Tranco de Beas",
+"name": "Tranco de Beas",
+"slug": "tranco-de-beas",
+"x": -2.7962,
+"y": 38.1759,
+"near": [
+[
+"Hornos",
+"hornos",
+8.1,
+23
+],
+[
+"Beas de Segura",
+"beas-de-segura",
+11.8,
+23
+],
+[
+"Villanueva del Arzobispo",
+"villanueva-del-arzobispo",
+18.3,
+23
+]
+]
+},
+{
+"basin": "Guadalquivir",
+"file": "Vadomojón",
+"name": "Vadomojón",
+"slug": "vadomojon",
+"x": -4.2292,
+"y": 37.6377,
+"near": [
+[
+"Baena",
+"baena",
+8.8,
+14
+],
+[
+"Luque",
+"luque",
+9.9,
+14
+],
+[
+"Zuheros",
+"zuheros",
+12.9,
+14
+]
+]
+},
+{
+"basin": "Guadalquivir",
+"file": "Víboras",
+"name": "Víboras",
+"slug": "viboras",
+"x": -3.9688,
+"y": 37.718,
+"near": [
+[
+"Martos",
+"martos",
+0.0,
+23
+],
+[
+"Torredonjimeno",
+"torredonjimeno",
+5.4,
+23
+],
+[
+"Jamilena",
+"jamilena",
+5.9,
+23
+]
+],
+"beside": 1
+},
+{
+"basin": "Guadalquivir",
+"file": "Yeguas",
+"name": "Yeguas",
+"slug": "yeguas",
+"x": -4.2497,
+"y": 38.0665,
+"near": [
+[
+"Marmolejo",
+"marmolejo",
+7.3,
+23
+],
+[
+"Villa del Río",
+"villa-del-rio",
+10.1,
+14
+],
+[
+"Montoro",
+"montoro",
+12.6,
+14
+]
+]
+},
+{
+"basin": "Guadalquivir",
+"file": "Zufre",
+"name": "Zufre",
+"slug": "zufre",
+"x": -6.299,
+"y": 37.8235,
+"near": [
+[
+"Zufre",
+"zufre",
+3.9,
+21
+],
+[
+"Santa Olalla del Cala",
+"santa-olalla-del-cala",
+11.1,
+21
+],
+[
+"Higuera de la Sierra",
+"higuera-de-la-sierra",
+13.1,
+21
+]
+]
+},
+{
+"basin": "Cuenca Mediterránea Andaluza",
+"file": "Benínar",
+"name": "Benínar",
+"slug": "beninar",
+"x": -3.0263,
+"y": 36.8757,
+"near": [
+[
+"Turón",
+"turon",
+3.0,
+18
+],
+[
+"Murtas",
+"murtas",
+7.5,
+18
+],
+[
+"Berja",
+"berja",
+7.8,
+4
+]
+]
+},
+{
+"basin": "Cuenca Mediterránea Andaluza",
+"file": "Béznar",
+"name": "Béznar",
+"slug": "beznar",
+"x": -3.5395,
+"y": 36.9153,
+"near": [
+[
+"El Pinar",
+"el-pinar",
+2.6,
+18
+],
+[
+"Lecrín",
+"lecrin",
+3.8,
+18
+],
+[
+"El Valle",
+"el-valle",
+4.1,
+18
+]
+]
+},
+{
+"basin": "Cuenca Mediterránea Andaluza",
+"file": "Casasola",
+"name": "Casasola",
+"slug": "casasola",
+"x": -4.5395,
+"y": 36.8266,
+"near": [
+[
+"Almogía",
+"almogia",
+0.0,
+29
+],
+[
+"Villanueva de la Concepción",
+"villanueva-de-la-concepcion",
+11.6,
+29
+],
+[
+"Casabermeja",
+"casabermeja",
+12.2,
+29
+]
+],
+"beside": 1
+},
+{
+"basin": "Cuenca Mediterránea Andaluza",
+"file": "Charco Redondo",
+"name": "Charco Redondo",
+"slug": "charco-redondo",
+"x": -5.544,
+"y": 36.2325,
+"near": [
+[
+"Los Barrios",
+"los-barrios",
+7.2,
+11
+],
+[
+"Castellar de la Frontera",
+"castellar-de-la-frontera",
+12.7,
+11
+],
+[
+"Algeciras",
+"algeciras",
+13.7,
+11
+]
+]
+},
+{
+"basin": "Cuenca Mediterránea Andaluza",
+"file": "Concepción",
+"name": "Concepción",
+"slug": "concepcion",
+"x": -4.9607,
+"y": 36.5353,
+"near": [
+[
+"Istán",
+"istan",
+5.3,
+29
+],
+[
+"Marbella",
+"marbella",
+7.3,
+29
+],
+[
+"Benahavís",
+"benahavis",
+7.7,
+29
+]
+]
+},
+{
+"basin": "Cuenca Mediterránea Andaluza",
+"file": "Conde Guadalhorce",
+"name": "Conde de Guadalhorce",
+"slug": "conde-de-guadalhorce",
+"x": -4.8037,
+"y": 36.9337,
+"near": [
+[
+"Ardales",
+"ardales",
+7.2,
+29
+],
+[
+"Carratraca",
+"carratraca",
+9.1,
+29
+],
+[
+"Valle de Abdalajís",
+"valle-de-abdalajis",
+10.8,
+29
+]
+]
+},
+{
+"basin": "Cuenca Mediterránea Andaluza",
+"file": "Cuevas de Almanzora",
+"name": "Cuevas de Almanzora",
+"slug": "cuevas-de-almanzora",
+"x": -1.8972,
+"y": 37.3279,
+"near": [
+[
+"Cuevas del Almanzora",
+"cuevas-del-almanzora",
+4.1,
+4
+],
+[
+"Huércal-Overa",
+"huercal-overa",
+8.3,
+4
+],
+[
+"Antas",
+"antas",
+9.4,
+4
+]
+]
+},
+{
+"basin": "Cuenca Mediterránea Andaluza",
+"file": "Guadalhorce-Guadalteba",
+"name": "Guadalhorce y Guadalteba",
+"slug": "guadalhorce-y-guadalteba",
+"x": -4.7976,
+"y": 36.9415,
+"near": [
+[
+"Ardales",
+"ardales",
+8.2,
+29
+],
+[
+"Carratraca",
+"carratraca",
+10.1,
+29
+],
+[
+"Valle de Abdalajís",
+"valle-de-abdalajis",
+10.3,
+29
+]
+],
+"before": [
+[
+"Peñarrubia",
+"penarrubia"
+]
+]
+},
+{
+"basin": "Cuenca Mediterránea Andaluza",
+"file": "Guadarranque",
+"name": "Guadarranque",
+"slug": "guadarranque",
+"x": -5.4624,
+"y": 36.3081,
+"near": [
+[
+"Castellar de la Frontera",
+"castellar-de-la-frontera",
+4.6,
+11
+],
+[
+"San Roque",
+"san-roque",
+12.7,
+11
+],
+[
+"San Martín del Tesorillo",
+"san-martin-del-tesorillo",
+13.2,
+11
+]
+]
+},
+{
+"basin": "Cuenca Mediterránea Andaluza",
+"file": "Limonero",
+"name": "Limonero",
+"slug": "limonero",
+"x": -4.4314,
+"y": 36.7593,
+"near": [
+[
+"Málaga",
+"malaga",
+4.1,
+29
+],
+[
+"Totalán",
+"totalan",
+11.9,
+29
+],
+[
+"Almogía",
+"almogia",
+12.2,
+29
+]
+]
+},
+{
+"basin": "Cuenca Mediterránea Andaluza",
+"file": "Rules",
+"name": "Rules",
+"slug": "rules",
+"x": -3.4903,
+"y": 36.8619,
+"near": [
+[
+"Vélez de Benaudalla",
+"velez-de-benaudalla",
+3.8,
+18
+],
+[
+"El Pinar",
+"el-pinar",
+4.9,
+18
+],
+[
+"Lanjarón",
+"lanjaron",
+6.3,
+18
+]
+]
+},
+{
+"basin": "Cuenca Mediterránea Andaluza",
+"file": "Viñuela, La",
+"name": "La Viñuela",
+"slug": "la-vinuela",
+"x": -4.1616,
+"y": 36.8601,
+"near": [
+[
+"Viñuela",
+"vinuela",
+1.8,
+29
+],
+[
+"Benamargosa",
+"benamargosa",
+4.0,
+29
+],
+[
+"Alcaucín",
+"alcaucin",
+6.3,
+29
+]
+]
+},
+{
+"basin": "Segura",
+"file": "Alfonso XIII",
+"name": "Alfonso XIII",
+"slug": "alfonso-xiii",
+"x": -1.5996,
+"y": 38.2231,
+"near": [
+[
+"Calasparra",
+"calasparra",
+8.8,
+30
+],
+[
+"Cieza",
+"cieza-murcia",
+15.3,
+30
+],
+[
+"Abarán",
+"abaran",
+17.4,
+30
+]
+]
+},
+{
+"basin": "Segura",
+"file": "Algeciras",
+"name": "Algeciras",
+"slug": "algeciras",
+"x": -1.386,
+"y": 37.8873,
+"near": [
+[
+"Librilla",
+"librilla",
+2.8,
+30
+],
+[
+"Alhama de Murcia",
+"alhama-de-murcia",
+5.4,
+30
+],
+[
+"Pliego",
+"pliego",
+15.4,
+30
+]
+]
+},
+{
+"basin": "Segura",
+"file": "Anchuricas",
+"name": "Anchuricas",
+"slug": "anchuricas",
+"x": -2.5317,
+"y": 38.2045,
+"near": [
+[
+"Santiago-Pontones",
+"santiago-pontones",
+10.5,
+23
+],
+[
+"Segura de la Sierra",
+"segura-de-la-sierra",
+14.8,
+23
+],
+[
+"Hornos",
+"hornos",
+16.4,
+23
+]
+]
+},
+{
+"basin": "Segura",
+"file": "Argos",
+"name": "Argos",
+"slug": "argos",
+"x": -1.747,
+"y": 38.1621,
+"near": [
+[
+"Cehegín",
+"cehegin",
+8.7,
+30
+],
+[
+"Calasparra",
+"calasparra",
+8.7,
+30
+],
+[
+"Caravaca de la Cruz",
+"caravaca-de-la-cruz",
+11.9,
+30
+]
+]
+},
+{
+"basin": "Segura",
+"file": "Camarillas",
+"name": "Camarillas",
+"slug": "camarillas",
+"x": -1.6488,
+"y": 38.3401,
+"near": [
+[
+"Calasparra",
+"calasparra",
+12.9,
+30
+],
+[
+"Hellín",
+"hellin",
+19.7,
+2
+],
+[
+"Cieza",
+"cieza-murcia",
+22.5,
+30
+]
+]
+},
+{
+"basin": "Segura",
+"file": "Cenajo",
+"name": "Cenajo",
+"slug": "cenajo",
+"x": -1.7759,
+"y": 38.3655,
+"near": [
+[
+"Calasparra",
+"calasparra",
+16.4,
+30
+],
+[
+"Hellín",
+"hellin",
+17.6,
+2
+],
+[
+"Socovos",
+"socovos",
+18.7,
+2
+]
+]
+},
+{
+"basin": "Segura",
+"file": "Cierva, La",
+"name": "La Cierva",
+"slug": "la-cierva",
+"x": -1.4884,
+"y": 38.0601,
+"near": [
+[
+"Mula",
+"mula",
+2.2,
+30
+],
+[
+"Pliego",
+"pliego",
+8.1,
+30
+],
+[
+"Albudeite",
+"albudeite",
+9.5,
+30
+]
+]
+},
+{
+"basin": "Segura",
+"file": "Crevillente",
+"name": "Crevillente",
+"slug": "crevillente",
+"x": -0.7915,
+"y": 38.2575,
+"near": [
+[
+"Crevillent",
+"crevillent",
+2.0,
+3
+],
+[
+"el Fondó de les Neus/Hondón de las Nieves",
+"el-fondo-de-les-neus-hondon-de-las-nieves",
+7.7,
+3
+],
+[
+"Elx/Elche",
+"elx-elche",
+7.8,
+3
+]
+]
+},
+{
+"basin": "Segura",
+"file": "Fuensanta",
+"name": "Fuensanta",
+"slug": "fuensanta",
+"x": -2.2148,
+"y": 38.3873,
+"near": [
+[
+"Molinicos",
+"molinicos",
+9.1,
+2
+],
+[
+"Yeste",
+"yeste",
+9.5,
+2
+],
+[
+"Letur",
+"letur",
+10.2,
+2
+]
+]
+},
+{
+"basin": "Segura",
+"file": "La Pedrera",
+"name": "La Pedrera",
+"slug": "la-pedrera",
+"x": -0.8756,
+"y": 38.0325,
+"near": [
+[
+"Jacarilla",
+"jacarilla",
+3.3,
+3
+],
+[
+"Bigastro",
+"bigastro",
+3.8,
+3
+],
+[
+"Benejúzar",
+"benejuzar",
+5.9,
+3
+]
+]
+},
+{
+"basin": "Segura",
+"file": "Puentes",
+"name": "Puentes",
+"slug": "puentes",
+"x": -1.8183,
+"y": 37.7345,
+"near": [
+[
+"Lorca",
+"lorca",
+12.3,
+30
+],
+[
+"Puerto Lumbreras",
+"puerto-lumbreras",
+19.4,
+30
+],
+[
+"Aledo",
+"aledo",
+22.6,
+30
+]
+]
+},
+{
+"basin": "Segura",
+"file": "Santomera",
+"name": "Santomera",
+"slug": "santomera",
+"x": -1.0886,
+"y": 38.0953,
+"near": [
+[
+"Santomera",
+"santomera",
+5.0,
+30
+],
+[
+"Beniel",
+"beniel",
+9.3,
+30
+],
+[
+"Fortuna",
+"fortuna",
+10.0,
+30
+]
+]
+},
+{
+"basin": "Segura",
+"file": "Taibilla",
+"name": "Taibilla",
+"slug": "taibilla",
+"x": -2.2622,
+"y": 38.1923,
+"near": [
+[
+"Nerpio",
+"nerpio",
+6.1,
+2
+],
+[
+"Yeste",
+"yeste",
+20.0,
+2
+],
+[
+"Letur",
+"letur",
+23.8,
+2
+]
+]
+},
+{
+"basin": "Segura",
+"file": "Talave",
+"name": "Talave",
+"slug": "talave",
+"x": -1.8644,
+"y": 38.5087,
+"near": [
+[
+"Liétor",
+"lietor",
+8.6,
+2
+],
+[
+"Hellín",
+"hellin",
+14.3,
+2
+],
+[
+"Elche de la Sierra",
+"elche-de-la-sierra",
+17.4,
+2
+]
+]
+},
+{
+"basin": "Segura",
+"file": "Valdeinfierno",
+"name": "Valdeinfierno",
+"slug": "valdeinfierno",
+"x": -1.9647,
+"y": 37.8055,
+"near": [
+[
+"Vélez-Blanco",
+"velez-blanco",
+17.1,
+4
+],
+[
+"Vélez-Rubio",
+"velez-rubio",
+20.1,
+4
+],
+[
+"María",
+"maria",
+20.5,
+4
+]
+]
+},
+{
+"basin": "Júcar",
+"file": "Alarcón",
+"name": "Alarcón",
+"slug": "alarcon",
+"x": -2.1122,
+"y": 39.5647,
+"near": [
+[
+"Alarcón",
+"alarcon",
+3.0,
+16
+],
+[
+"Olmedilla de Alarcón",
+"olmedilla-de-alarcon",
+5.6,
+16
+],
+[
+"Valhermoso de la Fuente",
+"valhermoso-de-la-fuente",
+8.3,
+16
+]
+],
+"before": [
+[
+"Gascas de Alarcón",
+"gascas-de-alarcon"
+]
+]
+},
+{
+"basin": "Júcar",
+"file": "Algar",
+"name": "Algar",
+"slug": "algar",
+"x": -0.3685,
+"y": 39.7815,
+"near": [
+[
+"Algar de Palància",
+"algar-de-palancia",
+0.0,
+46
+],
+[
+"Alfara de la Baronia",
+"alfara-de-la-baronia",
+2.4,
+46
+],
+[
+"Algímia d'Alfara",
+"algimia-d-alfara",
+3.3,
+46
+]
+],
+"beside": 1
+},
+{
+"basin": "Júcar",
+"file": "Amadorio",
+"name": "Amadorio",
+"slug": "amadorio",
+"x": -0.2644,
+"y": 38.5343,
+"near": [
+[
+"Orxeta",
+"orxeta",
+3.3,
+3
+],
+[
+"la Vila Joiosa/Villajoyosa",
+"la-vila-joiosa-villajoyosa",
+4.3,
+3
+],
+[
+"Finestrat",
+"finestrat",
+5.9,
+3
+]
+]
+},
+{
+"basin": "Júcar",
+"file": "Arenós",
+"name": "Arenós",
+"slug": "arenos",
+"x": -0.549,
+"y": 40.0859,
+"near": [
+[
+"Montanejos",
+"montanejos",
+2.9,
+12
+],
+[
+"Puebla de Arenoso",
+"puebla-de-arenoso",
+4.2,
+12
+],
+[
+"Montán",
+"montan",
+5.6,
+12
+]
+]
+},
+{
+"basin": "Júcar",
+"file": "Arquillo de San Blas",
+"name": "Arquillo de San Blas",
+"slug": "arquillo-de-san-blas",
+"x": -1.2051,
+"y": 40.3641,
+"near": [
+[
+"Teruel",
+"teruel",
+8.7,
+44
+],
+[
+"Villastar",
+"villastar",
+10.4,
+44
+],
+[
+"Bezas",
+"bezas",
+10.8,
+44
+]
+]
+},
+{
+"basin": "Júcar",
+"file": "Bellús",
+"name": "Bellús",
+"slug": "bellus",
+"x": -0.4771,
+"y": 38.9397,
+"near": [
+[
+"Bellús",
+"bellus",
+1.1,
+46
+],
+[
+"Guadasséquies",
+"guadassequies",
+2.0,
+46
+],
+[
+"Sempere",
+"sempere",
+2.2,
+46
+]
+]
+},
+{
+"basin": "Júcar",
+"file": "Benagéber",
+"name": "Benagéber",
+"slug": "benageber",
+"x": -1.0985,
+"y": 39.7267,
+"near": [
+[
+"Benagéber",
+"benageber",
+2.2,
+46
+],
+[
+"Tuéjar",
+"tuejar",
+6.6,
+46
+],
+[
+"Chelva",
+"chelva",
+9.0,
+46
+]
+],
+"before": [
+[
+"Benagéber",
+"benageber"
+]
+]
+},
+{
+"basin": "Júcar",
+"file": "Beniarrés",
+"name": "Beniarrés",
+"slug": "beniarres",
+"x": -0.3561,
+"y": 38.8149,
+"near": [
+[
+"Beniarrés",
+"beniarres",
+2.0,
+3
+],
+[
+"Planes",
+"planes",
+3.6,
+3
+],
+[
+"Gaianes",
+"gaianes",
+4.6,
+3
+]
+]
+},
+{
+"basin": "Júcar",
+"file": "Buseo",
+"name": "Buseo",
+"slug": "buseo",
+"x": -0.9399,
+"y": 39.5959,
+"near": [
+[
+"Chera",
+"chera",
+2.8,
+46
+],
+[
+"Sot de Chera",
+"sot-de-chera",
+3.7,
+46
+],
+[
+"Chulilla",
+"chulilla",
+8.0,
+46
+]
+]
+},
+{
+"basin": "Júcar",
+"file": "Contreras",
+"name": "Contreras",
+"slug": "contreras",
+"x": -1.503,
+"y": 39.5437,
+"near": [
+[
+"Villargordo del Cabriel",
+"villargordo-del-cabriel",
+5.5,
+46
+],
+[
+"La Pesquera",
+"la-pesquera",
+7.8,
+16
+],
+[
+"Minglanilla",
+"minglanilla",
+7.9,
+16
+]
+]
+},
+{
+"basin": "Júcar",
+"file": "Cortes II",
+"name": "Cortes II",
+"slug": "cortes-ii",
+"x": -0.9187,
+"y": 39.2617,
+"near": [
+[
+"Cortes de Pallás",
+"cortes-de-pallas",
+2.9,
+46
+],
+[
+"Dos Aguas",
+"dos-aguas",
+10.8,
+46
+],
+[
+"Millares",
+"millares",
+12.8,
+46
+]
+]
+},
+{
+"basin": "Júcar",
+"file": "El Naranjero",
+"name": "El Naranjero",
+"slug": "el-naranjero",
+"x": -0.8514,
+"y": 39.2775,
+"near": [
+[
+"Dos Aguas",
+"dos-aguas",
+4.7,
+46
+],
+[
+"Millares",
+"millares",
+8.0,
+46
+],
+[
+"Cortes de Pallás",
+"cortes-de-pallas",
+8.7,
+46
+]
+]
+},
+{
+"basin": "Júcar",
+"file": "Escalona",
+"name": "Escalona",
+"slug": "escalona",
+"x": -0.6986,
+"y": 39.1289,
+"near": [
+[
+"Navarrés",
+"navarres",
+3.1,
+46
+],
+[
+"Quesa",
+"quesa",
+3.7,
+46
+],
+[
+"Sumacàrcer",
+"sumacarcer",
+7.0,
+46
+]
+]
+},
+{
+"basin": "Júcar",
+"file": "Forata",
+"name": "Forata",
+"slug": "forata",
+"x": -0.8648,
+"y": 39.3409,
+"near": [
+[
+"Yátova",
+"yatova",
+6.8,
+46
+],
+[
+"Macastre",
+"macastre",
+8.1,
+46
+],
+[
+"Dos Aguas",
+"dos-aguas",
+8.2,
+46
+]
+]
+},
+{
+"basin": "Júcar",
+"file": "Guadalest",
+"name": "Guadalest",
+"slug": "guadalest",
+"x": -0.192,
+"y": 38.6797,
+"near": [
+[
+"el Castell de Guadalest",
+"el-castell-de-guadalest",
+0.7,
+3
+],
+[
+"Benimantell",
+"benimantell",
+1.6,
+3
+],
+[
+"Beniardà",
+"beniarda",
+2.1,
+3
+]
+]
+},
+{
+"basin": "Júcar",
+"file": "La Muela",
+"name": "La Muela de Cortes",
+"slug": "la-muela-de-cortes",
+"x": -0.9302,
+"y": 39.2327,
+"near": [
+[
+"Cortes de Pallás",
+"cortes-de-pallas",
+1.4,
+46
+],
+[
+"Cofrentes",
+"cofrentes",
+11.4,
+46
+],
+[
+"Dos Aguas",
+"dos-aguas",
+13.0,
+46
+]
+]
+},
+{
+"basin": "Júcar",
+"file": "La Toba",
+"name": "La Toba",
+"slug": "la-toba",
+"x": -1.9222,
+"y": 40.2101,
+"near": [
+[
+"Uña",
+"una",
+4.9,
+16
+],
+[
+"Beamud",
+"beamud",
+8.3,
+16
+],
+[
+"Buenache de la Sierra",
+"buenache-de-la-sierra",
+10.7,
+16
+]
+]
+},
+{
+"basin": "Júcar",
+"file": "Loriguilla",
+"name": "Loriguilla",
+"slug": "loriguilla",
+"x": -0.9131,
+"y": 39.6659,
+"near": [
+[
+"Chulilla",
+"chulilla",
+2.0,
+46
+],
+[
+"Losa del Obispo",
+"losa-del-obispo",
+4.9,
+46
+],
+[
+"Sot de Chera",
+"sot-de-chera",
+5.1,
+46
+]
+],
+"before": [
+[
+"Loriguilla",
+"loriguilla"
+]
+]
+},
+{
+"basin": "Júcar",
+"file": "María Cristina",
+"name": "María Cristina",
+"slug": "maria-cristina",
+"x": -0.1639,
+"y": 40.0283,
+"near": [
+[
+"Sant Joan de Moró",
+"sant-joan-de-moro",
+4.2,
+12
+],
+[
+"l'Alcora",
+"l-alcora",
+6.8,
+12
+],
+[
+"Borriol",
+"borriol",
+8.1,
+12
+]
+]
+},
+{
+"basin": "Júcar",
+"file": "Regajo",
+"name": "Regajo",
+"slug": "regajo",
+"x": -0.5246,
+"y": 39.8901,
+"near": [
+[
+"Navajas",
+"navajas",
+2.2,
+12
+],
+[
+"Altura",
+"altura",
+4.4,
+12
+],
+[
+"Jérica",
+"jerica",
+4.7,
+12
+]
+]
+},
+{
+"basin": "Júcar",
+"file": "Sichar",
+"name": "Sitjar (Sichar)",
+"slug": "sitjar",
+"x": -0.2311,
+"y": 40.0099,
+"near": [
+[
+"Ribesalbes",
+"ribesalbes",
+4.1,
+12
+],
+[
+"Onda",
+"onda",
+5.7,
+12
+],
+[
+"Fanzara",
+"fanzara",
+7.3,
+12
+]
+]
+},
+{
+"basin": "Júcar",
+"file": "Tous - La Ribera",
+"name": "Tous",
+"slug": "tous",
+"x": -0.6498,
+"y": 39.1325,
+"near": [
+[
+"Sumacàrcer",
+"sumacarcer",
+4.4,
+46
+],
+[
+"Navarrés",
+"navarres",
+5.2,
+46
+],
+[
+"Tous",
+"tous",
+5.4,
+46
+]
+],
+"before": [
+[
+"Tous",
+"tous"
+]
+]
+},
+{
+"basin": "Júcar",
+"file": "Ulldecona",
+"name": "Ulldecona",
+"slug": "ulldecona",
+"x": 0.2339,
+"y": 40.6711,
+"near": [
+[
+"La Sénia",
+"la-senia",
+5.7,
+43
+],
+[
+"Rossell",
+"rossell",
+6.1,
+12
+],
+[
+"la Pobla de Benifassà",
+"la-pobla-de-benifassa",
+6.7,
+12
+]
+]
+},
+{
+"basin": "Ebro",
+"file": "Albiña",
+"name": "Albiña",
+"slug": "albina",
+"x": -2.6278,
+"y": 43.0017,
+"near": [
+[
+"Legutio",
+"legutio",
+2.9,
+1
+],
+[
+"Otxandio",
+"otxandio",
+5.0,
+48
+],
+[
+"Leintz-Gatzaga",
+"leintz-gatzaga",
+5.1,
+20
+]
+]
+},
+{
+"basin": "Ebro",
+"file": "Alcañiz (Estanca)",
+"name": "Estanca de Alcañiz",
+"slug": "estanca-de-alcaniz",
+"x": -0.1327,
+"y": 41.0495,
+"near": [
+[
+"Alcañiz",
+"alcaniz",
+0.0,
+44
+],
+[
+"Castelserás",
+"castelseras",
+7.7,
+44
+],
+[
+"Torrecilla de Alcañiz",
+"torrecilla-de-alcaniz",
+10.4,
+44
+]
+],
+"beside": 1
+},
+{
+"basin": "Ebro",
+"file": "Alloz",
+"name": "Alloz",
+"slug": "alloz",
+"x": -1.9425,
+"y": 42.7065,
+"near": [
+[
+"Valle de Yerri/Deierri",
+"valle-de-yerri-deierri",
+5.3,
+31
+],
+[
+"Guesálaz/Gesalatz",
+"guesalaz-gesalatz",
+5.4,
+31
+],
+[
+"Cirauqui/Zirauki",
+"cirauqui-zirauki",
+5.5,
+31
+]
+]
+},
+{
+"basin": "Ebro",
+"file": "Barasona",
+"name": "Barasona",
+"slug": "barasona",
+"x": 0.3111,
+"y": 42.1243,
+"near": [
+[
+"La Puebla de Castro",
+"la-puebla-de-castro",
+3.0,
+22
+],
+[
+"Olvena",
+"olvena",
+4.6,
+22
+],
+[
+"Secastilla",
+"secastilla",
+7.3,
+22
+]
+],
+"before": [
+[
+"Barasona",
+"barasona"
+]
+]
+},
+{
+"basin": "Ebro",
+"file": "Baserca",
+"name": "Baserca",
+"slug": "baserca",
+"x": 0.7587,
+"y": 42.5789,
+"near": [
+[
+"La Vall de Boí",
+"la-vall-de-boi",
+9.0,
+25
+],
+[
+"Vilaller",
+"vilaller",
+11.9,
+25
+],
+[
+"Montanuy",
+"montanuy",
+13.7,
+22
+]
+]
+},
+{
+"basin": "Ebro",
+"file": "Búbal",
+"name": "Búbal",
+"slug": "bubal",
+"x": -0.3159,
+"y": 42.6811,
+"near": [
+[
+"Hoz de Jaca",
+"hoz-de-jaca",
+1.4,
+22
+],
+[
+"Panticosa",
+"panticosa",
+5.4,
+22
+],
+[
+"Biescas",
+"biescas",
+6.1,
+22
+]
+]
+},
+{
+"basin": "Ebro",
+"file": "Calanda",
+"name": "Calanda",
+"slug": "calanda",
+"x": -0.2116,
+"y": 40.9157,
+"near": [
+[
+"Calanda",
+"calanda",
+3.3,
+44
+],
+[
+"Foz-Calanda",
+"foz-calanda",
+4.7,
+44
+],
+[
+"La Ginebrosa",
+"la-ginebrosa",
+8.2,
+44
+]
+]
+},
+{
+"basin": "Ebro",
+"file": "Camarasa",
+"name": "Camarasa",
+"slug": "camarasa",
+"x": 0.8865,
+"y": 41.9081,
+"near": [
+[
+"Camarasa",
+"camarasa",
+3.8,
+25
+],
+[
+"Alòs de Balaguer",
+"alos-de-balaguer",
+6.1,
+25
+],
+[
+"Cubells",
+"cubells",
+8.6,
+25
+]
+]
+},
+{
+"basin": "Ebro",
+"file": "Canelles",
+"name": "Canelles",
+"slug": "canelles",
+"x": 0.6123,
+"y": 41.9789,
+"near": [
+[
+"Estopiñán del Castillo",
+"estopinan-del-castillo",
+6.0,
+22
+],
+[
+"Camporrélls",
+"camporrells",
+7.8,
+22
+],
+[
+"Baldellou",
+"baldellou",
+8.7,
+22
+]
+]
+},
+{
+"basin": "Ebro",
+"file": "Cañón de Santolea",
+"name": "Cañón de Santolea",
+"slug": "canon-de-santolea",
+"x": -0.3178,
+"y": 40.7727,
+"near": [
+[
+"Castellote",
+"castellote",
+2.9,
+44
+],
+[
+"Seno",
+"seno",
+4.8,
+44
+],
+[
+"Las Parras de Castellote",
+"las-parras-de-castellote",
+6.3,
+44
+]
+]
+},
+{
+"basin": "Ebro",
+"file": "Caspe",
+"name": "Caspe",
+"slug": "caspe",
+"x": 0.0005,
+"y": 41.1359,
+"near": [
+[
+"Caspe",
+"caspe",
+11.4,
+50
+],
+[
+"Maella",
+"maella",
+11.7,
+50
+],
+[
+"Mazaleón",
+"mazaleon",
+13.0,
+44
+]
+]
+},
+{
+"basin": "Ebro",
+"file": "Cavallers",
+"name": "Cavallers",
+"slug": "cavallers",
+"x": 0.8549,
+"y": 42.5855,
+"near": [
+[
+"La Vall de Boí",
+"la-vall-de-boi",
+9.9,
+25
+],
+[
+"Vielha e Mijaran",
+"vielha-e-mijaran",
+13.9,
+25
+],
+[
+"Naut Aran",
+"naut-aran",
+14.3,
+25
+]
+]
+},
+{
+"basin": "Ebro",
+"file": "Certescáns",
+"name": "Certescáns",
+"slug": "certescans",
+"x": 1.2569,
+"y": 42.6445,
+"near": [
+[
+"Lladorre",
+"lladorre",
+2.8,
+25
+],
+[
+"Esterri de Cardós",
+"esterri-de-cardos",
+5.8,
+25
+],
+[
+"Vall de Cardós",
+"vall-de-cardos",
+9.4,
+25
+]
+],
+"beside": 1
+},
+{
+"basin": "Ebro",
+"file": "Ciurana",
+"name": "Siurana",
+"slug": "siurana",
+"x": 0.9139,
+"y": 41.2497,
+"near": [
+[
+"Cornudella de Montsant",
+"cornudella-de-montsant",
+1.9,
+43
+],
+[
+"Arbolí",
+"arboli",
+2.9,
+43
+],
+[
+"Poboleda",
+"poboleda",
+6.0,
+43
+]
+]
+},
+{
+"basin": "Ebro",
+"file": "Cueva Foradada",
+"name": "Cueva Foradada",
+"slug": "cueva-foradada",
+"x": -0.6946,
+"y": 40.9599,
+"near": [
+[
+"Alcaine",
+"alcaine",
+1.1,
+44
+],
+[
+"Oliete",
+"oliete",
+4.7,
+44
+],
+[
+"Josa",
+"josa",
+6.0,
+44
+]
+]
+},
+{
+"basin": "Ebro",
+"file": "Ebro",
+"name": "Ebro",
+"slug": "ebro",
+"x": -4.0521,
+"y": 42.9703,
+"near": [
+[
+"Las Rozas de Valdearroyo",
+"las-rozas-de-valdearroyo",
+1.6,
+39
+],
+[
+"Campoo de Yuso",
+"campoo-de-yuso",
+6.4,
+39
+],
+[
+"Valdeprado del Río",
+"valdeprado-del-rio",
+7.0,
+39
+]
+],
+"before": [
+[
+"Medianedo",
+"medianedo"
+]
+]
+},
+{
+"basin": "Ebro",
+"file": "Enciso",
+"name": "Enciso",
+"slug": "enciso",
+"x": -2.2697,
+"y": 42.1486,
+"near": [
+[
+"Enciso",
+"enciso",
+0.0,
+26
+],
+[
+"Munilla",
+"munilla",
+4.9,
+26
+],
+[
+"Zarzosa",
+"zarzosa",
+7.0,
+26
+]
+],
+"beside": 1
+},
+{
+"basin": "Ebro",
+"file": "Escales",
+"name": "Escales",
+"slug": "escales",
+"x": 0.7437,
+"y": 42.3268,
+"near": [
+[
+"Sopeira",
+"sopeira",
+1.1,
+22
+],
+[
+"Arén",
+"aren",
+7.8,
+22
+],
+[
+"El Pont de Suert",
+"el-pont-de-suert",
+9.2,
+25
+]
+]
+},
+{
+"basin": "Ebro",
+"file": "Eúgui",
+"name": "Eugi (Eúgui)",
+"slug": "eugi",
+"x": -1.5106,
+"y": 42.9785,
+"near": [
+[
+"Esteribar",
+"esteribar",
+5.1,
+31
+],
+[
+"Erro",
+"erro",
+6.2,
+31
+],
+[
+"Anue",
+"anue",
+8.9,
+31
+]
+],
+"beside": 1
+},
+{
+"basin": "Ebro",
+"file": "Flix",
+"name": "Flix",
+"slug": "flix",
+"x": 0.5469,
+"y": 41.2331,
+"near": [
+[
+"Flix",
+"flix",
+0.4,
+43
+],
+[
+"Riba-roja d'Ebre",
+"riba-roja-d-ebre",
+5.3,
+43
+],
+[
+"Ascó",
+"asco",
+6.0,
+43
+]
+]
+},
+{
+"basin": "Ebro",
+"file": "González Lacasa",
+"name": "González Lacasa",
+"slug": "gonzalez-lacasa",
+"x": -2.6729,
+"y": 42.1741,
+"near": [
+[
+"Villanueva de Cameros",
+"villanueva-de-cameros",
+2.0,
+26
+],
+[
+"Ortigosa de Cameros",
+"ortigosa-de-cameros",
+2.5,
+26
+],
+[
+"Pradillo",
+"pradillo",
+2.6,
+26
+]
+]
+},
+{
+"basin": "Ebro",
+"file": "Grado, El",
+"name": "El Grado",
+"slug": "el-grado",
+"x": 0.2351,
+"y": 42.1509,
+"near": [
+[
+"El Grado",
+"el-grado",
+1.0,
+22
+],
+[
+"Secastilla",
+"secastilla",
+4.2,
+22
+],
+[
+"La Puebla de Castro",
+"la-puebla-de-castro",
+4.3,
+22
+]
+]
+},
+{
+"basin": "Ebro",
+"file": "Guiamets",
+"name": "Guiamets",
+"slug": "guiamets",
+"x": 0.7517,
+"y": 41.0989,
+"near": [
+[
+"Els Guiamets",
+"els-guiamets",
+0.3,
+43
+],
+[
+"Capçanes",
+"capcanes",
+2.5,
+43
+],
+[
+"El Masroig",
+"el-masroig",
+3.4,
+43
+]
+]
+},
+{
+"basin": "Ebro",
+"file": "Ip",
+"name": "Ip",
+"slug": "ip",
+"x": -0.4575,
+"y": 42.7206,
+"near": [
+[
+"Canfranc",
+"canfranc",
+5.7,
+22
+],
+[
+"Villanúa",
+"villanua",
+7.5,
+22
+],
+[
+"Sallent de Gállego",
+"sallent-de-gallego",
+11.8,
+22
+]
+]
+},
+{
+"basin": "Ebro",
+"file": "Irabia",
+"name": "Irabia",
+"slug": "irabia",
+"x": -1.1573,
+"y": 42.9855,
+"near": [
+[
+"Orbaizeta",
+"orbaizeta",
+5.9,
+31
+],
+[
+"Orbara",
+"orbara",
+7.2,
+31
+],
+[
+"Hiriberri/Villanueva de Aezkoa",
+"hiriberri-villanueva-de-aezkoa",
+7.4,
+31
+]
+]
+},
+{
+"basin": "Ebro",
+"file": "Itoiz",
+"name": "Itoiz",
+"slug": "itoiz",
+"x": -1.3487,
+"y": 42.8011,
+"near": [
+[
+"Aoiz/Agoitz",
+"aoiz-agoitz",
+2.6,
+31
+],
+[
+"Lónguida/Longida",
+"longuida-longida",
+5.8,
+31
+],
+[
+"Arce/Artzi",
+"arce-artzi",
+6.2,
+31
+]
+],
+"before": [
+[
+"Artozqui",
+"artozqui"
+]
+]
+},
+{
+"basin": "Ebro",
+"file": "Lanuza",
+"name": "Lanuza",
+"slug": "lanuza",
+"x": -0.3142,
+"y": 42.7503,
+"near": [
+[
+"Sallent de Gállego",
+"sallent-de-gallego",
+2.9,
+22
+],
+[
+"Panticosa",
+"panticosa",
+3.8,
+22
+],
+[
+"Hoz de Jaca",
+"hoz-de-jaca",
+6.7,
+22
+]
+],
+"before": [
+[
+"Lanuza",
+"lanuza"
+]
+]
+},
+{
+"basin": "Ebro",
+"file": "Las Fitas",
+"name": "Las Fitas",
+"slug": "las-fitas"
+},
+{
+"basin": "Ebro",
+"file": "Laverné",
+"name": "Laverné",
+"slug": "laverne",
+"x": -1.1348,
+"y": 42.1274,
+"near": [
+[
+"Ejea de los Caballeros",
+"ejea-de-los-caballeros",
+0.0,
+50
+],
+[
+"Erla",
+"erla",
+15.3,
+50
+],
+[
+"Biota",
+"biota",
+15.6,
+50
+]
+],
+"beside": 1
+},
+{
+"basin": "Ebro",
+"file": "Lechago",
+"name": "Lechago",
+"slug": "lechago",
+"x": -1.2726,
+"y": 40.958,
+"near": [
+[
+"Calamocha",
+"calamocha",
+5.1,
+44
+],
+[
+"Burbáguena",
+"burbaguena",
+8.7,
+44
+],
+[
+"Fuentes Claras",
+"fuentes-claras",
+11.2,
+44
+]
+],
+"beside": 1
+},
+{
+"basin": "Ebro",
+"file": "Llauset",
+"name": "Llauset",
+"slug": "llauset",
+"x": 0.6943,
+"y": 42.5811,
+"near": [
+[
+"Vilaller",
+"vilaller",
+11.8,
+25
+],
+[
+"La Vall de Boí",
+"la-vall-de-boi",
+12.2,
+25
+],
+[
+"Montanuy",
+"montanuy",
+12.9,
+22
+]
+]
+},
+{
+"basin": "Ebro",
+"file": "Loteta (La)",
+"name": "La Loteta",
+"slug": "la-loteta",
+"x": -1.3154,
+"y": 41.8179,
+"near": [
+[
+"Gallur",
+"gallur",
+5.5,
+50
+],
+[
+"Boquiñeni",
+"boquineni",
+6.2,
+50
+],
+[
+"Luceni",
+"luceni",
+6.3,
+50
+]
+]
+},
+{
+"basin": "Ebro",
+"file": "Santa Ana",
+"name": "Santa Ana",
+"slug": "santa-ana",
+"x": 0.5805,
+"y": 41.8829,
+"near": [
+[
+"Ivars de Noguera",
+"ivars-de-noguera",
+3.7,
+25
+],
+[
+"Baldellou",
+"baldellou",
+4.7,
+22
+],
+[
+"Castillonroy",
+"castillonroy",
+5.5,
+22
+]
+]
+},
+{
+"basin": "Ebro",
+"file": "Maidevera",
+"name": "Maidevera",
+"slug": "maidevera",
+"x": -1.7607,
+"y": 41.5751,
+"near": [
+[
+"Aranda de Moncayo",
+"aranda-de-moncayo",
+2.6,
+50
+],
+[
+"Oseja",
+"oseja",
+5.5,
+50
+],
+[
+"Jarque de Moncayo",
+"jarque-de-moncayo",
+7.4,
+50
+]
+]
+},
+{
+"basin": "Ebro",
+"file": "Mansilla",
+"name": "Mansilla",
+"slug": "mansilla",
+"x": -2.9366,
+"y": 42.1527,
+"near": [
+[
+"Mansilla de la Sierra",
+"mansilla-de-la-sierra",
+0.7,
+26
+],
+[
+"Viniegra de Abajo",
+"viniegra-de-abajo",
+3.9,
+26
+],
+[
+"Villavelayo",
+"villavelayo",
+4.7,
+26
+]
+],
+"before": [
+[
+"Mansilla de la Sierra",
+"mansilla-de-la-sierra"
+]
+]
+},
+{
+"basin": "Ebro",
+"file": "Mediano",
+"name": "Mediano",
+"slug": "mediano",
+"x": 0.2115,
+"y": 42.3139,
+"near": [
+[
+"Palo",
+"palo",
+2.8,
+22
+],
+[
+"La Fueva",
+"la-fueva",
+8.0,
+22
+],
+[
+"Abizanda",
+"abizanda",
+8.1,
+22
+]
+],
+"before": [
+[
+"Mediano",
+"mediano"
+]
+]
+},
+{
+"basin": "Ebro",
+"file": "Mequinenza",
+"name": "Mequinenza",
+"slug": "mequinenza",
+"x": 0.2729,
+"y": 41.3689,
+"near": [
+[
+"Mequinenza",
+"mequinenza",
+2.5,
+50
+],
+[
+"La Granja d'Escarp",
+"la-granja-d-escarp",
+8.7,
+25
+],
+[
+"Massalcoreig",
+"massalcoreig",
+12.3,
+25
+]
+]
+},
+{
+"basin": "Ebro",
+"file": "Moneva",
+"name": "Moneva",
+"slug": "moneva",
+"x": -0.8316,
+"y": 41.1789,
+"near": [
+[
+"Moneva",
+"moneva",
+5.7,
+50
+],
+[
+"Samper del Salz",
+"samper-del-salz",
+6.2,
+50
+],
+[
+"Lagata",
+"lagata",
+7.1,
+50
+]
+]
+},
+{
+"basin": "Ebro",
+"file": "Monteagudo",
+"name": "Monteagudo",
+"slug": "monteagudo",
+"x": -2.178,
+"y": 41.3807,
+"near": [
+[
+"Monteagudo de las Vicarías",
+"monteagudo-de-las-vicarias",
+1.9,
+42
+],
+[
+"Pozuel de Ariza",
+"pozuel-de-ariza",
+3.6,
+50
+],
+[
+"Fuentelmonge",
+"fuentelmonge",
+4.5,
+42
+]
+]
+},
+{
+"basin": "Ebro",
+"file": "Montearagón",
+"name": "Montearagón",
+"slug": "montearagon",
+"x": -0.3631,
+"y": 42.1847,
+"near": [
+[
+"Loporzano",
+"loporzano",
+4.2,
+22
+],
+[
+"Quicena",
+"quicena",
+4.2,
+22
+],
+[
+"Tierz",
+"tierz",
+5.8,
+22
+]
+]
+},
+{
+"basin": "Ebro",
+"file": "Nagore",
+"name": "Nagore",
+"slug": "nagore",
+"x": -1.3753,
+"y": 42.8529,
+"near": [
+[
+"Arce/Artzi",
+"arce-artzi",
+0.0,
+31
+],
+[
+"Oroz-Betelu/Orotz-Betelu",
+"oroz-betelu-orotz-betelu",
+7.5,
+31
+],
+[
+"Aoiz/Agoitz",
+"aoiz-agoitz",
+7.6,
+31
+]
+],
+"beside": 1
+},
+{
+"basin": "Ebro",
+"file": "Oliana",
+"name": "Oliana",
+"slug": "oliana",
+"x": 1.2941,
+"y": 42.0929,
+"near": [
+[
+"Oliana",
+"oliana",
+3.2,
+25
+],
+[
+"Peramola",
+"peramola",
+4.5,
+25
+],
+[
+"Odèn",
+"oden",
+9.2,
+25
+]
+]
+},
+{
+"basin": "Ebro",
+"file": "Pajares",
+"name": "Pajares",
+"slug": "pajares",
+"x": -2.6098,
+"y": 42.0887,
+"near": [
+[
+"Lumbreras de Cameros",
+"lumbreras-de-cameros",
+2.0,
+26
+],
+[
+"Villoslada de Cameros",
+"villoslada-de-cameros",
+5.9,
+26
+],
+[
+"Gallinero de Cameros",
+"gallinero-de-cameros",
+9.3,
+26
+]
+],
+"before": [
+[
+"Pajares",
+"pajares"
+]
+]
+},
+{
+"basin": "Ebro",
+"file": "Parras (Las)",
+"name": "Las Parras",
+"slug": "las-parras",
+"x": -0.9307,
+"y": 40.794,
+"near": [
+[
+"Martín del Río",
+"martin-del-rio",
+6.3,
+44
+],
+[
+"Utrillas",
+"utrillas",
+7.5,
+44
+],
+[
+"Vivel del Río Martín",
+"vivel-del-rio-martin",
+8.5,
+44
+]
+],
+"beside": 1
+},
+{
+"basin": "Ebro",
+"file": "Pena",
+"name": "Pena",
+"slug": "pena",
+"x": 0.1343,
+"y": 40.8195,
+"near": [
+[
+"Beceite",
+"beceite",
+4.2,
+44
+],
+[
+"Fuentespalda",
+"fuentespalda",
+6.0,
+44
+],
+[
+"Valderrobres",
+"valderrobres",
+6.2,
+44
+]
+]
+},
+{
+"basin": "Ebro",
+"file": "Peña, La",
+"name": "La Peña",
+"slug": "la-pena",
+"x": -0.7356,
+"y": 42.3837,
+"near": [
+[
+"Las Peñas de Riglos",
+"las-penas-de-riglos",
+4.0,
+22
+],
+[
+"Murillo de Gállego",
+"murillo-de-gallego",
+5.4,
+50
+],
+[
+"Agüero",
+"aguero",
+5.8,
+22
+]
+]
+},
+{
+"basin": "Ebro",
+"file": "Puente de Santolea",
+"name": "Puente de Santolea",
+"slug": "puente-de-santolea",
+"x": -0.3178,
+"y": 40.7727,
+"near": [
+[
+"Castellote",
+"castellote",
+2.9,
+44
+],
+[
+"Seno",
+"seno",
+4.8,
+44
+],
+[
+"Las Parras de Castellote",
+"las-parras-de-castellote",
+6.3,
+44
+]
+]
+},
+{
+"basin": "Ebro",
+"file": "Rialb",
+"name": "Rialb",
+"slug": "rialb",
+"x": 1.1927,
+"y": 41.9401,
+"near": [
+[
+"La Baronia de Rialb",
+"la-baronia-de-rialb",
+0.9,
+25
+],
+[
+"Ponts",
+"ponts",
+2.9,
+25
+],
+[
+"Vilanova de l'Aguda",
+"vilanova-de-l-aguda",
+5.9,
+25
+]
+],
+"before": [
+[
+"Tiurana",
+"tiurana"
+]
+]
+},
+{
+"basin": "Ebro",
+"file": "Ribarroja",
+"name": "Riba-roja (Ribarroja)",
+"slug": "riba-roja",
+"x": 0.3211,
+"y": 41.3579,
+"near": [
+[
+"Mequinenza",
+"mequinenza",
+2.4,
+50
+],
+[
+"La Granja d'Escarp",
+"la-granja-d-escarp",
+7.3,
+25
+],
+[
+"Almatret",
+"almatret",
+10.4,
+25
+]
+],
+"before": [
+[
+"Fayón",
+"fayon"
+],
+[
+"Mequinenza",
+"mequinenza"
+]
+]
+},
+{
+"basin": "Ebro",
+"file": "Sallente",
+"name": "Sallente",
+"slug": "sallente",
+"x": 0.9919,
+"y": 42.5009,
+"near": [
+[
+"La Torre de Cabdella",
+"la-torre-de-cabdella",
+8.8,
+25
+],
+[
+"Espot",
+"espot",
+11.6,
+25
+],
+[
+"Rialp",
+"rialp",
+13.3,
+25
+]
+]
+},
+{
+"basin": "Ebro",
+"file": "San Bartolomé",
+"name": "San Bartolomé",
+"slug": "san-bartolome",
+"x": -1.1529,
+"y": 42.2129,
+"near": [
+[
+"Biota",
+"biota",
+6.2,
+50
+],
+[
+"Ejea de los Caballeros",
+"ejea-de-los-caballeros",
+9.6,
+50
+],
+[
+"Asín",
+"asin",
+11.8,
+50
+]
+]
+},
+{
+"basin": "Ebro",
+"file": "San Lorenzo",
+"name": "Sant Llorenç de Montgai (San Lorenzo)",
+"slug": "sant-llorenc-de-montgai",
+"x": 0.8365,
+"y": 41.8531,
+"near": [
+[
+"Camarasa",
+"camarasa",
+4.2,
+25
+],
+[
+"La Sentiu de Sió",
+"la-sentiu-de-sio",
+6.5,
+25
+],
+[
+"Balaguer",
+"balaguer",
+7.5,
+25
+]
+]
+},
+{
+"basin": "Ebro",
+"file": "San Salvador",
+"name": "San Salvador",
+"slug": "san-salvador",
+"x": 0.1477,
+"y": 41.7225,
+"near": [
+[
+"Albalate de Cinca",
+"albalate-de-cinca",
+0.0,
+22
+],
+[
+"Alcolea de Cinca",
+"alcolea-de-cinca",
+2.6,
+22
+],
+[
+"Belver de Cinca",
+"belver-de-cinca",
+4.3,
+22
+]
+],
+"beside": 1
+},
+{
+"basin": "Ebro",
+"file": "Santa María de Belsué",
+"name": "Santa María de Belsué",
+"slug": "santa-maria-de-belsue",
+"x": -0.3473,
+"y": 42.3023,
+"near": [
+[
+"Arguis",
+"arguis",
+7.6,
+22
+],
+[
+"Nueno",
+"nueno",
+8.6,
+22
+],
+[
+"Igriés",
+"igries",
+12.0,
+22
+]
+]
+},
+{
+"basin": "Ebro",
+"file": "Santolea",
+"name": "Santolea",
+"slug": "santolea",
+"x": -0.3178,
+"y": 40.7727,
+"near": [
+[
+"Castellote",
+"castellote",
+2.9,
+44
+],
+[
+"Seno",
+"seno",
+4.8,
+44
+],
+[
+"Las Parras de Castellote",
+"las-parras-de-castellote",
+6.3,
+44
+]
+],
+"before": [
+[
+"Santolea",
+"santolea"
+]
+]
+},
+{
+"basin": "Ebro",
+"file": "Sistema Aguas Limpias",
+"name": "Sistema Aguas Limpias",
+"slug": "sistema-aguas-limpias",
+"x": -0.3269,
+"y": 42.7893,
+"near": [
+[
+"Sallent de Gállego",
+"sallent-de-gallego",
+1.9,
+22
+],
+[
+"Panticosa",
+"panticosa",
+8.0,
+22
+],
+[
+"Hoz de Jaca",
+"hoz-de-jaca",
+11.1,
+22
+]
+]
+},
+{
+"basin": "Ebro",
+"file": "Sistema Alto Caldarés",
+"name": "Sistema Alto Caldarés",
+"slug": "sistema-alto-caldares",
+"x": -0.2234,
+"y": 42.7819,
+"near": [
+[
+"Panticosa",
+"panticosa",
+8.2,
+22
+],
+[
+"Sallent de Gállego",
+"sallent-de-gallego",
+8.9,
+22
+],
+[
+"Hoz de Jaca",
+"hoz-de-jaca",
+12.2,
+22
+]
+]
+},
+{
+"basin": "Ebro",
+"file": "Sistema Capdella",
+"name": "Sistema Capdella",
+"slug": "sistema-capdella",
+"x": 0.9825,
+"y": 42.4222,
+"near": [
+[
+"La Torre de Cabdella",
+"la-torre-de-cabdella",
+0.0,
+25
+],
+[
+"Sarroca de Bellera",
+"sarroca-de-bellera",
+10.9,
+25
+],
+[
+"Senterada",
+"senterada",
+11.5,
+25
+]
+],
+"beside": 1
+},
+{
+"basin": "Ebro",
+"file": "Sistema Escarra",
+"name": "Sistema Escarra",
+"slug": "sistema-escarra",
+"x": -0.3532,
+"y": 42.7449,
+"near": [
+[
+"Sallent de Gállego",
+"sallent-de-gallego",
+3.6,
+22
+],
+[
+"Panticosa",
+"panticosa",
+6.0,
+22
+],
+[
+"Hoz de Jaca",
+"hoz-de-jaca",
+7.2,
+22
+]
+]
+},
+{
+"basin": "Ebro",
+"file": "Sistema Lagos Espot",
+"name": "Sistema Lagos Espot",
+"slug": "sistema-lagos-espot",
+"x": 1.0882,
+"y": 42.5767,
+"near": [
+[
+"Espot",
+"espot",
+0.0,
+25
+],
+[
+"La Guingueta d'Àneu",
+"la-guingueta-d-aneu",
+4.1,
+25
+],
+[
+"Esterri d'Àneu",
+"esterri-d-aneu",
+6.2,
+25
+]
+],
+"beside": 1
+},
+{
+"basin": "Ebro",
+"file": "Sistema Valle de Arán",
+"name": "Sistema Valle de Arán",
+"slug": "sistema-valle-de-aran",
+"x": 0.7945,
+"y": 42.702,
+"near": [
+[
+"Vielha e Mijaran",
+"vielha-e-mijaran",
+0.0,
+25
+],
+[
+"Es Bòrdes",
+"es-bordes",
+7.3,
+25
+],
+[
+"Vilamòs",
+"vilamos",
+7.5,
+25
+]
+],
+"beside": 1
+},
+{
+"basin": "Ebro",
+"file": "Sobrón",
+"name": "Sobrón",
+"slug": "sobron",
+"x": -3.1809,
+"y": 42.7639,
+"near": [
+[
+"Partido de la Sierra en Tobalina",
+"partido-de-la-sierra-en-tobalina",
+6.9,
+9
+],
+[
+"Valle de Tobalina",
+"valle-de-tobalina",
+8.0,
+9
+],
+[
+"Bozoó",
+"bozoo",
+8.7,
+9
+]
+]
+},
+{
+"basin": "Ebro",
+"file": "Sotonera",
+"name": "Sotonera",
+"slug": "sotonera",
+"x": -0.6654,
+"y": 42.1097,
+"near": [
+[
+"Alcalá de Gurrea",
+"alcala-de-gurrea",
+5.0,
+22
+],
+[
+"Puendeluna",
+"puendeluna",
+9.0,
+50
+],
+[
+"Marracos",
+"marracos",
+9.4,
+50
+]
+]
+},
+{
+"basin": "Ebro",
+"file": "Terradets",
+"name": "Terradets",
+"slug": "terradets",
+"x": 0.8933,
+"y": 42.0487,
+"near": [
+[
+"Llimiana",
+"llimiana",
+3.5,
+25
+],
+[
+"Castell de Mur",
+"castell-de-mur",
+5.0,
+25
+],
+[
+"Gavet de la Conca",
+"gavet-de-la-conca",
+8.6,
+25
+]
+]
+},
+{
+"basin": "Ebro",
+"file": "Terroba",
+"name": "Terroba",
+"slug": "terroba",
+"x": -2.444,
+"y": 42.2579,
+"near": [
+[
+"Terroba",
+"terroba",
+0.0,
+26
+],
+[
+"Soto en Cameros",
+"soto-en-cameros",
+3.5,
+26
+],
+[
+"San Román de Cameros",
+"san-roman-de-cameros",
+3.9,
+26
+]
+],
+"beside": 1
+},
+{
+"basin": "Ebro",
+"file": "Torcas, Las",
+"name": "Las Torcas",
+"slug": "las-torcas",
+"x": -1.0873,
+"y": 41.2947,
+"near": [
+[
+"Tosos",
+"tosos",
+2.7,
+50
+],
+[
+"Aguilón",
+"aguilon",
+3.4,
+50
+],
+[
+"Aladrén",
+"aladren",
+7.7,
+50
+]
+]
+},
+{
+"basin": "Ebro",
+"file": "Tranquera, La",
+"name": "La Tranquera",
+"slug": "la-tranquera",
+"x": -1.7979,
+"y": 41.2623,
+"near": [
+[
+"Carenas",
+"carenas",
+1.7,
+50
+],
+[
+"Castejón de las Armas",
+"castejon-de-las-armas",
+5.3,
+50
+],
+[
+"Godojos",
+"godojos",
+5.6,
+50
+]
+]
+},
+{
+"basin": "Ebro",
+"file": "Tremp ó Talárn",
+"name": "Tremp (Talarn)",
+"slug": "tremp",
+"x": 0.9135,
+"y": 42.1795,
+"near": [
+[
+"Talarn",
+"talarn",
+1.4,
+25
+],
+[
+"Tremp",
+"tremp",
+2.0,
+25
+],
+[
+"Salàs de Pallars",
+"salas-de-pallars",
+4.0,
+25
+]
+]
+},
+{
+"basin": "Ebro",
+"file": "Ullivarri",
+"name": "Ullíbarri-Gamboa (Ullivarri)",
+"slug": "ullibarri-gamboa",
+"x": -2.6384,
+"y": 42.8901,
+"near": [
+[
+"Arratzua-Ubarrundia",
+"arratzua-ubarrundia",
+0.0,
+1
+],
+[
+"Vitoria-Gasteiz",
+"vitoria-gasteiz",
+5.4,
+1
+],
+[
+"Elburgo/Burgelu",
+"elburgo-burgelu",
+8.9,
+1
+]
+],
+"beside": 1,
+"before": [
+[
+"Mendizábal",
+"mendizabal"
+],
+[
+"Orenín",
+"orenin"
+]
+]
+},
+{
+"basin": "Ebro",
+"file": "Urdalur",
+"name": "Urdalur",
+"slug": "urdalur",
+"x": -2.2367,
+"y": 42.9141,
+"near": [
+[
+"Ziordia",
+"ziordia",
+4.9,
+31
+],
+[
+"Olazti/Olazagutía",
+"olazti-olazagutia",
+5.3,
+31
+],
+[
+"Altsasu/Alsasua",
+"altsasu-alsasua",
+5.7,
+31
+]
+]
+},
+{
+"basin": "Ebro",
+"file": "Urdiceto",
+"name": "Urdiceto",
+"slug": "urdiceto",
+"x": 0.2709,
+"y": 42.6775,
+"near": [
+[
+"Bielsa",
+"bielsa",
+6.5,
+22
+],
+[
+"Gistaín",
+"gistain",
+11.0,
+22
+],
+[
+"San Juan de Plan",
+"san-juan-de-plan",
+11.6,
+22
+]
+]
+},
+{
+"basin": "Ebro",
+"file": "Urrunaga",
+"name": "Urrunaga",
+"slug": "urrunaga",
+"x": -2.6556,
+"y": 42.9751,
+"near": [
+[
+"Legutio",
+"legutio",
+1.1,
+1
+],
+[
+"Ubide",
+"ubide",
+6.0,
+48
+],
+[
+"Zigoitia",
+"zigoitia",
+6.3,
+1
+]
+]
+},
+{
+"basin": "Ebro",
+"file": "Vadiello",
+"name": "Vadiello",
+"slug": "vadiello",
+"x": -0.2785,
+"y": 42.2413,
+"near": [
+[
+"Loporzano",
+"loporzano",
+9.6,
+22
+],
+[
+"Ibieca",
+"ibieca",
+10.7,
+22
+],
+[
+"Quicena",
+"quicena",
+12.4,
+22
+]
+]
+},
+{
+"basin": "Ebro",
+"file": "Val, El",
+"name": "El Val",
+"slug": "el-val",
+"x": -1.7929,
+"y": 41.8769,
+"near": [
+[
+"Los Fayos",
+"los-fayos",
+0.9,
+50
+],
+[
+"Torrellas",
+"torrellas",
+2.7,
+50
+],
+[
+"Santa Cruz de Moncayo",
+"santa-cruz-de-moncayo",
+3.1,
+50
+]
+]
+},
+{
+"basin": "Ebro",
+"file": "Valdepatao",
+"name": "Valdepatao",
+"slug": "valdepatao",
+"x": 0.0634,
+"y": 41.5027,
+"near": [
+[
+"Candasnos",
+"candasnos",
+0.0,
+22
+],
+[
+"Peñalba",
+"penalba",
+8.5,
+22
+],
+[
+"Ballobar",
+"ballobar",
+17.0,
+22
+]
+],
+"beside": 1
+},
+{
+"basin": "Ebro",
+"file": "Yesa",
+"name": "Yesa",
+"slug": "yesa",
+"x": -1.2023,
+"y": 42.6199,
+"near": [
+[
+"Yesa",
+"yesa",
+0.0,
+31
+],
+[
+"Javier",
+"javier",
+3.2,
+31
+],
+[
+"Liédena",
+"liedena",
+6.0,
+31
+]
+],
+"beside": 1,
+"before": [
+[
+"Tiermas",
+"tiermas"
+]
+]
+},
+{
+"basin": "Cuencas Internas de Cataluña",
+"file": "Boadella",
+"name": "Boadella",
+"slug": "boadella",
+"x": 2.8333,
+"y": 42.3409,
+"near": [
+[
+"Boadella i les Escaules",
+"boadella-i-les-escaules",
+2.3,
+17
+],
+[
+"Darnius",
+"darnius",
+3.0,
+17
+],
+[
+"Terrades",
+"terrades",
+3.5,
+17
+]
+]
+},
+{
+"basin": "Cuencas Internas de Cataluña",
+"file": "La Baells",
+"name": "La Baells",
+"slug": "la-baells",
+"x": 1.8785,
+"y": 42.1221,
+"near": [
+[
+"Cercs",
+"cercs",
+3.0,
+8
+],
+[
+"Berga",
+"berga",
+3.6,
+8
+],
+[
+"Vilada",
+"vilada",
+4.7,
+8
+]
+],
+"before": [
+[
+"Sant Salvador de la Vedella",
+"sant-salvador-de-la-vedella"
+]
+]
+},
+{
+"basin": "Cuencas Internas de Cataluña",
+"file": "La Llosa del Cavall",
+"name": "La Llosa del Cavall",
+"slug": "la-llosa-del-cavall",
+"x": 1.5829,
+"y": 42.0995,
+"near": [
+[
+"Sant Llorenç de Morunys",
+"sant-llorenc-de-morunys",
+4.2,
+25
+],
+[
+"Guixers",
+"guixers",
+7.9,
+25
+],
+[
+"La Coma i la Pedra",
+"la-coma-i-la-pedra",
+8.6,
+25
+]
+]
+},
+{
+"basin": "Cuencas Internas de Cataluña",
+"file": "Riudecanyes",
+"name": "Riudecanyes",
+"slug": "riudecanyes",
+"x": 0.9587,
+"y": 41.1337,
+"near": [
+[
+"Riudecanyes",
+"riudecanyes",
+0.5,
+43
+],
+[
+"Botarell",
+"botarell",
+2.6,
+43
+],
+[
+"Duesaigües",
+"duesaigues",
+2.8,
+43
+]
+]
+},
+{
+"basin": "Cuencas Internas de Cataluña",
+"file": "Sant Pons",
+"name": "Sant Pons",
+"slug": "sant-pons",
+"x": 1.6055,
+"y": 41.9631,
+"near": [
+[
+"Navès",
+"naves",
+3.4,
+25
+],
+[
+"Clariana de Cardener",
+"clariana-de-cardener",
+3.7,
+25
+],
+[
+"Olius",
+"olius",
+4.2,
+25
+]
+]
+},
+{
+"basin": "Cuencas Internas de Cataluña",
+"file": "Sau",
+"name": "Sau",
+"slug": "sau",
+"x": 2.4129,
+"y": 41.9681,
+"near": [
+[
+"Tavertet",
+"tavertet",
+3.1,
+8
+],
+[
+"Vilanova de Sau",
+"vilanova-de-sau",
+3.4,
+8
+],
+[
+"Tavèrnoles",
+"tavernoles",
+7.4,
+8
+]
+],
+"before": [
+[
+"Sant Romà de Sau",
+"sant-roma-de-sau"
+]
+]
+},
+{
+"basin": "Cuencas Internas de Cataluña",
+"file": "Susqueda",
+"name": "Susqueda",
+"slug": "susqueda",
+"x": 2.5277,
+"y": 41.9793,
+"near": [
+[
+"Susqueda",
+"susqueda",
+4.2,
+17
+],
+[
+"Osor",
+"osor",
+4.3,
+17
+],
+[
+"Amer",
+"amer",
+7.0,
+17
+]
+],
+"before": [
+[
+"Susqueda",
+"susqueda"
+]
+]
+},
+{
+"basin": "Galicia Costa",
+"file": "Barrie de la Maza",
+"name": "Barrié de la Maza",
+"slug": "barrie-de-la-maza",
+"x": -8.7971,
+"y": 42.8651,
+"near": [
+[
+"Negreira",
+"negreira",
+7.1,
+15
+],
+[
+"Outes",
+"outes",
+9.4,
+15
+],
+[
+"Brión",
+"brion",
+9.5,
+15
+]
+]
+},
+{
+"basin": "Galicia Costa",
+"file": "Cecebre",
+"name": "Cecebre",
+"slug": "cecebre",
+"x": -8.2976,
+"y": 43.2823,
+"near": [
+[
+"Cambre",
+"cambre",
+4.1,
+15
+],
+[
+"Oleiros",
+"oleiros",
+6.0,
+15
+],
+[
+"Abegondo",
+"abegondo",
+6.2,
+15
+]
+]
+},
+{
+"basin": "Galicia Costa",
+"file": "Eiras",
+"name": "Eiras",
+"slug": "eiras",
+"x": -8.4885,
+"y": 42.3466,
+"near": [
+[
+"Fornelos de Montes",
+"fornelos-de-montes",
+3.0,
+36
+],
+[
+"Ponte Caldelas",
+"ponte-caldelas",
+4.9,
+36
+],
+[
+"A Lama",
+"a-lama",
+6.8,
+36
+]
+]
+},
+{
+"basin": "Galicia Costa",
+"file": "Eume",
+"name": "Eume",
+"slug": "eume",
+"x": -8.011,
+"y": 43.4073,
+"near": [
+[
+"A Capela",
+"a-capela",
+5.9,
+15
+],
+[
+"Monfero",
+"monfero",
+8.9,
+15
+],
+[
+"Vilarmaior",
+"vilarmaior",
+11.2,
+15
+]
+]
+},
+{
+"basin": "Galicia Costa",
+"file": "Fervenza",
+"name": "Fervenza",
+"slug": "fervenza",
+"x": -9.0109,
+"y": 42.9879,
+"near": [
+[
+"Mazaricos",
+"mazaricos",
+5.8,
+15
+],
+[
+"Dumbría",
+"dumbria",
+8.7,
+15
+],
+[
+"Vimianzo",
+"vimianzo",
+13.7,
+15
+]
+]
+},
+{
+"basin": "Galicia Costa",
+"file": "Forcadas, As",
+"name": "As Forcadas",
+"slug": "as-forcadas",
+"x": -8.0852,
+"y": 43.6159,
+"near": [
+[
+"Valdoviño",
+"valdovino",
+4.6,
+15
+],
+[
+"Cedeira",
+"cedeira",
+5.6,
+15
+],
+[
+"Cerdido",
+"cerdido",
+7.0,
+15
+]
+]
+},
+{
+"basin": "Galicia Costa",
+"file": "Portodemouros",
+"name": "Portodemouros",
+"slug": "portodemouros",
+"x": -8.1901,
+"y": 42.8565,
+"near": [
+[
+"Vila de Cruces",
+"vila-de-cruces",
+7.2,
+36
+],
+[
+"Arzúa",
+"arzua",
+8.3,
+15
+],
+[
+"Touro",
+"touro",
+9.6,
+15
+]
+]
+},
+{
+"basin": "Galicia Costa",
+"file": "Ribeira, A",
+"name": "A Ribeira",
+"slug": "a-ribeira",
+"x": -7.8296,
+"y": 43.4591,
+"near": [
+[
+"As Pontes de García Rodríguez",
+"as-pontes-de-garcia-rodriguez",
+2.2,
+15
+],
+[
+"Muras",
+"muras",
+8.6,
+27
+],
+[
+"Xermade",
+"xermade",
+11.6,
+27
+]
+]
+},
+{
+"basin": "Galicia Costa",
+"file": "Riocobo",
+"name": "Riocobo",
+"slug": "riocobo",
+"x": -7.4397,
+"y": 43.6767,
+"near": [
+[
+"Cervo",
+"cervo",
+2.6,
+27
+],
+[
+"Xove",
+"xove",
+5.6,
+27
+],
+[
+"Burela",
+"burela",
+6.7,
+27
+]
+]
+},
+{
+"basin": "Galicia Costa",
+"file": "Sta Uxia",
+"name": "Santa Uxía",
+"slug": "santa-uxia",
+"x": -9.104,
+"y": 42.9149,
+"near": [
+[
+"Corcubión",
+"corcubion",
+8.0,
+15
+],
+[
+"Cee",
+"cee",
+8.5,
+15
+],
+[
+"Mazaricos",
+"mazaricos",
+9.4,
+15
+]
+]
+},
+{
+"basin": "Galicia Costa",
+"file": "Villagudín",
+"name": "Villagudín",
+"slug": "villagudin",
+"x": -8.4927,
+"y": 43.0947,
+"near": [
+[
+"Tordoia",
+"tordoia",
+4.8,
+15
+],
+[
+"Ordes",
+"ordes",
+7.2,
+15
+],
+[
+"Trazo",
+"trazo",
+7.7,
+15
+]
+]
+},
+{
+"basin": "Cantábrico Occidental",
+"file": "Alfilorios",
+"name": "Alfilorios",
+"slug": "alfilorios",
+"x": -5.9181,
+"y": 43.2939,
+"near": [
+[
+"Morcín",
+"morcin",
+3.5,
+33
+],
+[
+"Ribera de Arriba",
+"ribera-de-arriba",
+3.6,
+33
+],
+[
+"Santo Adriano",
+"santo-adriano",
+7.1,
+33
+]
+]
+},
+{
+"basin": "Cantábrico Occidental",
+"file": "Alsa - Mediajo",
+"name": "Alsa y Mediajo",
+"slug": "alsa-y-mediajo",
+"x": -3.9998,
+"y": 43.0949,
+"near": [
+[
+"San Miguel de Aguayo",
+"san-miguel-de-aguayo",
+4.8,
+39
+],
+[
+"Bárcena de Pie de Concha",
+"barcena-de-pie-de-concha",
+5.7,
+39
+],
+[
+"Pesquera",
+"pesquera",
+6.6,
+39
+]
+]
+},
+{
+"basin": "Cantábrico Oriental",
+"file": "Añarbe",
+"name": "Añarbe",
+"slug": "anarbe",
+"x": -1.8749,
+"y": 43.2123,
+"near": [
+[
+"Arano",
+"arano",
+2.1,
+31
+],
+[
+"Goizueta",
+"goizueta",
+4.7,
+31
+],
+[
+"Astigarraga",
+"astigarraga",
+9.7,
+20
+]
+]
+},
+{
+"basin": "Cantábrico Occidental",
+"file": "Arbón",
+"name": "Arbón",
+"slug": "arbon",
+"x": -6.7302,
+"y": 43.4771,
+"near": [
+[
+"Villayón",
+"villayon",
+3.8,
+33
+],
+[
+"Coaña",
+"coana",
+4.4,
+33
+],
+[
+"Navia",
+"navia",
+6.8,
+33
+]
+]
+},
+{
+"basin": "Cantábrico Occidental",
+"file": "Barca, La",
+"name": "La Barca",
+"slug": "la-barca",
+"x": -6.3041,
+"y": 43.3209,
+"near": [
+[
+"Belmonte de Miranda",
+"belmonte-de-miranda",
+8.2,
+33
+],
+[
+"Tineo",
+"tineo",
+9.0,
+33
+],
+[
+"Salas",
+"salas",
+10.4,
+33
+]
+]
+},
+{
+"basin": "Cantábrico Occidental",
+"file": "Cohilla, La",
+"name": "La Cohilla",
+"slug": "la-cohilla",
+"x": -4.3891,
+"y": 43.1327,
+"near": [
+[
+"Tudanca",
+"tudanca",
+2.5,
+39
+],
+[
+"Polaciones",
+"polaciones",
+4.1,
+39
+],
+[
+"Los Tojos",
+"los-tojos",
+10.1,
+39
+]
+]
+},
+{
+"basin": "Cantábrico Occidental",
+"file": "Doiras",
+"name": "Doiras",
+"slug": "doiras",
+"x": -6.8253,
+"y": 43.3863,
+"near": [
+[
+"Boal",
+"boal",
+4.7,
+33
+],
+[
+"Illano",
+"illano",
+6.7,
+33
+],
+[
+"Villayón",
+"villayon",
+11.9,
+33
+]
+]
+},
+{
+"basin": "Cantábrico Oriental",
+"file": "Ibiur",
+"name": "Ibiur",
+"slug": "ibiur",
+"x": -2.1285,
+"y": 43.069,
+"near": [
+[
+"Baliarrain",
+"baliarrain",
+0.0,
+20
+],
+[
+"Orendain",
+"orendain",
+1.7,
+20
+],
+[
+"Gaintza",
+"gaintza",
+1.8,
+20
+]
+],
+"beside": 1
+},
+{
+"basin": "Cantábrico Oriental",
+"file": "Ordunte",
+"name": "Ordunte",
+"slug": "ordunte",
+"x": -3.2842,
+"y": 43.1603,
+"near": [
+[
+"Valle de Mena",
+"valle-de-mena",
+6.7,
+9
+],
+[
+"Balmaseda",
+"balmaseda",
+8.3,
+48
+],
+[
+"Karrantza Harana/Valle de Carranza",
+"karrantza-harana-valle-de-carranza",
+9.5,
+48
+]
+]
+},
+{
+"basin": "Cantábrico Occidental",
+"file": "Rioseco",
+"name": "Rioseco",
+"slug": "rioseco",
+"x": -5.4734,
+"y": 43.2283,
+"near": [
+[
+"Sobrescobio",
+"sobrescobio",
+1.8,
+33
+],
+[
+"Laviana",
+"laviana",
+7.4,
+33
+],
+[
+"Caso",
+"caso",
+11.5,
+33
+]
+]
+},
+{
+"basin": "Cantábrico Occidental",
+"file": "Salime",
+"name": "Salime",
+"slug": "salime",
+"x": -6.8491,
+"y": 43.2216,
+"near": [
+[
+"Grandas de Salime",
+"grandas-de-salime",
+2.2,
+33
+],
+[
+"Pesoz",
+"pesoz",
+4.5,
+33
+],
+[
+"San Martín de Oscos",
+"san-martin-de-oscos",
+10.3,
+33
+]
+],
+"before": [
+[
+"Salime",
+"salime"
+]
+]
+},
+{
+"basin": "Cantábrico Oriental",
+"file": "San Antón",
+"name": "San Antón",
+"slug": "san-anton",
+"x": -1.7735,
+"y": 43.2769,
+"near": [
+[
+"Lesaka",
+"lesaka",
+6.6,
+31
+],
+[
+"Bera",
+"bera",
+7.0,
+31
+],
+[
+"Irun",
+"irun",
+7.0,
+20
+]
+]
+},
+{
+"basin": "Cantábrico Occidental",
+"file": "Tanes",
+"name": "Tanes",
+"slug": "tanes",
+"x": -5.428,
+"y": 43.2207,
+"near": [
+[
+"Sobrescobio",
+"sobrescobio",
+2.1,
+33
+],
+[
+"Caso",
+"caso",
+7.8,
+33
+],
+[
+"Laviana",
+"laviana",
+11.2,
+33
+]
+]
+},
+{
+"basin": "Cuencas Internas del País Vasco",
+"file": "Ibai-Eder",
+"name": "Ibai-Eder",
+"slug": "ibai-eder",
+"x": -2.227,
+"y": 43.1287,
+"near": [
+[
+"Beizama",
+"beizama",
+2.3,
+20
+],
+[
+"Bidania-Goiatz",
+"bidania-goiatz",
+5.5,
+20
+],
+[
+"Errezil",
+"errezil",
+5.8,
+20
+]
+]
+},
+{
+"basin": "Cuencas Internas del País Vasco",
+"file": "Urkulu",
+"name": "Urkulu",
+"slug": "urkulu",
+"x": -2.4699,
+"y": 43.0233,
+"near": [
+[
+"Aretxabaleta",
+"aretxabaleta",
+3.1,
+20
+],
+[
+"Eskoriatza",
+"eskoriatza",
+4.8,
+20
+],
+[
+"Arrasate/Mondragón",
+"arrasate-mondragon",
+4.9,
+20
+]
+]
+},
+{
+"basin": "Guadalete-Barbate",
+"file": "Almodóvar",
+"name": "Almodóvar",
+"slug": "almodovar",
+"x": -5.6499,
+"y": 36.1539,
+"near": [
+[
+"Los Barrios",
+"los-barrios",
+14.7,
+11
+],
+[
+"Tarifa",
+"tarifa",
+15.9,
+11
+],
+[
+"Algeciras",
+"algeciras",
+17.5,
+11
+]
+]
+},
+{
+"basin": "Guadalete-Barbate",
+"file": "Arcos de la Frontera",
+"name": "Arcos de la Frontera",
+"slug": "arcos-de-la-frontera",
+"x": -5.7954,
+"y": 36.7515,
+"near": [
+[
+"Arcos de la Frontera",
+"arcos-de-la-frontera",
+1.0,
+11
+],
+[
+"Bornos",
+"bornos",
+8.6,
+11
+],
+[
+"Espera",
+"espera",
+13.4,
+11
+]
+]
+},
+{
+"basin": "Guadalete-Barbate",
+"file": "Barbate",
+"name": "Barbate",
+"slug": "barbate",
+"x": -5.742,
+"y": 36.3749,
+"near": [
+[
+"Benalup-Casas Viejas",
+"benalup-casas-viejas",
+7.4,
+11
+],
+[
+"Alcalá de los Gazules",
+"alcala-de-los-gazules",
+10.0,
+11
+],
+[
+"Medina Sidonia",
+"medina-sidonia",
+19.4,
+11
+]
+]
+},
+{
+"basin": "Guadalete-Barbate",
+"file": "Bornos",
+"name": "Bornos",
+"slug": "bornos",
+"x": -5.7611,
+"y": 36.7907,
+"near": [
+[
+"Bornos",
+"bornos",
+3.3,
+11
+],
+[
+"Arcos de la Frontera",
+"arcos-de-la-frontera",
+6.1,
+11
+],
+[
+"Espera",
+"espera",
+9.9,
+11
+]
+]
+},
+{
+"basin": "Guadalete-Barbate",
+"file": "Celemín",
+"name": "Celemín",
+"slug": "celemin",
+"x": -5.777,
+"y": 36.2999,
+"near": [
+[
+"Benalup-Casas Viejas",
+"benalup-casas-viejas",
+5.9,
+11
+],
+[
+"Barbate",
+"barbate",
+17.7,
+11
+],
+[
+"Vejer de la Frontera",
+"vejer-de-la-frontera",
+17.8,
+11
+]
+]
+},
+{
+"basin": "Tinto, Odiel y Piedras",
+"file": "Corumbel Bajo",
+"name": "Corumbel Bajo",
+"slug": "corumbel-bajo",
+"x": -6.5692,
+"y": 37.4357,
+"near": [
+[
+"La Palma del Condado",
+"la-palma-del-condado",
+5.8,
+21
+],
+[
+"Villarrasa",
+"villarrasa",
+6.1,
+21
+],
+[
+"Villalba del Alcor",
+"villalba-del-alcor",
+9.4,
+21
+]
+]
+},
+{
+"basin": "Guadalete-Barbate",
+"file": "Guadalcacín II",
+"name": "Guadalcacín II",
+"slug": "guadalcacin-ii",
+"x": -5.7867,
+"y": 36.6685,
+"near": [
+[
+"San José del Valle",
+"san-jose-del-valle",
+7.0,
+11
+],
+[
+"Arcos de la Frontera",
+"arcos-de-la-frontera",
+9.1,
+11
+],
+[
+"Algar",
+"algar",
+11.7,
+11
+]
+]
+},
+{
+"basin": "Guadalete-Barbate",
+"file": "Hurones, Los",
+"name": "Los Hurones",
+"slug": "los-hurones",
+"x": -5.5619,
+"y": 36.6615,
+"near": [
+[
+"Algar",
+"algar",
+8.4,
+11
+],
+[
+"Ubrique",
+"ubrique",
+10.5,
+11
+],
+[
+"El Bosque",
+"el-bosque",
+11.8,
+11
+]
+]
+},
+{
+"basin": "Tinto, Odiel y Piedras",
+"file": "Jarrama",
+"name": "Jarrama",
+"slug": "jarrama",
+"x": -6.5008,
+"y": 37.6737,
+"near": [
+[
+"El Madroño",
+"el-madrono",
+3.3,
+41
+],
+[
+"Nerva",
+"nerva",
+4.8,
+21
+],
+[
+"Berrocal",
+"berrocal",
+8.1,
+21
+]
+]
+},
+{
+"basin": "Tinto, Odiel y Piedras",
+"file": "Los Machos",
+"name": "Los Machos",
+"slug": "los-machos",
+"x": -7.2209,
+"y": 37.3233,
+"near": [
+[
+"Cartaya",
+"cartaya",
+7.4,
+21
+],
+[
+"Lepe",
+"lepe",
+7.8,
+21
+],
+[
+"Villablanca",
+"villablanca",
+11.0,
+21
+]
+]
+},
+{
+"basin": "Tinto, Odiel y Piedras",
+"file": "Odiel",
+"name": "Odiel",
+"slug": "odiel",
+"x": -6.6167,
+"y": 37.7915,
+"near": [
+[
+"Campofrío",
+"campofrio",
+4.6,
+21
+],
+[
+"La Granada de Río-Tinto",
+"la-granada-de-rio-tinto",
+9.8,
+21
+],
+[
+"Linares de la Sierra",
+"linares-de-la-sierra",
+9.8,
+21
+]
+]
+},
+{
+"basin": "Tinto, Odiel y Piedras",
+"file": "Olivargas",
+"name": "Olivargas",
+"slug": "olivargas",
+"x": -6.8108,
+"y": 37.7263,
+"near": [
+[
+"La Zarza-Perrunal",
+"la-zarza-perrunal",
+4.1,
+21
+],
+[
+"Calañas",
+"calanas",
+10.1,
+21
+],
+[
+"El Cerro de Andévalo",
+"el-cerro-de-andevalo",
+11.2,
+21
+]
+]
+},
+{
+"basin": "Tinto, Odiel y Piedras",
+"file": "Piedras",
+"name": "Piedras",
+"slug": "piedras",
+"x": -7.2698,
+"y": 37.3837,
+"near": [
+[
+"San Silvestre de Guzmán",
+"san-silvestre-de-guzman",
+7.0,
+21
+],
+[
+"Villablanca",
+"villablanca",
+11.0,
+21
+],
+[
+"Villanueva de los Castillejos",
+"villanueva-de-los-castillejos",
+13.0,
+21
+]
+]
+},
+{
+"basin": "Tinto, Odiel y Piedras",
+"file": "Sancho",
+"name": "Sancho",
+"slug": "sancho",
+"x": -7.0213,
+"y": 37.4789,
+"near": [
+[
+"San Bartolomé de la Torre",
+"san-bartolome-de-la-torre",
+8.3,
+21
+],
+[
+"Alosno",
+"alosno",
+11.4,
+21
+],
+[
+"Gibraleón",
+"gibraleon",
+12.4,
+21
+]
+]
+},
+{
+"basin": "Guadalete-Barbate",
+"file": "Zahara-El Gastor",
+"name": "Zahara-El Gastor",
+"slug": "zahara-el-gastor",
+"x": -5.3894,
+"y": 36.8555,
+"near": [
+[
+"Zahara",
+"zahara",
+1.6,
+11
+],
+[
+"Algodonales",
+"algodonales",
+3.1,
+11
+],
+[
+"El Gastor",
+"el-gastor",
+5.9,
+11
+]
+]
+}
+]
